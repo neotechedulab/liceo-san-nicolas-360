@@ -1,0 +1,220 @@
+{
+ "scenes": {
+  "vereda-exterior": {
+   "name": "Pavement in front of the school",
+   "description": "View from the pavement: the entrance staircase is framed by a red railing.",
+   "altText": "Exterior panorama from the pavement. In front, an access staircase between red railings; on either side, the street and the reddish cobbled pavement.",
+   "validation": {
+    "notes": "Position and connections inferred from the photos; to be validated on site."
+   }
+  },
+  "acceso-principal": {
+   "name": "Main entrance",
+   "description": "Covered terrace with staircases, planters and the glass entrance doors.",
+   "altText": "Covered terrace with a green roof. Staircases with red walls go down on both sides; in front, glass doors open to the inside and a wooden bench.",
+   "validation": {
+    "notes": "Position and connections inferred from the photos; to be validated on site."
+   }
+  },
+  "recepcion": {
+   "name": "Reception hall",
+   "description": "Entrance hall with a chequered floor, armchairs, flags and doors to the courtyard.",
+   "altText": "Wide hall with a black-and-white chequered floor and reddish tiles. There are black armchairs, a display cabinet, flags and glass doors with an EXIT sign.",
+   "validation": {
+    "notes": "Position and connections inferred from the photos; to be validated on site."
+   }
+  },
+  "galeria-patio": {
+   "name": "Gallery beside the courtyard",
+   "description": "Covered gallery running along a red-paved courtyard with steps.",
+   "altText": "Covered walkway with a green metal ceiling. To one side opens a courtyard with a red floor and steps; at both ends there are doors labelled ENTRADA (entrance) and SALIDA (exit).",
+   "validation": {
+    "notes": "Position and connections inferred from the photos; to be validated on site."
+   }
+  },
+  "pasillo-ingreso": {
+   "name": "Corridor to the classrooms",
+   "description": "Covered corridor with interior windows and one side open to the courtyard.",
+   "altText": "Long corridor with a green roof. On the left, a window with red curtains; on the right, an area open to the courtyard with tables and chairs.",
+   "validation": {
+    "notes": "Position and connections inferred from the photos; to be validated on site."
+   }
+  },
+  "pasillo-sala-05": {
+   "name": "Corridor towards the classrooms",
+   "description": "Corridor with a green skirting, wooden doors and red distancing footprints on the floor.",
+   "altText": "Corridor with cream walls and a green ceramic skirting. Wooden doors, the Room 05 plaque, information posters and red footprints painted on the floor can be seen.",
+   "validation": {
+    "notes": "Position and connections inferred from the photos; to be validated on site."
+   }
+  },
+  "pasillo-central-1": {
+   "name": "Central corridor (1)",
+   "description": "Corridor with a translucent roof, information display cases and wooden doors.",
+   "altText": "Bright corridor with a translucent roof and curved wooden beams. On the sides there are wooden doors and information display cases for the Mathematics and Physics subjects.",
+   "validation": {
+    "notes": "Position and connections inferred from the photos; to be validated on site."
+   }
+  },
+  "pasillo-central-2": {
+   "name": "Central corridor (2)",
+   "description": "Continuation of the central corridor, with wooden doors and framed prints.",
+   "altText": "Corridor with a translucent roof. On the wall there are double wooden doors and framed prints; the corridor continues in both directions.",
+   "validation": {
+    "notes": "Position and connections inferred from the photos; to be validated on site."
+   }
+  },
+  "pasillo-central-3": {
+   "name": "Central corridor (3)",
+   "description": "Gallery of framed prints with the scientific names of natural species.",
+   "altText": "Corridor with framed prints on the wall. Titles such as Evernia prunastri and Panaeolus foenisecii can be read. On the right there are wooden doors.",
+   "validation": {
+    "notes": "Position and connections inferred from the photos; to be validated on site."
+   }
+  },
+  "pasillo-central-4": {
+   "name": "Central corridor (4)",
+   "description": "End of the corridor of prints, with information panels and the opening to the covered courtyard.",
+   "altText": "Corridor with framed prints on the left and information panels on the right. At the far end a darker space opens up, which is the covered courtyard.",
+   "validation": {
+    "notes": "Position and connections inferred from the photos; to be validated on site."
+   }
+  },
+  "patio-cubierto": {
+   "name": "Covered courtyard",
+   "description": "Covered meeting space with tables, lockers and a red staircase.",
+   "altText": "Large covered space with a green metal roof. There are tables with coloured chairs, wooden furniture, lockers and a red staircase at the back. The people were blurred.",
+   "validation": {
+    "notes": "Position and connections inferred from the photos; to be validated on site."
+   }
+  },
+  "circulacion-casilleros": {
+   "name": "Walkway with lockers",
+   "description": "Glazed corridor with metal lockers and a view of the courtyard.",
+   "altText": "Corridor with metal lockers on the right and black doors with an EXIT sign. On the left, red and orange tables can be seen in a covered courtyard.",
+   "validation": {
+    "notes": "Position and connections inferred from the photos; to be validated on site."
+   }
+  },
+  "pasillo-vidriado": {
+   "name": "Glazed corridor",
+   "description": "Corridor with windows onto a covered courtyard, lockers and black doors.",
+   "altText": "Corridor with aluminium windows on the left and metal lockers on the right. At the far end, the corridor continues with red footprints on the floor.",
+   "validation": {
+    "notes": "Position and connections inferred from the photos; to be validated on site."
+   }
+  },
+  "acceso-industria-40": {
+   "name": "Access to Industry 4.0",
+   "description": "Black door with the sign “MENCIÓN 4.0”, to one side of the corridor.",
+   "altText": "Corridor with white and cream walls. In the centre, a black double door with the sign MENCIÓN 4.0; to its right there is an information poster and a fire extinguisher.",
+   "validation": {
+    "notes": "Position and connections inferred from the photos; to be validated on site."
+   }
+  },
+  "industria-40-ingreso": {
+   "name": "Industry 4.0 · Entering the room",
+   "description": "First glimpse of the room: white tables, computers and a yellow Industry 4.0 panel.",
+   "altText": "Room with white, tiled walls. There are long and curved white tables, coloured chairs, computers at the back and a yellow panel with a circular diagram titled 4.0. The entrance door is behind the viewer.",
+   "validation": {
+    "notes": "Position and connections inferred from the photos; to be validated on site."
+   }
+  },
+  "industria-40-estacion": {
+   "name": "Industry 4.0 · Training station",
+   "description": "Area with a red and black modular station, curtained windows and whiteboards.",
+   "altText": "Area of the room with curtained windows, a computer on a metal table and a modular station of red and black components on a cabinet. At the back there are whiteboards and tables.",
+   "validation": {
+    "notes": "Position and connections inferred from the photos; to be validated on site."
+   }
+  },
+  "industria-40-computacion": {
+   "name": "Industry 4.0 · Computing area",
+   "description": "Row of computers and a model labelled “MAQUETA 4.0”.",
+   "altText": "Room with a long white table with computers and yellow and red chairs. On the right, on a metal table, there is a model labelled MAQUETA 4.0.",
+   "validation": {
+    "notes": "Position and connections inferred from the photos; to be validated on site."
+   }
+  },
+  "industria-40-fabricacion": {
+   "name": "Industry 4.0 · Fabrication area",
+   "description": "Black and orange equipment next to the door, with long tables in the centre.",
+   "altText": "Room with a long white table in the centre and, on the left, black equipment with an orange casing. There is a black door at the back, a whiteboard and an office chair.",
+   "validation": {
+    "notes": "Position and connections inferred from the photos; to be validated on site."
+   }
+  },
+  "industria-40-central": {
+   "name": "Industry 4.0 · Central area",
+   "description": "Another shot of the centre of the room, very close to the previous one.",
+   "altText": "View of the centre of the room, similar to the fabrication area but from a very nearby point. The long table, the black and orange equipment and the whiteboard can be seen.",
+   "validation": {
+    "notes": "Position and connections inferred from the photos; to be validated on site."
+   }
+  },
+  "industria-40-panel": {
+   "name": "Industry 4.0 · Information panel",
+   "description": "Yellow panel with a circular diagram of technologies, next to the room door.",
+   "altText": "Large yellow panel on a metal stand, with a circular diagram of technology icons and the number 4.0. Next to it there is a black door and a whiteboard with an orange border.",
+   "validation": {
+    "notes": "Position and connections inferred from the photos; to be validated on site."
+   }
+  },
+  "pasillo-escalera-casilleros": {
+   "name": "Corridor with staircase and lockers",
+   "description": "Covered corridor with a green roof, metal lockers, a staircase up to a second level and wooden doors.",
+   "altText": "Covered corridor under a curved green roof. On the left there are metal locker units with padlocks and a wooden door; in the centre, a staircase with red railings; on the right, a door and a wooden sign.",
+   "validation": {
+    "notes": "Position and connections inferred from the photos and the order of capture; to be validated on site."
+   }
+  },
+  "pasillo-sala-02": {
+   "name": "Corridor in front of Room 02",
+   "description": "Covered walkway beside the courtyard. The wooden door labelled “SALA 02” is open to the inside.",
+   "altText": "Covered walkway facing the courtyard, with a wooden bench and a mural panel on the right. In the centre, a wooden door labelled “SALA 02”, open onto a classroom.",
+   "validation": {
+    "notes": "Position and connections inferred from the photos and the order of capture; to be validated on site."
+   }
+  },
+  "sala-frances-acceso": {
+   "name": "French Room · Entrance and the Little Prince corner",
+   "description": "View from the door area: papier-mâché figures of the Little Prince and the fox, the whiteboard and the rows of desks.",
+   "altText": "Bright classroom with orange curtains. On the left, two papier-mâché figures of the Little Prince and a fox on a pink wall hanging, next to a whiteboard. At the back, rows of desks, a ceiling projector and a painted mural.",
+   "validation": {
+    "notes": "Position and connections inferred from the photos and the order of capture; to be validated on site."
+   }
+  },
+  "sala-frances-centro": {
+   "name": "French Room · Centre of the room and mural",
+   "description": "From the middle of the room you can see the “Le Petit Prince” mural, a monthly calendar in French and the materials shelf.",
+   "altText": "Classroom seen from the centre. On the front wall there is a large mural of the Little Prince with a handwritten phrase above it, a television, a monthly calendar and a map. On the sides, blue and white desks.",
+   "validation": {
+    "notes": "Position and connections inferred from the photos and the order of capture; to be validated on site."
+   }
+  },
+  "sala-frances-fondo": {
+   "name": "French Room · Back of the room and village mural",
+   "description": "The back wall has a painted mural of a village with cartoon characters, a map of France and shelves.",
+   "altText": "Back of the classroom. On the wall there is a painted mural of a village surrounded by countryside, with cartoon characters; on the right, a map of France, a wooden door and white shelves. In front, desks.",
+   "validation": {
+    "notes": "Position and connections inferred from the photos and the order of capture; to be validated on site."
+   }
+  },
+  "sala-frances-escritorio": {
+   "name": "French Room · Teacher’s desk",
+   "description": "The teacher’s desk area, with a computer, a printer, a decorative sign in French and the window curtains.",
+   "altText": "Wooden desk with a computer, a multifunction printer and office accessories, next to large windows with orange curtains. On the wall, a dark sign with phrases in French. At the back, rows of desks.",
+   "validation": {
+    "notes": "Position and connections inferred from the photos and the order of capture; to be validated on site."
+   }
+  },
+  "sala-frances-pizarra": {
+   "name": "French Room · Whiteboard, calendar and door",
+   "description": "From the whiteboard area you can see the “JEUDI 3 DÉCEMBRE” calendar, the double door and the figures of the Little Prince and the fox.",
+   "altText": "Classroom seen from beside the whiteboard. On the right, a double wooden door with a wooden calendar reading “Calendrier, jeudi, 3, décembre” and the figure of the Little Prince. On the left, the whiteboard and the papier-mâché fox.",
+   "validation": {
+    "notes": "Position and connections inferred from the photos and the order of capture; to be validated on site."
+   }
+  }
+ }
+}

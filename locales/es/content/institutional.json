@@ -1,0 +1,81 @@
+{
+ "name": "Liceo Bicentenario de Excelencia Polivalente San Nicolás",
+ "tagline": "Liderazgo, Vanguardia, Diversidad",
+ "location": "San Nicolás, Región de Ñuble, Chile",
+ "address": "Balmaceda #462, San Nicolás",
+ "vision": "Liceo forjador de jóvenes emprendedores del mañana.",
+ "mission": "Ser un referente educacional de calidad en la formación integral de alumnas y alumnos, desarrollando valores y competencias.",
+ "values": [
+  "Amor",
+  "Libertad",
+  "Honradez",
+  "Solidaridad",
+  "Responsabilidad",
+  "Tolerancia"
+ ],
+ "history": [
+  {
+   "text": "Nace como Liceo C-93, con origen en la Escuela G-193."
+  },
+  {
+   "text": "Jornada Completa; la enseñanza media se organiza en Humanístico-Científica y Técnico-Profesional."
+  },
+  {
+   "text": "Pasa a llamarse Liceo Polivalente San Nicolás."
+  },
+  {
+   "text": "Obtiene la distinción de Liceo Bicentenario de Excelencia."
+  }
+ ],
+ "pillars": {
+  "formacion": {
+   "title": "Formación integral",
+   "text": "La misión del liceo apunta a una formación integral, que desarrolla valores y competencias en cada estudiante."
+  },
+  "excelencia": {
+   "title": "Excelencia educativa",
+   "text": "El establecimiento tiene la distinción de Liceo Bicentenario de Excelencia, obtenida en 2010 según su reseña histórica."
+  },
+  "emprendimiento": {
+   "title": "Emprendimiento",
+   "text": "Su visión es ser un liceo «forjador de jóvenes emprendedores del mañana», con una actitud innovadora y dinámica."
+  },
+  "innovacion": {
+   "title": "Innovación tecnológica",
+   "text": "Sello educativo que incorpora, desde Pre-kínder a 4° Medio, programación, robótica, mecatrónica y otras ciencias de la computación."
+  },
+  "talentos": {
+   "title": "Desarrollo de talentos",
+   "text": "El sello de habilidades y competencias, junto con la oferta científico-humanista y técnico-profesional, permite a las y los estudiantes descubrir y proyectar sus intereses."
+  }
+ },
+ "sellos": [
+  "Agrupamientos Flexibles y Aulas Abiertas",
+  "Plurilingüismo",
+  "Educación Inclusiva",
+  "Desarrollo de Habilidades y Competencias",
+  "Emprendimiento e Innovación Tecnológica"
+ ],
+ "tp": {
+  "text": "En 3° y 4° Medio el liceo ofrece senderos educativos científico-humanistas y técnico-profesionales. Según su sitio web, la formación técnico-profesional se adapta a los cambios de las nuevas tecnologías y de la Industria 4.0.",
+  "specialties": [
+   "Química Industrial",
+   "Muebles y Terminaciones en Madera",
+   "Elaboración Industrial de Alimentos y Gastronomía"
+  ]
+ },
+ "industria40": {
+  "general": "Según el Proyecto Educativo Institucional 2025, el liceo desarrolla un proyecto de «Educación 4.0» financiado por el Gobierno Regional (GORE) que busca poner en marcha robótica, mecatrónica y automatización. El PEI indica que la puesta en marcha del equipamiento comenzó en abril de 2024 en el Laboratorio EIA1 de la especialidad de Elaboración Industrial de Alimentos.",
+  "cuentaPublica": "La Cuenta Pública de Gestión 2024 menciona capacitaciones docentes en tecnologías de la Industria 4.0 y la implementación de laboratorios Industria 4.0 en computación, robótica y tecnología.",
+  "salaNuevaNota": "La relación exacta entre este proyecto institucional y la sala fotografiada para este prototipo («Innovación en la Industria 4.0») debe ser confirmada por el liceo. Los equipos que se muestran en el recorrido se describen solo según lo que se observa en las fotografías."
+ },
+ "inclusion": "El liceo declara una educación inclusiva, abierta a la diversidad social, cultural, ideológica, religiosa y de género, desde Pre-kínder a 4° Medio.",
+ "dedication": {
+  "title": "Un aporte a nuestra comunidad educativa",
+  "paragraphs": [
+   "Esta experiencia inmersiva ha sido desarrollada por NeoTech EduLab SpA como un aporte al Liceo Bicentenario de Excelencia Polivalente San Nicolás, con el propósito de fortalecer la divulgación educativa, acercar sus espacios a la comunidad y contribuir a la promoción de la innovación tecnológica.",
+   "La iniciativa busca abrir nuevas posibilidades para conocer, explorar y compartir los espacios de aprendizaje que forman parte de la comunidad educativa."
+  ],
+  "disclaimer": "Prototipo en revisión. Aún no cuenta con autorización institucional para su publicación ni ha sido recibido oficialmente por el establecimiento."
+ }
+}

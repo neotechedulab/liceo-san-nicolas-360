@@ -1,0 +1,182 @@
+{
+  "schemaVersion": 1,
+  "project": {
+    "name": "Liceo San Nicolás 360°",
+    "subtitle": "Una experiencia inmersiva para conocer nuestro liceo.",
+    "slogan": "Explora, descubre y conecta.",
+    "institution": "Liceo Bicentenario de Excelencia Polivalente San Nicolás",
+    "developer": "NeoTech EduLab SpA",
+    "developerUrl": "https://neotechedulab.cl/",
+    "version": "1.2.1",
+    "stage": "Prototipo institucional, diciembre de 2026",
+    "officialSite": "https://liceosannicolas.cl/"
+  },
+  "publication": {
+    "_nota": "Publicación autorizada según lo comunicado por Francisco Pinto (NeoTech EduLab SpA). No existe en el proyecto un documento firmado ni resolución institucional; no se ha inventado ninguno. Los mecanismos de validación de build_public.py y make-qr.mjs permanecen activos.",
+    "authorized": true,
+    "authorization": {
+      "communicatedBy": "Francisco Pinto, responsable del desarrollo tecnológico de NeoTech EduLab SpA",
+      "statement": "Confirma haber recibido autorización del director del Liceo Bicentenario de Excelencia Polivalente San Nicolás para publicar el tour virtual 360°.",
+      "evidence": "Comunicación del desarrollador en la sesión de trabajo del 2026-12-14; sin documento firmado adjunto al proyecto.",
+      "privacyReview": "2026-12-14: revisión visual de las 27 escenas (monitores, documentos, pizarras, tableros); sin datos personales de estudiantes ni credenciales; se conservan las 5 zonas anonimizadas previas."
+    },
+    "publicUrl": null,
+    "publicUrlHint": "Cuando exista una URL pública validada (https), escríbela en publicUrl y ejecuta: node scripts/make-qr.mjs"
+  },
+  "tour": {
+    "startScene": "vereda-exterior",
+    "independentEntries": [],
+    "independentEntriesNote": "La Sala de Francés se enlaza provisionalmente entre los puntos 4 y 5 de la secuencia (galería del patio → pasillo de casilleros → Sala 02 → Sala de Francés → pasillo de ingreso). Su conexión física exacta no está confirmada y debe validarse en terreno.",
+    "guidedRoute": {
+      "title": "Recorrido guiado: del acceso principal a Industria 4.0",
+      "note": "Ruta provisional basada en el orden de captura; los tramos se validan en terreno.",
+      "steps": [
+        {
+          "scene": "vereda-exterior",
+          "text": "Comienza frente al liceo. Sube por la escalera del acceso."
+        },
+        {
+          "scene": "acceso-principal",
+          "text": "Cruza las puertas de vidrio hacia el hall."
+        },
+        {
+          "scene": "recepcion",
+          "text": "Atraviesa el hall hacia las puertas que dan al patio."
+        },
+        {
+          "scene": "galeria-patio",
+          "text": "Sigue por la galería techada junto al patio."
+        },
+        {
+          "scene": "pasillo-escalera-casilleros",
+          "text": "Gira hacia el pasillo techado de los casilleros y la escalera."
+        },
+        {
+          "scene": "pasillo-sala-02",
+          "text": "Sigue por el pasillo hasta la puerta rotulada «SALA 02»."
+        },
+        {
+          "scene": "sala-frances-acceso",
+          "text": "Entra a la Sala de Francés."
+        },
+        {
+          "scene": "sala-frances-centro",
+          "text": "Avanza hacia el centro de la sala."
+        },
+        {
+          "scene": "sala-frances-fondo",
+          "text": "Continúa hacia el fondo de la sala."
+        },
+        {
+          "scene": "sala-frances-escritorio",
+          "text": "Llega al escritorio docente y regresa al pasillo de ingreso."
+        },
+        {
+          "scene": "pasillo-ingreso",
+          "text": "Continúa por el pasillo hacia las salas."
+        },
+        {
+          "scene": "pasillo-sala-05",
+          "text": "Sigue por el pasillo de muros crema."
+        },
+        {
+          "scene": "pasillo-central-1",
+          "text": "Entra al pasillo central de techo translúcido."
+        },
+        {
+          "scene": "pasillo-central-2",
+          "text": "Avanza por el pasillo."
+        },
+        {
+          "scene": "pasillo-central-3",
+          "text": "Observa las láminas enmarcadas mientras avanzas."
+        },
+        {
+          "scene": "pasillo-central-4",
+          "text": "Al final del pasillo se abre el patio cubierto."
+        },
+        {
+          "scene": "patio-cubierto",
+          "text": "Cruza el patio cubierto."
+        },
+        {
+          "scene": "circulacion-casilleros",
+          "text": "Sigue por la circulación junto a los casilleros."
+        },
+        {
+          "scene": "pasillo-vidriado",
+          "text": "Continúa por el pasillo vidriado."
+        },
+        {
+          "scene": "acceso-industria-40",
+          "text": "Frente a ti está la puerta rotulada «MENCIÓN 4.0»."
+        },
+        {
+          "scene": "industria-40-ingreso",
+          "text": "¡Llegaste! Bienvenido a la sala de Innovación en la Industria 4.0."
+        }
+      ]
+    },
+    "highlightScenes": [
+      "industria-40-ingreso"
+    ],
+    "industriaEntryScene": "industria-40-ingreso"
+  },
+  "viewer": {
+    "hfovDefault": 100,
+    "hfovMin": 50,
+    "hfovMax": 120,
+    "autoRotateSpeed": -2,
+    "fadeDurationMs": 900,
+    "quality": {
+      "_nota": "Se elige según la textura máxima de la GPU, memoria y ahorro de datos. Se puede forzar con ?q=1024|4096|8192.",
+      "mobile": "4096",
+      "desktop": "8192",
+      "preview": "2048"
+    },
+    "preloadNeighbors": true
+  },
+  "xr": {
+    "enabled": true,
+    "texture": "4096",
+    "fadeMs": 450,
+    "physicalDeviceTests": "pending"
+  },
+  "accessibility": {
+    "reference": "WCAG 2.2 nivel AA (referencia de diseño; sin certificación ni auditoría formal)",
+    "textScaleSteps": [
+      100,
+      115,
+      130,
+      150
+    ]
+  },
+  "qr": {
+    "_nota": "Los QR/afiches se generan SOLO cuando publication.publicUrl exista y sea https.",
+    "outputs": [
+      "png",
+      "svg",
+      "afiche-a4",
+      "tarjeta"
+    ]
+  },
+  "landing": {
+    "featuredScenes": [
+      "sala-frances-acceso",
+      "industria-40-ingreso",
+      "acceso-principal",
+      "recepcion",
+      "pasillo-central-3",
+      "patio-cubierto",
+      "industria-40-panel"
+    ],
+    "industriaGallery": [
+      "industria-40-ingreso",
+      "industria-40-estacion",
+      "industria-40-computacion",
+      "industria-40-fabricacion",
+      "industria-40-central",
+      "industria-40-panel"
+    ]
+  }
+}

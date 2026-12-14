@@ -1,0 +1,47 @@
+{
+ "name": "Liceo Bicentenario de Excelencia Polivalente San Nicolás",
+ "tagline": "Leadership, Avant-garde, Diversité",
+ "location": "San Nicolás, région du Ñuble, Chili",
+ "address": "Balmaceda n° 462, San Nicolás",
+ "vision": "Un lycée qui forme les jeunes entrepreneurs de demain.",
+ "mission": "Être une référence éducative de qualité dans la formation intégrale des élèves, en développant des valeurs et des compétences.",
+ "values": ["Amour", "Liberté", "Honnêteté", "Solidarité", "Responsabilité", "Tolérance"],
+ "history": [
+  { "text": "Il naît sous le nom de Liceo C-93, issu de l’école G-193." },
+  { "text": "Journée complète ; l’enseignement secondaire se répartit entre filière scientifique-humaniste et filière technique-professionnelle." },
+  { "text": "Il prend le nom de Liceo Polivalente San Nicolás." },
+  { "text": "Il obtient la distinction de Liceo Bicentenario de Excelencia (lycée bicentenaire d’excellence)." }
+ ],
+ "pillars": {
+  "formacion": { "title": "Formation intégrale", "text": "La mission de l’établissement vise une formation intégrale, qui développe des valeurs et des compétences chez chaque élève." },
+  "excelencia": { "title": "Excellence éducative", "text": "L’établissement détient la distinction de Liceo Bicentenario de Excelencia, obtenue en 2010 selon son historique." },
+  "emprendimiento": { "title": "Esprit d’entreprise", "text": "Sa vision est d’être un lycée « formateur des jeunes entrepreneurs de demain », avec une attitude innovante et dynamique." },
+  "innovacion": { "title": "Innovation technologique", "text": "Un label éducatif qui intègre, de la maternelle à la terminale, la programmation, la robotique, la mécatronique et d’autres sciences informatiques." },
+  "talentos": { "title": "Développement des talents", "text": "Le label des habiletés et des compétences, ainsi que l’offre scientifique-humaniste et technique-professionnelle, permet aux élèves de découvrir et de construire leurs centres d’intérêt." }
+ },
+ "sellos": [
+  "Regroupements flexibles et classes ouvertes",
+  "Plurilinguisme",
+  "Éducation inclusive",
+  "Développement des habiletés et des compétences",
+  "Esprit d’entreprise et innovation technologique"
+ ],
+ "tp": {
+  "text": "En classes de première et de terminale, l’établissement propose des parcours éducatifs scientifiques-humanistes et techniques-professionnels. Selon son site web, la formation technique-professionnelle s’adapte aux changements des nouvelles technologies et de l’Industrie 4.0.",
+  "specialties": ["Chimie industrielle", "Meubles et finitions en bois", "Transformation industrielle des aliments et gastronomie"]
+ },
+ "industria40": {
+  "general": "Selon le Projet éducatif institutionnel 2025, l’établissement mène un projet « Éducation 4.0 » financé par le Gouvernement régional (GORE), qui vise à mettre en service la robotique, la mécatronique et l’automatisation. Le projet indique que la mise en service de l’équipement a commencé en avril 2024 au laboratoire EIA1 de la spécialité de transformation industrielle des aliments.",
+  "cuentaPublica": "Le Compte rendu public de gestion 2024 mentionne des formations des enseignants aux technologies de l’Industrie 4.0 et la mise en place de laboratoires Industrie 4.0 en informatique, en robotique et en technologie.",
+  "salaNuevaNota": "La relation exacte entre ce projet institutionnel et la salle photographiée pour ce prototype (« Innovation dans l’Industrie 4.0 ») doit être confirmée par l’établissement. Les équipements présentés dans la visite sont décrits uniquement d’après ce que l’on observe sur les photographies."
+ },
+ "inclusion": "L’établissement déclare une éducation inclusive, ouverte à la diversité sociale, culturelle, idéologique, religieuse et de genre, de la maternelle à la terminale.",
+ "dedication": {
+  "title": "Une contribution à notre communauté éducative",
+  "paragraphs": [
+   "Cette expérience immersive a été développée par NeoTech EduLab SpA comme contribution au Liceo Bicentenario de Excelencia Polivalente San Nicolás, dans le but de renforcer la diffusion éducative, de rapprocher ses espaces de la communauté et de contribuer à la promotion de l’innovation technologique.",
+   "L’initiative cherche à ouvrir de nouvelles possibilités pour connaître, explorer et partager les espaces d’apprentissage qui font partie de la communauté éducative."
+  ],
+  "disclaimer": "Prototype en cours de relecture. Il ne dispose pas encore d’une autorisation institutionnelle de publication et n’a pas été reçu officiellement par l’établissement."
+ }
+}

@@ -1,0 +1,282 @@
+{
+ "sala": {
+  "title": "Salle de français",
+  "summary": "Salle de classe ornée d’éléments de la culture francophone : figures du Petit Prince, cartes de la France, calendriers en français et affiches avec des phrases dans cette langue.",
+  "institutionalNote": "Selon le site web de l’établissement, le plurilinguisme est l’un de ses labels et quatre langues étrangères y sont enseignées : l’anglais, le français, l’allemand et le chinois mandarin. Cette plateforme n’affirme aucune certification, convention, échange ni partenariat propres au français qui ne figure pas dans une source officielle.",
+  "sourceNote": "Les noms des éléments et les textes présentés sont lus sur les photographies panoramiques de cette salle. La liaison physique de la salle avec le reste de la visite reste à valider.",
+  "validationNote": "En attente de relecture par l’enseignant ou l’enseignante de français de l’établissement."
+ },
+ "topics": {
+  "principito": {
+   "title": "Le Petit Prince",
+   "culturalContext": "« Le Petit Prince » est un conte d’Antoine de Saint-Exupéry, publié en 1943. C’est l’une des œuvres les plus traduites au monde. Dans ce récit, un renard apprend au prince à « apprivoiser » (créer des liens) et lui dit que « l’essentiel est invisible pour les yeux ».",
+   "educationalUse": "Utile pour travailler la compréhension de lecture, la description de personnages et la phrase du renard (« On ne voit bien qu’avec le cœur »). Les élèves peuvent comparer l’illustration avec le texte et créer leur propre scène.",
+   "vocabulary": [
+    {
+     "text": "animal sauvage au museau pointu"
+    },
+    {
+     "text": "fleur que le prince aime et protège"
+    },
+    {
+     "text": "organe, et siège des sentiments"
+    },
+    {
+     "text": "créer des liens avec quelqu’un"
+    }
+   ],
+   "source": "Contenu culturel général ; la présence des figures et de la fresque s’observe sur les photographies de la salle."
+  },
+  "calendrier": {
+   "title": "Le calendrier",
+   "culturalContext": "En français, les jours de la semaine et les mois s’écrivent avec une minuscule, sauf en début de phrase. Sur la plaque, on lit « CALENDRIER · JEUDI · 3 · DÉCEMBRE ».",
+   "educationalUse": "Il permet de s’exercer à dire la date à chaque cours : « Aujourd’hui, c’est jeudi 3 décembre. » Il sert aussi à ordonner les jours et les mois et à donner sa date d’anniversaire.",
+   "vocabulary": [
+    {
+     "text": "tableau des jours et des mois de l’année"
+    },
+    {
+     "text": "jour de la semaine, entre mercredi et vendredi"
+    },
+    {
+     "text": "dernier mois de l’année"
+    },
+    {
+     "text": "le jour présent"
+    }
+   ],
+   "source": "Contenu linguistique général ; le texte de la plaque se lit sur la photographie."
+  },
+  "calendario-mural": {
+   "title": "Calendrier mensuel « DÉCEMBRE 2026 »",
+   "culturalContext": "Le tableau montre le mois de décembre 2026 avec des illustrations et la mention « Férié » sur certains jours. Un « jour férié » est un jour de fête légale.",
+   "educationalUse": "On peut l’utiliser pour lire des dates à voix haute, compter les jours de classe et comparer les jours fériés du Chili avec ceux de la France.",
+   "vocabulary": [
+    {
+     "text": "période d’environ trente jours"
+    },
+    {
+     "text": "période de sept jours"
+    },
+    {
+     "text": "jour de fête légale, sans classe"
+    },
+    {
+     "text": "période de vingt-quatre heures"
+    }
+   ],
+   "source": "Contenu linguistique général ; le tableau s’observe sur les photographies."
+  },
+  "torre-eiffel": {
+   "title": "La tour Eiffel",
+   "culturalContext": "La tour Eiffel, à Paris, a été inaugurée en 1889 à l’occasion de l’Exposition universelle et mesure environ 330 mètres. C’est l’un des symboles les plus connus de la France. Dans la salle, on voit une petite tour en bois et des coussins portant l’inscription « IN PARIS » et les couleurs du drapeau français.",
+   "educationalUse": "Utile pour présenter les symboles de la France, décrire des lieux (« C’est grand », « C’est à Paris ») et comparer des monuments du Chili et de la France.",
+   "vocabulary": [
+    {
+     "text": "construction haute et étroite"
+    },
+    {
+     "text": "capitale de la France"
+    },
+    {
+     "text": "étoffe aux couleurs d’un pays"
+    },
+    {
+     "text": "les couleurs du drapeau français"
+    }
+   ],
+   "source": "Donnée culturelle générale ; les objets décoratifs s’observent sur les photographies."
+  },
+  "carte-france": {
+   "title": "La carte « La France »",
+   "culturalContext": "La carte politique de la France montre ses régions en différentes couleurs. La France est un pays d’Europe occidentale dont la capitale est Paris ; le français se parle aussi dans d’autres pays et territoires de tous les continents.",
+   "educationalUse": "Elle permet de situer des villes et des régions, de dire d’où l’on vient (« Je suis du Chili ») et de travailler les points cardinaux en français.",
+   "vocabulary": [
+    {
+     "text": "représentation d’un territoire sur une feuille"
+    },
+    {
+     "text": "grande division d’un pays"
+    },
+    {
+     "text": "ville où siège le gouvernement"
+    },
+    {
+     "text": "territoire d’une nation"
+    }
+   ],
+   "source": "Contenu géographique général ; la carte s’observe sur les photographies."
+  },
+  "plano-transporte": {
+   "title": "Plan d’un réseau de transport",
+   "culturalContext": "Dans la salle, un plan encadré montre les lignes d’un réseau de transport avec une liste sur le côté. D’après son aspect, ce pourrait être un plan du métro de Paris, mais cela n’a pas pu être confirmé sur la photographie.",
+   "educationalUse": "Si cela se confirme, il sert à s’exercer à demander et à donner des indications (« Où est la station ? », « Prenez la ligne… »). D’ici là, il est proposé comme un plan de transport générique.",
+   "vocabulary": [
+    {
+     "text": "dessin qui représente un lieu ou un réseau"
+    },
+    {
+     "text": "trajet d’un métro ou d’un bus"
+    },
+    {
+     "text": "arrêt où l’on monte et descend"
+    }
+   ],
+   "source": "Identification visuelle en attente de validation par l’enseignant ou l’enseignante."
+  },
+  "estanteria": {
+   "title": "L’étagère de matériel",
+   "culturalContext": "Étagère blanche avec des classeurs, des cahiers et des livres, près de planches avec des schémas et d’un calendrier. C’est le matériel de travail de la salle ; le contenu de chaque classeur n’est pas visible.",
+   "educationalUse": "On peut l’utiliser pour nommer les fournitures scolaires en français et s’exercer avec des phrases comme « J’ai un cahier » ou « Où est mon livre ? ».",
+   "vocabulary": [
+    {
+     "text": "meuble à étagères pour ranger des livres"
+    },
+    {
+     "text": "ensemble de pages imprimées et reliées"
+    },
+    {
+     "text": "ensemble de feuilles où l’on écrit"
+    },
+    {
+     "text": "pochette pour ranger des feuilles"
+    }
+   ],
+   "source": "Vocabulaire général ; les éléments s’observent sur les photographies."
+  },
+  "mural-asterix": {
+   "title": "Fresque d’un village avec des personnages de bande dessinée",
+   "culturalContext": "La fresque peinte montre un village à la campagne avec des personnages qui rappellent « Astérix », la bande dessinée française créée par René Goscinny et Albert Uderzo (1959). L’identification repose uniquement sur le style des dessins et doit être confirmée.",
+   "educationalUse": "La bande dessinée est une bonne porte d’entrée vers la lecture en français : on peut décrire les personnages et le paysage avec des phrases simples.",
+   "vocabulary": [
+    {
+     "text": "récit raconté en images successives"
+    },
+    {
+     "text": "petit groupe de maisons à la campagne"
+    },
+    {
+     "text": "être qui joue un rôle dans une histoire"
+    },
+    {
+     "text": "ce que l’on voit de la nature autour de soi"
+    }
+   ],
+   "source": "Identification visuelle à valider ; contenu culturel général."
+  },
+  "cartel-maison": {
+   "title": "Affiche « Dans cette maison… »",
+   "culturalContext": "L’affiche énumère, avec le pronom « on » (nous, d’usage courant), des accords de vie commune : « On s’aime », « On s’amuse », « On se pardonne », « On rit beaucoup », « On rêve ». Ce sont des verbes pronominaux et des expressions très utiles.",
+   "educationalUse": "On peut la lire à voix haute, la traduire et créer ses propres « règles de la salle » avec la même structure. Elle sert aussi à réviser les verbes pronominaux.",
+   "vocabulary": [
+    {
+     "text": "lieu où l’on habite"
+    },
+    {
+     "text": "on a de l’affection les uns pour les autres"
+    },
+    {
+     "text": "on prend du plaisir ensemble"
+    },
+    {
+     "text": "on imagine des choses belles"
+    }
+   ],
+   "source": "Texte partiellement lisible sur la photographie ; vocabulaire général."
+  },
+  "pizarra-proyector": {
+   "title": "Tableau blanc et projecteur",
+   "culturalContext": "La salle dispose d’un grand tableau blanc, d’un projecteur au plafond et de haut-parleurs. La photographie ne permet pas de déterminer la marque, le modèle ni l’usage qui en est fait.",
+   "educationalUse": "Utile pour nommer l’équipement de la classe en français et s’exercer aux consignes : « Regardez le tableau », « Écoutez », « Répétez, s’il vous plaît ».",
+   "vocabulary": [
+    {
+     "text": "surface sur laquelle on écrit en classe"
+    },
+    {
+     "text": "appareil qui projette une image"
+    },
+    {
+     "text": "appareil qui diffuse le son"
+    },
+    {
+     "text": "consigne : prêtez l’oreille"
+    }
+   ],
+   "source": "Éléments observés sur les photographies ; aucune donnée technique vérifiée."
+  },
+  "puesto-docente": {
+   "title": "Le bureau de l’enseignant",
+   "culturalContext": "Bureau en bois avec un ordinateur, une imprimante multifonction et des fournitures de bureau. L’écran de l’ordinateur montrait une vidéo et a été flouté dans la copie dérivée pour protéger la vie privée.",
+   "educationalUse": "Il permet de s’exercer au vocabulaire de la salle et des objets de bureau, et de décrire où se trouve chaque chose avec « sur », « à côté de » et « devant ».",
+   "vocabulary": [
+    {
+     "text": "table de travail, ou pièce où l’on travaille"
+    },
+    {
+     "text": "machine qui traite des informations"
+    },
+    {
+     "text": "machine qui imprime sur papier"
+    },
+    {
+     "text": "siège avec un dossier"
+    }
+   ],
+   "source": "Éléments observés sur les photographies ; vocabulaire général."
+  },
+  "panel-pasillo": {
+   "title": "Panneau mural du couloir",
+   "culturalContext": "À côté de la porte, une pancarte peinte commence par « La maison… » et un tableau intitulé « Aujourd’hui… » porte des étiquettes de couleur. Le reste du texte n’est pas lisible sur la photographie.",
+   "educationalUse": "Un tableau « Aujourd’hui » sert souvent à la routine quotidienne : date, météo et humeur. Il est proposé comme idée d’activité, et non comme description de ce que fait l’établissement.",
+   "vocabulary": [
+    {
+     "text": "le jour présent"
+    },
+    {
+     "text": "lieu où l’on habite"
+    },
+    {
+     "text": "surface où l’on affiche des informations"
+    }
+   ],
+   "source": "Texte partiellement lisible ; la fonction du tableau n’est pas confirmée."
+  }
+ },
+ "capsules": {
+  "bonjour": {
+   "meaning": "Formule pour saluer quelqu’un pendant la journée.",
+   "usage": "Elle s’emploie pendant la journée pour saluer, avec des personnes connues ou inconnues.",
+   "example": {
+    "text": "Bonjour, madame ! (à une enseignante, en entrant dans la salle)"
+   }
+  },
+  "bienvenue": {
+   "meaning": "Formule pour accueillir quelqu’un.",
+   "usage": "On la dit pour accueillir quelqu’un. Avec « à » ou « dans », on indique le lieu : « Bienvenue à Santiago ».",
+   "example": {
+    "text": "Bienvenue dans notre classe ! (pour accueillir un visiteur)"
+   }
+  },
+  "merci": {
+   "meaning": "Mot pour remercier.",
+   "usage": "On ajoute « beaucoup » pour dire « merci beaucoup » : « Merci beaucoup ».",
+   "example": {
+    "text": "Merci beaucoup, monsieur ! (pour remercier un enseignant)"
+   }
+  },
+  "au-revoir": {
+   "meaning": "Formule pour prendre congé de quelqu’un.",
+   "usage": "C’est la formule habituelle pour dire au revoir, aussi bien en situation formelle qu’informelle.",
+   "example": {
+    "text": "Au revoir, à demain ! (à la fin du cours)"
+   }
+  },
+  "comment-allez-vous": {
+   "meaning": "Question de politesse pour demander des nouvelles.",
+   "usage": "Question de politesse, formelle ou adressée à plusieurs personnes. Entre amis, on dit « Ça va ? ».",
+   "example": {
+    "text": "Je vais bien, merci. Et vous ? (réponse à la question)"
+   }
+  }
+ }
+}

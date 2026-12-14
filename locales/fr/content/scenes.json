@@ -1,0 +1,220 @@
+{
+ "scenes": {
+  "vereda-exterior": {
+   "name": "Trottoir devant l’établissement",
+   "description": "Vue depuis le trottoir : l’escalier d’entrée est encadré par une grille rouge.",
+   "altText": "Panorama extérieur depuis le trottoir. Devant, un escalier d’accès entre des grilles rouges ; de chaque côté, la rue et le trottoir de pavés rougeâtres.",
+   "validation": {
+    "notes": "Position et liaisons déduites des photos ; à valider sur place."
+   }
+  },
+  "acceso-principal": {
+   "name": "Entrée principale",
+   "description": "Terrasse couverte avec escaliers, jardinières et les portes vitrées d’entrée.",
+   "altText": "Terrasse couverte sous un toit vert. De chaque côté descendent des escaliers aux murs rouges ; devant, des portes vitrées ouvertes vers l’intérieur et un banc en bois.",
+   "validation": {
+    "notes": "Position et liaisons déduites des photos ; à valider sur place."
+   }
+  },
+  "recepcion": {
+   "name": "Hall d’accueil",
+   "description": "Hall d’entrée au sol en damier, fauteuils, drapeaux et portes vers la cour.",
+   "altText": "Grand hall au sol en damier noir et blanc et carrelage rougeâtre. On y voit des fauteuils noirs, une vitrine, des drapeaux et des portes vitrées portant l’inscription SALIDA (sortie).",
+   "validation": {
+    "notes": "Position et liaisons déduites des photos ; à valider sur place."
+   }
+  },
+  "galeria-patio": {
+   "name": "Galerie près de la cour",
+   "description": "Galerie couverte qui borde une cour pavée de rouge, avec des gradins.",
+   "altText": "Couloir couvert au plafond de métal vert. D’un côté s’ouvre une cour au sol rouge avec des gradins ; aux deux extrémités, des portes portent les inscriptions ENTRADA (entrée) et SALIDA (sortie).",
+   "validation": {
+    "notes": "Position et liaisons déduites des photos ; à valider sur place."
+   }
+  },
+  "pasillo-ingreso": {
+   "name": "Couloir d’accès aux salles",
+   "description": "Couloir couvert avec des baies intérieures et un côté ouvert sur la cour.",
+   "altText": "Long couloir au toit vert. À gauche, une baie vitrée avec des rideaux rouges ; à droite, un espace ouvert sur la cour avec des tables et des chaises.",
+   "validation": {
+    "notes": "Position et liaisons déduites des photos ; à valider sur place."
+   }
+  },
+  "pasillo-sala-05": {
+   "name": "Couloir vers les salles",
+   "description": "Couloir avec plinthe verte, portes en bois et empreintes rouges de distanciation au sol.",
+   "altText": "Couloir aux murs crème avec une plinthe en céramique verte. On voit des portes en bois, la plaque de la salle 05, des affiches d’information et des empreintes rouges peintes au sol.",
+   "validation": {
+    "notes": "Position et liaisons déduites des photos ; à valider sur place."
+   }
+  },
+  "pasillo-central-1": {
+   "name": "Couloir central (1)",
+   "description": "Couloir au toit translucide, vitrines d’information et portes en bois.",
+   "altText": "Couloir lumineux au toit translucide et aux poutres courbes en bois. Sur les côtés, des portes en bois et des vitrines d’information des disciplines Mathématiques et Physique.",
+   "validation": {
+    "notes": "Position et liaisons déduites des photos ; à valider sur place."
+   }
+  },
+  "pasillo-central-2": {
+   "name": "Couloir central (2)",
+   "description": "Suite du couloir central, avec des portes en bois et des planches encadrées.",
+   "altText": "Couloir au toit translucide. Sur le mur, des portes doubles en bois et des planches encadrées ; le couloir se poursuit dans les deux directions.",
+   "validation": {
+    "notes": "Position et liaisons déduites des photos ; à valider sur place."
+   }
+  },
+  "pasillo-central-3": {
+   "name": "Couloir central (3)",
+   "description": "Galerie de planches encadrées portant les noms scientifiques d’espèces naturelles.",
+   "altText": "Couloir avec des planches encadrées au mur. On peut lire des titres comme Evernia prunastri et Panaeolus foenisecii. À droite, des portes en bois.",
+   "validation": {
+    "notes": "Position et liaisons déduites des photos ; à valider sur place."
+   }
+  },
+  "pasillo-central-4": {
+   "name": "Couloir central (4)",
+   "description": "Fin du couloir de planches, avec des panneaux d’information et l’ouverture vers la cour couverte.",
+   "altText": "Couloir avec des planches encadrées à gauche et des panneaux d’information à droite. Au fond s’ouvre un espace plus sombre, qui correspond à la cour couverte.",
+   "validation": {
+    "notes": "Position et liaisons déduites des photos ; à valider sur place."
+   }
+  },
+  "patio-cubierto": {
+   "name": "Cour couverte",
+   "description": "Espace couvert de rencontre avec des tables, des casiers et un escalier rouge.",
+   "altText": "Vaste espace couvert sous un toit de métal vert. On y voit des tables avec des chaises de couleur, des meubles en bois, des casiers et un escalier rouge au fond. Les personnes ont été floutées.",
+   "validation": {
+    "notes": "Position et liaisons déduites des photos ; à valider sur place."
+   }
+  },
+  "circulacion-casilleros": {
+   "name": "Circulation avec casiers",
+   "description": "Couloir vitré avec des casiers métalliques et vue sur la cour.",
+   "altText": "Couloir avec des casiers métalliques à droite et des portes noires portant l’inscription SALIDA (sortie). À gauche, on voit des tables rouges et orange dans une cour couverte.",
+   "validation": {
+    "notes": "Position et liaisons déduites des photos ; à valider sur place."
+   }
+  },
+  "pasillo-vidriado": {
+   "name": "Couloir vitré",
+   "description": "Couloir avec des baies donnant sur une cour couverte, des casiers et des portes noires.",
+   "altText": "Couloir avec des baies en aluminium à gauche et des casiers métalliques à droite. Au fond, le couloir se poursuit avec des empreintes rouges au sol.",
+   "validation": {
+    "notes": "Position et liaisons déduites des photos ; à valider sur place."
+   }
+  },
+  "acceso-industria-40": {
+   "name": "Accès à l’Industrie 4.0",
+   "description": "Porte noire portant l’inscription « MENCIÓN 4.0 », sur le côté du couloir.",
+   "altText": "Couloir aux murs blancs et crème. Au centre, une porte double noire portant l’inscription MENCIÓN 4.0 ; à sa droite, une affiche d’information et un extincteur.",
+   "validation": {
+    "notes": "Position et liaisons déduites des photos ; à valider sur place."
+   }
+  },
+  "industria-40-ingreso": {
+   "name": "Industrie 4.0 · Entrée de la salle",
+   "description": "Premier aperçu de la salle : tables blanches, ordinateurs et un panneau jaune sur l’Industrie 4.0.",
+   "altText": "Salle aux murs blancs carrelés. On y voit de longues tables blanches, certaines courbes, des chaises de couleur, des ordinateurs au fond et un panneau jaune avec un diagramme circulaire intitulé 4.0. La porte d’entrée est dans le dos.",
+   "validation": {
+    "notes": "Position et liaisons déduites des photos ; à valider sur place."
+   }
+  },
+  "industria-40-estacion": {
+   "name": "Industrie 4.0 · Station d’entraînement",
+   "description": "Secteur avec une station modulaire rouge et noire, des baies à rideaux et des tableaux.",
+   "altText": "Secteur de la salle avec des baies à rideaux, un ordinateur sur une table métallique et une station modulaire de composants rouges et noirs posée sur un meuble. Au fond, des tableaux et des tables.",
+   "validation": {
+    "notes": "Position et liaisons déduites des photos ; à valider sur place."
+   }
+  },
+  "industria-40-computacion": {
+   "name": "Industrie 4.0 · Secteur informatique",
+   "description": "Rangée d’ordinateurs et une maquette portant l’inscription « MAQUETA 4.0 ».",
+   "altText": "Salle avec une longue table blanche garnie d’ordinateurs et de chaises jaunes et rouges. À droite, sur une table métallique, une maquette portant l’inscription MAQUETA 4.0.",
+   "validation": {
+    "notes": "Position et liaisons déduites des photos ; à valider sur place."
+   }
+  },
+  "industria-40-fabricacion": {
+   "name": "Industrie 4.0 · Secteur fabrication",
+   "description": "Équipements noirs et orange près de la porte, avec de longues tables au centre.",
+   "altText": "Salle avec une longue table blanche au centre et, à gauche, des équipements noirs au boîtier orange. Au fond, une porte noire, un tableau blanc et une chaise de bureau.",
+   "validation": {
+    "notes": "Position et liaisons déduites des photos ; à valider sur place."
+   }
+  },
+  "industria-40-central": {
+   "name": "Industrie 4.0 · Zone centrale",
+   "description": "Une autre prise de vue du centre de la salle, très proche de la précédente.",
+   "altText": "Vue du centre de la salle, semblable à celle du secteur fabrication mais depuis un point très proche. On voit la longue table, les équipements noirs et orange, et le tableau.",
+   "validation": {
+    "notes": "Position et liaisons déduites des photos ; à valider sur place."
+   }
+  },
+  "industria-40-panel": {
+   "name": "Industrie 4.0 · Panneau d’information",
+   "description": "Panneau jaune avec un diagramme circulaire de technologies, près de la porte de la salle.",
+   "altText": "Grand panneau jaune sur un support métallique, avec un diagramme circulaire d’icônes technologiques et le chiffre 4.0. À côté, une porte noire et un tableau blanc à bordure orange.",
+   "validation": {
+    "notes": "Position et liaisons déduites des photos ; à valider sur place."
+   }
+  },
+  "pasillo-escalera-casilleros": {
+   "name": "Couloir avec escalier et casiers",
+   "description": "Couloir couvert à toit vert, avec des casiers métalliques, un escalier vers un deuxième niveau et des portes en bois.",
+   "altText": "Couloir couvert sous un toit courbe de couleur verte. À gauche, des blocs de casiers métalliques avec cadenas et une porte en bois ; au centre, un escalier aux rampes rouges ; à droite, une porte et un panneau en bois.",
+   "validation": {
+    "notes": "Position et liaisons déduites des photos et de l’ordre des prises de vue ; à valider sur place."
+   }
+  },
+  "pasillo-sala-02": {
+   "name": "Couloir devant la salle 02",
+   "description": "Couloir couvert le long de la cour. La porte en bois portant l’inscription « SALA 02 » est ouverte vers l’intérieur.",
+   "altText": "Couloir couvert donnant sur la cour, avec un banc en bois et un panneau mural à droite. Au centre, une porte en bois portant l’inscription « SALA 02 », ouverte sur une salle de classe.",
+   "validation": {
+    "notes": "Position et liaisons déduites des photos et de l’ordre des prises de vue ; à valider sur place."
+   }
+  },
+  "sala-frances-acceso": {
+   "name": "Salle de français · Entrée et coin du Petit Prince",
+   "description": "Vue depuis la porte : figures en papier mâché du Petit Prince et du renard, tableau blanc et rangées de pupitres.",
+   "altText": "Salle de classe lumineuse aux rideaux orangés. À gauche, deux figures en papier mâché du Petit Prince et d’un renard sur une tenture rose, près d’un tableau blanc. Au fond, des rangées de pupitres, un projecteur au plafond et une fresque peinte.",
+   "validation": {
+    "notes": "Position et liaisons déduites des photos et de l’ordre des prises de vue ; à valider sur place."
+   }
+  },
+  "sala-frances-centro": {
+   "name": "Salle de français · Centre de la salle et fresque",
+   "description": "Depuis le centre de la salle, on voit la fresque du « Petit Prince », un calendrier mensuel en français et l’étagère de matériel.",
+   "altText": "Salle de classe vue depuis le centre. Sur le mur du fond, une grande fresque du Petit Prince surmontée d’une phrase manuscrite, un téléviseur, un calendrier mensuel et un plan. Sur les côtés, des pupitres bleus et blancs.",
+   "validation": {
+    "notes": "Position et liaisons déduites des photos et de l’ordre des prises de vue ; à valider sur place."
+   }
+  },
+  "sala-frances-fondo": {
+   "name": "Salle de français · Fond de la salle et fresque du village",
+   "description": "Le mur du fond porte une fresque peinte d’un village avec des personnages de bande dessinée, une carte de la France et des étagères.",
+   "altText": "Fond de la salle de classe. Sur le mur, une fresque peinte d’un village entouré de campagne, avec des personnages de bande dessinée ; à droite, une carte de la France, une porte en bois et des étagères blanches. Devant, des pupitres.",
+   "validation": {
+    "notes": "Position et liaisons déduites des photos et de l’ordre des prises de vue ; à valider sur place."
+   }
+  },
+  "sala-frances-escritorio": {
+   "name": "Salle de français · Bureau de l’enseignant",
+   "description": "Secteur du bureau de l’enseignant, avec ordinateur, imprimante, une affiche décorative en français et les rideaux des fenêtres.",
+   "altText": "Bureau en bois avec un ordinateur, une imprimante multifonction et des accessoires de bureau, près de grandes baies aux rideaux orangés. Sur le mur, une affiche sombre avec des phrases en français. Au fond, des rangées de pupitres.",
+   "validation": {
+    "notes": "Position et liaisons déduites des photos et de l’ordre des prises de vue ; à valider sur place."
+   }
+  },
+  "sala-frances-pizarra": {
+   "name": "Salle de français · Tableau, calendrier et porte",
+   "description": "Depuis le coin du tableau, on voit le calendrier « JEUDI 3 DÉCEMBRE », la porte à deux battants et les figures du Petit Prince et du renard.",
+   "altText": "Salle de classe vue depuis le côté du tableau. À droite, une porte en bois à deux battants avec un calendrier en bois indiquant « Calendrier, jeudi, 3, décembre » et la figure du Petit Prince. À gauche, le tableau blanc et le renard en papier mâché.",
+   "validation": {
+    "notes": "Position et liaisons déduites des photos et de l’ordre des prises de vue ; à valider sur place."
+   }
+  }
+ }
+}

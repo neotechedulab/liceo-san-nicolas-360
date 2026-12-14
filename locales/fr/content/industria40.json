@@ -1,0 +1,77 @@
+{
+ "competencias21": [
+  { "title": "Pensée critique", "text": "Analyser des données et évaluer des solutions avant de décider." },
+  { "title": "Créativité", "text": "Imaginer et prototyper de nouvelles idées." },
+  { "title": "Collaboration", "text": "Travailler en équipe, avec des rôles différents, vers un objectif commun." },
+  { "title": "Littératie numérique", "text": "Utiliser et comprendre les outils technologiques avec discernement." },
+  { "title": "Résolution de problèmes", "text": "Transformer un défi réel en étapes concrètes et vérifiables." }
+ ],
+ "concepts": {
+  "iot": {
+   "title": "Internet des objets (IoT)",
+   "que": "C’est l’idée que des objets du quotidien, comme des capteurs, des machines ou des instruments, se connectent à internet pour envoyer et recevoir des données.",
+   "como": "Un capteur mesure quelque chose (température, lumière, mouvement), une petite carte envoie la donnée par le réseau et un programme l’affiche ou décide quoi faire. C’est comme un thermomètre qui, en plus de mesurer, prévient tout seul.",
+   "educacion": "Proposition : les élèves construisent une station qui mesure l’humidité d’un pot de plante et publie les valeurs sur un écran, afin de décider quand arroser."
+  },
+  "robotica": {
+   "title": "Robotique",
+   "que": "C’est la conception et l’utilisation de machines programmables qui réalisent des tâches, seules ou aux côtés des personnes.",
+   "como": "Un robot combine des capteurs (qui perçoivent), un contrôleur (qui décide selon un programme) et des actionneurs comme des moteurs (qui exécutent le mouvement).",
+   "educacion": "Proposition : un défi dans lequel un robot simple doit parcourir un circuit, chaque groupe ajustant son programme jusqu’à y parvenir."
+  },
+  "automatizacion": {
+   "title": "Automatisation",
+   "que": "C’est faire en sorte qu’un processus se répète de façon autonome, avec peu d’intervention humaine, en suivant des règles définies.",
+   "como": "Un contrôleur vérifie des conditions (« si le niveau est bas… ») et déclenche des actions (« …alors on met la pompe en marche »). Ce schéma « si… alors » s’applique dans les chaînes de production et dans les appareils du quotidien.",
+   "educacion": "Proposition : concevoir sur papier le déroulement d’un processus (par exemple un portail ou un arrosage) puis le simuler avec des blocs de programmation."
+  },
+  "ia": {
+   "title": "Intelligence artificielle (IA)",
+   "que": "Ce sont des systèmes qui apprennent des régularités à partir de données pour classer, prédire ou recommander.",
+   "como": "On entraîne un modèle avec de nombreux exemples ; ensuite, face à une donnée nouvelle, le modèle propose une réponse. Il peut se tromper, c’est pourquoi il a besoin d’une relecture humaine.",
+   "educacion": "Proposition : entraîner un classificateur d’images simple avec du matériel propre et discuter en classe de ses réussites, de ses erreurs et de ses biais."
+  },
+  "sensores-actuadores": {
+   "title": "Capteurs et actionneurs",
+   "que": "Les capteurs transforment quelque chose du monde physique en signal ; les actionneurs transforment un signal en action physique.",
+   "como": "Un capteur de distance « voit » un obstacle ; le contrôleur l’interprète ; un moteur (actionneur) freine ou tourne.",
+   "educacion": "Proposition : construire un circuit dans lequel un capteur de lumière allume une lampe à la tombée de la nuit, en identifiant l’entrée, le traitement et la sortie."
+  },
+  "fabricacion-digital": {
+   "title": "Fabrication numérique",
+   "que": "C’est produire des objets à partir de fichiers de conception, avec des machines pilotées par ordinateur.",
+   "como": "On modélise une pièce dans un logiciel, on prépare le fichier et la machine l’exécute avec précision, par exemple en découpant, en gravant ou en construisant couche par couche.",
+   "educacion": "Proposition : concevoir un porte-clés ou une pièce de rechange, comparer la conception avec l’objet réel et améliorer la version suivante."
+  },
+  "impresion-3d": {
+   "title": "Impression 3D",
+   "que": "C’est une forme de fabrication numérique qui crée des objets en ajoutant de la matière couche par couche.",
+   "como": "Un modèle 3D est « découpé » en fines couches et l’imprimante les dépose ou les solidifie l’une sur l’autre jusqu’à former la pièce.",
+   "educacion": "Proposition : imprimer la maquette d’un mécanisme et l’utiliser pour expliquer comment le mouvement se transmet."
+  },
+  "realidad-virtual": {
+   "title": "Réalité virtuelle et augmentée",
+   "que": "La réalité virtuelle plonge la personne dans un environnement numérique ; la réalité augmentée superpose des informations numériques au monde réel.",
+   "como": "Un casque suit le mouvement de la tête et met à jour l’image en temps réel pour que l’environnement semble vous entourer. Cette visite à 360° est une porte d’entrée vers cette idée.",
+   "educacion": "Proposition : visiter virtuellement un espace difficile d’accès, puis le décrire ou le comparer avec un plan ou une maquette."
+  },
+  "programacion": {
+   "title": "Programmation",
+   "que": "C’est écrire des instructions précises pour qu’un ordinateur ou une machine les exécute.",
+   "como": "Un programme se compose d’étapes, de décisions et de répétitions. On le teste, on repère les erreurs et on l’améliore jusqu’à ce qu’il fonctionne comme prévu.",
+   "educacion": "Proposition : résoudre un problème du quotidien avec un algorithme, d’abord « débranché » (sur papier), puis dans un langage par blocs."
+  },
+  "ciberfisicos": {
+   "title": "Systèmes cyber-physiques",
+   "que": "Ce sont des systèmes où le monde physique (machines, capteurs) et le monde numérique (logiciels, données) fonctionnent comme un tout coordonné.",
+   "como": "Les capteurs envoient des données, le logiciel les analyse et donne des ordres aux machines ; puis le résultat est de nouveau mesuré, formant un cycle continu.",
+   "educacion": "Proposition : modéliser avec une maquette ou un schéma comment une donnée mesurée change le comportement d’une machine et expliquer le cycle complet."
+  },
+  "nube-datos": {
+   "title": "Cloud et analyse de données (Big Data)",
+   "que": "Le cloud permet de stocker et de traiter des informations sur des serveurs distants ; l’analyse de grands volumes de données (Big Data) y cherche des régularités utiles.",
+   "como": "Les appareils envoient leurs mesures vers le cloud, où elles sont stockées. Puis elles sont triées, représentées en graphiques et analysées pour détecter des tendances ou des pannes avant qu’elles ne se produisent.",
+   "educacion": "Proposition : recueillir des données de la classe (par exemple la température de la salle pendant une semaine), les représenter en graphiques et tirer des conclusions fondées sur des preuves."
+  }
+ }
+}

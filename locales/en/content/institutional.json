@@ -1,0 +1,47 @@
+{
+ "name": "Liceo Bicentenario de Excelencia Polivalente San Nicolás",
+ "tagline": "Leadership, Innovation, Diversity",
+ "location": "San Nicolás, Ñuble Region, Chile",
+ "address": "Balmaceda #462, San Nicolás",
+ "vision": "A school that shapes the young entrepreneurs of tomorrow.",
+ "mission": "To be a benchmark of quality education in the comprehensive development of its students, fostering values and skills.",
+ "values": ["Love", "Freedom", "Honesty", "Solidarity", "Responsibility", "Tolerance"],
+ "history": [
+  { "text": "Founded as Liceo C-93, originating from School G-193." },
+  { "text": "Full school day; upper secondary education is organised into Scientific-Humanistic and Technical-Vocational tracks." },
+  { "text": "Renamed Liceo Polivalente San Nicolás." },
+  { "text": "Receives the distinction of Liceo Bicentenario de Excelencia (Bicentennial School of Excellence)." }
+ ],
+ "pillars": {
+  "formacion": { "title": "Comprehensive education", "text": "The school's mission aims at a comprehensive education that develops values and skills in every student." },
+  "excelencia": { "title": "Educational excellence", "text": "The school holds the distinction of Liceo Bicentenario de Excelencia, obtained in 2010 according to its historical overview." },
+  "emprendimiento": { "title": "Entrepreneurship", "text": "Its vision is to be a school that “shapes the young entrepreneurs of tomorrow”, with an innovative and dynamic attitude." },
+  "innovacion": { "title": "Technological innovation", "text": "An educational hallmark that incorporates programming, robotics, mechatronics and other computer sciences from pre-kindergarten to 4th year of upper secondary." },
+  "talentos": { "title": "Talent development", "text": "The hallmark of skills and competencies, together with the scientific-humanistic and technical-vocational offering, allows students to discover and shape their interests." }
+ },
+ "sellos": [
+  "Flexible Groupings and Open Classrooms",
+  "Plurilingualism",
+  "Inclusive Education",
+  "Development of Skills and Competencies",
+  "Entrepreneurship and Technological Innovation"
+ ],
+ "tp": {
+  "text": "In the 3rd and 4th years of upper secondary the school offers scientific-humanistic and technical-vocational educational pathways. According to its website, technical-vocational training adapts to changes in new technologies and Industry 4.0.",
+  "specialties": ["Industrial Chemistry", "Furniture and Wood Finishing", "Industrial Food Processing and Gastronomy"]
+ },
+ "industria40": {
+  "general": "According to the Institutional Educational Project 2025, the school is carrying out an “Education 4.0” project financed by the Regional Government (GORE) that aims to put robotics, mechatronics and automation into operation. The project states that the commissioning of the equipment began in April 2024 in the EIA1 Laboratory of the Industrial Food Processing specialty.",
+  "cuentaPublica": "The 2024 Public Management Report mentions teacher training in Industry 4.0 technologies and the implementation of Industry 4.0 laboratories in computing, robotics and technology.",
+  "salaNuevaNota": "The exact relationship between this institutional project and the room photographed for this prototype (“Innovation in Industry 4.0”) must be confirmed by the school. The equipment shown in the tour is described only according to what can be seen in the photographs."
+ },
+ "inclusion": "The school declares an inclusive education, open to social, cultural, ideological, religious and gender diversity, from pre-kindergarten to 4th year of upper secondary.",
+ "dedication": {
+  "title": "A contribution to our educational community",
+  "paragraphs": [
+   "This immersive experience has been developed by NeoTech EduLab SpA as a contribution to the Liceo Bicentenario de Excelencia Polivalente San Nicolás, with the aim of strengthening educational outreach, bringing its spaces closer to the community and contributing to the promotion of technological innovation.",
+   "The initiative seeks to open up new possibilities for getting to know, exploring and sharing the learning spaces that are part of the educational community."
+  ],
+  "disclaimer": "Prototype under review. It does not yet have institutional authorisation for publication and has not been officially received by the school."
+ }
+}

@@ -1,0 +1,183 @@
+<!doctype html>
+<html lang="es-CL" data-i18n-title="home.liceo-san-nicolas-360-recorrido">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self' data: blob:; font-src 'self'; connect-src 'self'; media-src 'self' blob:; worker-src 'self' blob:; object-src 'none'; base-uri 'self'; form-action 'self'">
+<meta name="referrer" content="strict-origin-when-cross-origin">
+<meta name="theme-color" content="#040c51">
+<title>Liceo San Nicolás 360° · Recorrido virtual inmersivo</title>
+<meta name="description" content="Recorre en 360° los espacios del Liceo Bicentenario de Excelencia Polivalente San Nicolás, desde el acceso principal hasta la sala de Innovación en la Industria 4.0 y la Sala de Francés. Prototipo desarrollado por NeoTech EduLab SpA." data-i18n-attr="content:home.recorre-en-360-los-espacios">
+<meta name="robots" content="noindex, nofollow">
+<link rel="icon" type="image/png" href="assets/icons/favicon-64.png">
+<link rel="apple-touch-icon" href="assets/icons/apple-touch-icon.png">
+<link rel="preload" href="assets/fonts/manrope-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="assets/css/base.css">
+<link rel="stylesheet" href="assets/css/site.css">
+<script src="assets/js/prefs.js"></script>
+</head>
+<body>
+<a class="skip-link" href="#contenido" data-i18n="home.saltar-al-contenido">Saltar al contenido</a>
+
+<header class="site-header">
+  <div class="wrap">
+    <a class="brand" href="index.html" aria-label="Liceo San Nicolás 360°, inicio" data-i18n-attr="aria-label:home.liceo-san-nicolas-360-inicio">
+      <img src="assets/logos/escudo-liceo-256.png" width="46" height="46" alt="Escudo del Liceo Bicentenario de Excelencia Polivalente San Nicolás" data-i18n-attr="alt:home.escudo-del-liceo-bicentenario-de">
+      <span class="brand-text"><strong>Liceo San Nicolás <b>360°</b></strong><small data-i18n="home.recorrido-virtual">Recorrido virtual</small></span>
+    </a>
+    <button class="menu-btn" type="button" aria-expanded="false" aria-controls="site-nav" aria-label="Abrir menú" data-i18n-attr="aria-label:home.abrir-menu">
+      <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg>
+    </button>
+    <nav id="site-nav" class="nav" aria-label="Principal" data-i18n-attr="aria-label:home.principal">
+      <a href="index.html" aria-current="page" data-i18n="home.inicio">Inicio</a>
+      <a href="tour.html" data-i18n="home.explorar-tour">Explorar tour</a>
+      <a href="industria-4-0.html" data-i18n="tour.industria-4-0">Industria 4.0</a>
+      <a href="index.html#liceo" data-i18n="home.sobre-el-liceo">Sobre el liceo</a>
+      <a href="acerca.html" data-i18n="home.acerca-del-proyecto">Acerca del proyecto</a>
+      <a class="btn" href="tour.html" data-i18n="home.iniciar-recorrido">Iniciar recorrido</a>
+    </nav>
+  </div>
+</header>
+
+<main id="contenido">
+  <!-- HERO -->
+  <section class="hero" aria-labelledby="hero-title">
+    <div class="hero__bg"><img src="assets/images/hero-acceso.jpg" alt="" width="1920" height="1080" fetchpriority="high"></div>
+    <img class="hero__logo" src="assets/logos/escudo-liceo.png" width="148" height="148" alt="">
+    <div class="wrap hero__grid">
+      <div>
+        <div class="hero__kicker">
+          <span class="chip chip--glass" data-i18n="home.liceo-bicentenario-de-excelencia-polivalente">Liceo Bicentenario de Excelencia Polivalente San Nicolás</span>
+          <span class="chip chip--warn" data-i18n="home.proto-chip">Prototipo v1.2.0</span>
+        </div>
+        <h1 id="hero-title"><span data-i18n="home.h1-a">El futuro de la</span> <em data-i18n="home.educacion">educación</em> <span data-i18n="home.h1-b">comienza aquí.</span></h1>
+        <p class="lead" data-i18n="home.descubre-el-liceo-bicentenario-de">Descubre el Liceo Bicentenario de Excelencia Polivalente San Nicolás mediante una experiencia virtual inmersiva que te invita a conocer sus espacios, su identidad y su compromiso con la innovación educativa.</p>
+        <div class="hero__cta">
+          <a class="btn" href="tour.html"><span data-i18n="home.iniciar-recorrido-360">Iniciar recorrido 360°</span> <svg class="ico" width="20" height="20" aria-hidden="true"><use href="assets/icons/lucide-sprite.svg#i-arrow-right"/></svg></a>
+          <a class="btn btn--ghost" href="industria-4-0.html" data-i18n="home.conocer-industria-4-0">Conocer Industria 4.0</a>
+        </div>
+      </div>
+      <aside class="status-card" aria-labelledby="status-title">
+        <h2 id="status-title"><span class="dot" aria-hidden="true"></span><span data-i18n="home.stats-title">El recorrido, en números</span></h2>
+        <dl class="stats" id="stats" aria-live="polite"><div class="stat"><dt data-i18n="home.cargando-datos">Cargando datos…</dt><dd>–</dd></div></dl>
+        <ul class="status-list" id="status-list"></ul>
+      </aside>
+    </div>
+  </section>
+
+  <!-- ESPACIOS DESTACADOS -->
+  <section class="section" id="espacios" aria-labelledby="espacios-title">
+    <div class="wrap">
+      <div class="spaces-head">
+        <div>
+          <span class="eyebrow" data-i18n="home.espacios-destacados">Espacios destacados</span>
+          <h2 class="h2" id="espacios-title" data-i18n="home.entra-a-los-lugares-realmente">Entra a los lugares realmente fotografiados</h2>
+          <p class="lead" data-i18n="home.cada-tarjeta-abre-el-recorrido">Cada tarjeta abre el recorrido en ese espacio. Solo se muestran escenas que existen en las panorámicas capturadas.</p>
+        </div>
+        <a class="btn btn--outline" href="tour.html" data-i18n="home.ver-todas-las-escenas">Ver todas las escenas</a>
+      </div>
+      <div class="spaces-grid" id="spaces-grid" aria-live="polite"></div>
+      <noscript><p class="note-box">Este sitio necesita JavaScript para el recorrido 360°. <a href="tour.html">Abrir la versión textual del recorrido</a>.</p></noscript>
+    </div>
+  </section>
+
+  <!-- INDUSTRIA 4.0 -->
+  <section class="section teaser dark" id="industria" aria-labelledby="ind-title">
+    <div class="wrap teaser__grid">
+      <div>
+        <span class="eyebrow" data-i18n="home.espacio-protagonista">Espacio protagonista</span>
+        <h2 class="display" id="ind-title" data-i18n="home.innovacion-en-la-industria-4">Innovación en la Industria 4.0</h2>
+        <p class="lead" data-i18n="home.recorre-la-sala-y-aprende">Recorre la sala y aprende, con explicaciones breves, qué son la automatización, la robótica, el internet de las cosas o la inteligencia artificial, y cómo pueden conectarse con el aprendizaje.</p>
+        <div class="tech-tags" id="tech-tags"></div>
+        <div class="hero__cta">
+          <a class="btn" href="industria-4-0.html" data-i18n="home.explorar-la-seccion">Explorar la sección</a>
+          <a class="btn btn--ghost" href="tour.html?scene=industria-40-ingreso" data-i18n="home.entrar-a-la-sala-en">Entrar a la sala en 360°</a>
+        </div>
+      </div>
+      <div class="teaser__media reveal"><img src="assets/images/hero-industria-sala.jpg" width="1920" height="1080" loading="lazy" alt="Interior de la sala de Innovación en la Industria 4.0: mesas blancas, computadores y paneles en los muros." data-i18n-attr="alt:home.interior-de-la-sala-de"></div>
+    </div>
+  </section>
+
+  <!-- CÓMO EXPLORAR -->
+  <section class="section" aria-labelledby="modos-title">
+    <div class="wrap">
+      <span class="eyebrow" data-i18n="home.como-explorar">Cómo explorar</span>
+      <h2 class="h2" id="modos-title" data-i18n="home.tres-maneras-de-recorrer-el">Tres maneras de recorrer el liceo</h2>
+      <div class="modes" style="margin-top:2rem">
+        <article class="mode" style="background:var(--ink);color:var(--on-dark)"><div class="ico-wrap"><svg class="ico" width="26" height="26" aria-hidden="true"><use href="assets/icons/lucide-sprite.svg#i-compass"/></svg></div><h3 data-i18n="home.exploracion-libre">Exploración libre</h3><p data-i18n="home.gira-haz-zoom-y-salta">Gira, haz zoom y salta de una escena a otra con las flechas del piso, el mapa o la lista de escenas.</p></article>
+        <article class="mode" style="background:var(--ink);color:var(--on-dark)"><div class="ico-wrap"><svg class="ico" width="26" height="26" aria-hidden="true"><use href="assets/icons/lucide-sprite.svg#i-route"/></svg></div><h3 data-i18n="tour.recorrido-guiado">Recorrido guiado</h3><p data-i18n="home.sigue-paso-a-paso-la">Sigue paso a paso la ruta desde el acceso principal hasta la sala de Industria 4.0, con indicaciones claras y sin movimientos bruscos.</p></article>
+        <article class="mode" style="background:var(--ink);color:var(--on-dark)"><div class="ico-wrap"><svg class="ico" width="26" height="26" aria-hidden="true"><use href="assets/icons/lucide-sprite.svg#i-glasses"/></svg></div><h3 data-i18n="home.movil-y-realidad-virtual">Móvil y realidad virtual</h3><p data-i18n="home.usa-el-giroscopio-del-telefono">Usa el giroscopio del teléfono o, si tu visor lo permite, el modo inmersivo WebXR. Siempre hay una versión textual accesible.</p></article>
+      </div>
+    </div>
+  </section>
+
+  <!-- SOBRE EL LICEO -->
+  <section class="section" id="liceo" style="background:var(--paper)" aria-labelledby="liceo-title">
+    <div class="wrap about-grid">
+      <div>
+        <span class="eyebrow" data-i18n="home.sobre-el-liceo">Sobre el liceo</span>
+        <h2 class="h2" id="liceo-title" data-i18n="home.liderazgo-vanguardia-diversidad">Liderazgo, Vanguardia, Diversidad</h2>
+        <div class="quote reveal">
+          <h3 data-i18n="home.vision">Visión</h3>
+          <blockquote id="vision"></blockquote>
+          <h3 data-i18n="home.mision">Misión</h3>
+          <p id="mission"></p>
+          <div class="values" id="values" aria-label="Valores del liceo" data-i18n-attr="aria-label:home.valores-del-liceo"></div>
+        </div>
+        <ol class="timeline" id="timeline" aria-label="Hitos de su historia" data-i18n-attr="aria-label:home.hitos-de-su-historia"></ol>
+        <p style="margin-top:1.6rem"><a class="btn btn--outline" href="https://liceosannicolas.cl/" target="_blank" rel="noopener noreferrer"><span data-i18n="home.visitar-el-sitio-oficial">Visitar el sitio oficial</span> <svg class="ico" width="18" height="18" aria-hidden="true"><use href="assets/icons/lucide-sprite.svg#i-external-link"/></svg><span class="sr-only" data-i18n="home.se-abre-en-una-pestana">(se abre en una pestaña nueva)</span></a></p>
+      </div>
+      <div class="pillars" id="pillars"></div>
+    </div>
+  </section>
+
+  <!-- DEDICATORIA -->
+  <section class="section dedication" id="aporte" aria-labelledby="aporte-title">
+    <div class="wrap">
+      <div class="dedication__box">
+        <img src="assets/logos/escudo-liceo-256.png" width="130" height="130" alt="Escudo del liceo" loading="lazy" data-i18n-attr="alt:home.escudo-del-liceo">
+        <div>
+          <span class="eyebrow" data-i18n="home.con-carino-para-la-comunidad">Con cariño para la comunidad</span>
+          <h2 class="h2" id="aporte-title" data-i18n="home.un-aporte-a-nuestra-comunidad">Un aporte a nuestra comunidad educativa</h2>
+          <div id="dedication-text"></div>
+          <p class="disclaimer" id="dedication-disclaimer" role="note"></p>
+          <p class="by"><span data-i18n="home.by">Desarrollado por</span> <strong data-i18n="home.neotech-edulab-spa">NeoTech EduLab SpA</strong> · <a href="https://neotechedulab.cl/" target="_blank" rel="noopener noreferrer">neotechedulab.cl<span class="sr-only" data-i18n="home.se-abre-en-una-pestana"> (se abre en una pestaña nueva)</span></a></p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- COMPARTIR / QR -->
+  <section class="section" id="compartir" aria-labelledby="compartir-title">
+    <div class="wrap share">
+      <div>
+        <span class="eyebrow" data-i18n="home.compartir">Compartir</span>
+        <h2 class="h2" id="compartir-title" data-i18n="home.lleva-el-recorrido-en-tu">Lleva el recorrido en tu bolsillo</h2>
+        <p class="lead" data-i18n="home.cuando-el-recorrido-cuente-con">Cuando el recorrido cuente con una dirección pública validada y la autorización del liceo, aquí aparecerá un código QR para abrirlo desde cualquier teléfono.</p>
+        <ul class="pill-list" aria-label="Formatos previstos" data-i18n-attr="aria-label:home.formatos-previstos"><li class="chip" data-i18n="home.qr-en-png">QR en PNG</li><li class="chip" data-i18n="home.qr-en-svg">QR en SVG</li><li class="chip" data-i18n="home.afiche-a4">Afiche A4</li><li class="chip" data-i18n="home.tarjeta-del-recorrido">Tarjeta del recorrido</li></ul>
+      </div>
+      <div class="qr-slot" id="qr-slot" role="status"></div>
+    </div>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="grid">
+      <div>
+        <a class="brand" href="index.html"><img src="assets/logos/escudo-liceo-256.png" width="46" height="46" alt=""><span class="brand-text"><strong>Liceo San Nicolás <b>360°</b></strong><small data-i18n="home.explora-descubre-y-conecta">Explora, descubre y conecta</small></span></a>
+        <p style="margin-top:1rem;max-width:42ch" data-i18n="home.una-experiencia-inmersiva-para-conocer">Una experiencia inmersiva para conocer nuestro liceo.</p>
+      </div>
+      <div><h3 data-i18n="home.recorrer">Recorrer</h3><ul><li><a href="tour.html" data-i18n="home.explorar-tour-360">Explorar tour 360°</a></li><li><a href="tour.html?modo=guiado" data-i18n="tour.recorrido-guiado">Recorrido guiado</a></li><li><a href="tour.html?modo=texto" data-i18n="home.version-textual">Versión textual</a></li><li><a href="industria-4-0.html" data-i18n="tour.industria-4-0">Industria 4.0</a></li></ul></div>
+      <div><h3 data-i18n="home.mas-informacion">Más información</h3><ul><li><a href="acerca.html" data-i18n="home.acerca-del-proyecto">Acerca del proyecto</a></li><li><a href="https://liceosannicolas.cl/" target="_blank" rel="noopener noreferrer" data-i18n="home.sitio-oficial-del-liceo">Sitio oficial del liceo</a></li><li><a href="https://neotechedulab.cl/" target="_blank" rel="noopener noreferrer" data-i18n="home.neotech-edulab-spa">NeoTech EduLab SpA</a></li></ul></div>
+    </div>
+    <div class="fine">
+      <span class="credit" data-i18n="home.desarrollado-por-neotech-edulab-spa">Desarrollado por NeoTech EduLab SpA</span>
+      <span data-i18n="home.proto-foot">v1.2.0 · Prototipo institucional, diciembre de 2026 · Sin autorización de publicación aún</span>
+    </div>
+  </div>
+</footer>
+<script type="module" src="assets/js/site.js"></script>
+<script type="module" src="assets/js/pages/landing.js"></script>
+</body>
+</html>

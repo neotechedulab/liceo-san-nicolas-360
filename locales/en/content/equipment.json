@@ -1,0 +1,528 @@
+{
+ "statusLabels": {
+  "confirmed": "Identification confirmed",
+  "type_confirmed": "Equipment type confirmed, model pending",
+  "probable": "Probable identification",
+  "needs_human": "Needs human validation"
+ },
+ "categories": {
+  "impresion3d": {
+   "label": "3D printing",
+   "industrial": "Additive manufacturing of prototypes, moulds, spare parts and custom tools.",
+   "stem": "Model in 3D a part that solves a specific problem and manufacture it to test whether it works.",
+   "reflection": "How could we use additive manufacturing to solve a problem in our educational community?",
+   "challenge": "Design and make a prototype that helps organise, repair or improve an everyday item."
+  },
+  "robotica": {
+   "label": "Robotics",
+   "industrial": "Handling, assembling and moving parts on production lines.",
+   "stem": "Program a sequence of movements so that an arm or a gantry moves an object from one point to another.",
+   "reflection": "Which tasks should a robot do and which should stay in human hands? Why?",
+   "challenge": "Design, on paper, a step-by-step sequence (without code) for a robot to sort three objects by colour."
+  },
+  "automatizacion": {
+   "label": "Automation",
+   "industrial": "Production lines that control themselves with sensors, actuators and a controller that makes decisions.",
+   "stem": "Describe an everyday process (for example, a traffic light) as a sequence of conditions and actions.",
+   "reflection": "What information does a machine need to decide on its own, and what can go wrong if that information fails?",
+   "challenge": "Draw the diagram of an automatic process (sensor → decision → action) for a door, an irrigation system or a traffic light."
+  },
+  "fabricacion": {
+   "label": "Digital fabrication",
+   "industrial": "Computer-controlled production of parts from a digital model.",
+   "stem": "Go from a digital drawing to a real object and compare how alike they are.",
+   "reflection": "What changes when a part is made from a digital file instead of by hand?",
+   "challenge": "Choose a simple object, measure it and write down the data a machine would need to make it."
+  },
+  "computacion": {
+   "label": "Computing",
+   "industrial": "Stations where plant information is programmed, simulated, monitored and analysed.",
+   "stem": "Use the computer to design, program and record data for a project.",
+   "reflection": "What decisions do we make today thanks to the data that computers collect?",
+   "challenge": "Record in a spreadsheet, for one week, a piece of data about the room (temperature, noise or light) and plot it."
+  },
+  "vr": {
+   "label": "Virtual reality"
+  },
+  "iot": {
+   "label": "Internet of Things"
+  },
+  "electronica": {
+   "label": "Electronics"
+  },
+  "info": {
+   "label": "General information",
+   "industrial": "Outreach material that links the technologies with training.",
+   "stem": "Match each technology on the panel with an example from everyday life.",
+   "reflection": "Which of these technologies do you already use every day without realising it?",
+   "challenge": "Choose a technology from the panel and explain it in three sentences to someone who does not know it."
+  }
+ },
+ "equipment": {
+  "impresora-3d-resina-creality": {
+   "name": "Resin 3D printer (Creality)",
+   "summary": "3D printer that makes parts layer by layer from liquid resin hardened by ultraviolet light.",
+   "principle": "According to the manufacturer, LCD-type resin printers use an LCD screen with ultraviolet backlighting: the screen lets light through only in the shape of each layer and the exposed resin hardens (photopolymerisation). Then the platform moves and the process is repeated.",
+   "what": "It is a Creality resin 3D printer: it builds solid objects from a digital model by hardening liquid resin layer by layer. The orange cover filters ultraviolet light.",
+   "industrialUses": [
+    "Prototypes with fine detail, models and small parts.",
+    "Dental models, jewellery and miniatures (common uses of resin)."
+   ],
+   "educationalProposals": [
+    "Proposal: design a small part, make it and compare the result with the digital model.",
+    "Proposal: compare the finish of a resin part with a filament one and discuss when each is suitable.",
+    "Proposal: talk about safety when using resins (gloves, ventilation, curing) before operating."
+   ],
+   "specs": [
+    {
+     "label": "Brand (observed)",
+     "value": "Creality, label legible in the photograph"
+    },
+    {
+     "label": "Type",
+     "value": "Resin 3D printer using photopolymerisation (orange cover with UV filter)"
+    },
+    {
+     "label": "Model",
+     "value": "Cannot be verified in the photograph: pending validation on site"
+    }
+   ],
+   "industry40": [
+    "Digital fabrication",
+    "Prototyping",
+    "Digitisation"
+   ],
+   "competencies": [
+    "Technological design",
+    "Problem solving",
+    "Creativity",
+    "Computational thinking"
+   ],
+   "imageAlt": "Reference photograph: Resin 3D printer (Creality), cropped from the room’s panorama.",
+   "validation": {
+    "confidence": "high for type and brand; model pending",
+    "evidence": "“CREALITY” label legible on the base and the translucent orange cover typical of resin printers; it rests on a grey/orange cabinet."
+   }
+  },
+  "maqueta-automatizacion-40": {
+   "name": "Maquette 4.0: automation teaching station",
+   "summary": "Training model that brings together a gantry, a robotic arm, signal towers and a control board to study an automated process.",
+   "principle": "In an automated line, a controller receives information from sensors, decides and activates actuators (motors, arms); the light columns show the status. The specific operation of this model is not documented and must be confirmed with the school.",
+   "what": "It is a teaching set labelled “MAQUETA 4.0” that integrates, in miniature, several elements of an automated line: a motion gantry, an articulated arm, light columns and an electrical control board.",
+   "industrialUses": [
+    "Showing how sensors, controller and actuators are coordinated in a production process.",
+    "Practising the analysis of an automated process at small scale."
+   ],
+   "educationalProposals": [
+    "Proposal: describe with a diagram what each element of the model does and how they communicate with one another.",
+    "Proposal: identify what signal each colour of the light tower indicates, once its use has been confirmed with the teacher."
+   ],
+   "specs": [
+    {
+     "label": "Visible label",
+     "value": "“MAQUETA 4.0” (sign)"
+    },
+    {
+     "label": "Visible components",
+     "value": "Cartesian gantry, grey articulated arm, coloured light towers, control board, yellow base"
+    },
+    {
+     "label": "Brand, model and operation",
+     "value": "To be confirmed with the school"
+    }
+   ],
+   "industry40": [
+    "Automation",
+    "Cyber-physical systems",
+    "Robotics",
+    "Digital transformation"
+   ],
+   "competencies": [
+    "Computational thinking",
+    "Problem solving",
+    "Teamwork",
+    "Critical thinking"
+   ],
+   "imageAlt": "Reference photograph: Maquette 4.0: automation teaching station, cropped from the room’s panorama.",
+   "validation": {
+    "confidence": "medium: the set is labelled “MAQUETA 4.0”; brand and model are not legible",
+    "evidence": "“MAQUETA 4.0” sign above the set; yellow base with a Cartesian gantry, an articulated arm, light towers and a control board."
+   }
+  },
+  "portico-cartesiano-xy": {
+   "name": "Cartesian gantry (X-Y linear axes)",
+   "summary": "Mechanism that moves a tool precisely along two perpendicular axes (X and Y) over a surface.",
+   "principle": "Motors move the carriage along each axis; a controller calculates the target (X, Y) coordinates and orders the movements. What this particular gantry does (draw, move, engrave) cannot be verified in the photograph.",
+   "what": "It is a gantry or Cartesian robot: a structure with rails along which a carriage moves in a straight line on perpendicular axes. It is used to position a tool or a part.",
+   "industrialUses": [
+    "Positioning tools and moving parts on production lines.",
+    "Basis of numerical-control machines, plotters and 3D printers."
+   ],
+   "educationalProposals": [
+    "Proposal: measure the coordinates of several points on the surface and write the sequence to go from one to another.",
+    "Proposal: relate the gantry axes to the Cartesian plane studied in mathematics."
+   ],
+   "specs": [
+    {
+     "label": "Visible elements",
+     "value": "Linear rails, carriage, cable chain"
+    },
+    {
+     "label": "Function, reach and precision",
+     "value": "Not verifiable: to be confirmed"
+    }
+   ],
+   "industry40": [
+    "Automation",
+    "Robotics",
+    "Digital fabrication"
+   ],
+   "competencies": [
+    "Computational thinking",
+    "Problem solving",
+    "Technological design"
+   ],
+   "imageAlt": "Reference photograph: Cartesian gantry (X-Y linear axes), cropped from the room’s panorama.",
+   "validation": {
+    "confidence": "medium: rails, carriage and cable chain are visible; their function cannot be verified",
+    "evidence": "Structure with linear rails, a moving carriage and a black cable chain on a yellow base, inside the model."
+   }
+  },
+  "brazo-robotico-articulado": {
+   "name": "Desktop articulated robotic arm",
+   "summary": "Mechanical arm with several joints that can be programmed to move objects.",
+   "principle": "Each joint has a motor; the controller calculates the angles needed to bring the end (the gripper or tool) to a point in space.",
+   "what": "It is a small articulated robotic arm, of the kind used in training to study how a robot moves and is programmed.",
+   "industrialUses": [
+    "Assembly, welding, painting and moving parts in industry.",
+    "Robotics training laboratories."
+   ],
+   "educationalProposals": [
+    "Proposal: describe in words the sequence for picking up an object and putting it down somewhere else.",
+    "Proposal: compare the arm’s movement with that of the human arm (shoulder, elbow, wrist)."
+   ],
+   "specs": [
+    {
+     "label": "Type",
+     "value": "Articulated arm (visible in the photograph)"
+    },
+    {
+     "label": "Degrees of freedom, reach and load",
+     "value": "Not verifiable: pending"
+    }
+   ],
+   "industry40": [
+    "Robotics",
+    "Automation"
+   ],
+   "competencies": [
+    "Computational thinking",
+    "Problem solving",
+    "Creativity"
+   ],
+   "imageAlt": "Reference photograph: Desktop articulated robotic arm, cropped from the room’s panorama.",
+   "validation": {
+    "confidence": "medium: the grey articulated arm can be made out; brand and model are not legible",
+    "evidence": "Grey articulated arm with segments and a visible gripper next to the light towers, inside the model."
+   }
+  },
+  "torre-senalizacion-luminosa": {
+   "name": "Light signal tower",
+   "summary": "Column of coloured lights that shows the status of a machine or process.",
+   "principle": "The controller switches on each colour according to the state of the process. The meaning of each colour in this model is not documented and must be confirmed with the teacher in charge.",
+   "what": "It is a signal tower: a column with coloured light segments that communicates the state of a machine from a distance.",
+   "industrialUses": [
+    "Warning in a plant whether a machine is running, waiting or in alarm.",
+    "Making the state of a process visible without looking at a screen."
+   ],
+   "educationalProposals": [
+    "Proposal: define a colour code of your own for a process (for example, a traffic light) and justify it."
+   ],
+   "specs": [
+    {
+     "label": "Visible colours",
+     "value": "Red, amber, green and blue"
+    },
+    {
+     "label": "Meaning of each colour in this model",
+     "value": "To be confirmed"
+    }
+   ],
+   "industry40": [
+    "Automation",
+    "Digitisation",
+    "Cyber-physical systems"
+   ],
+   "competencies": [
+    "Critical thinking",
+    "Digital literacy"
+   ],
+   "imageAlt": "Reference photograph: Light signal tower, cropped from the room’s panorama.",
+   "validation": {
+    "confidence": "high for the type (stacked column of coloured lights); brand and model not legible",
+    "evidence": "Stacked columns of red, amber, green and blue lights inside the model (two visible)."
+   }
+  },
+  "tablero-control-maqueta": {
+   "name": "Electrical control board of the model",
+   "summary": "Board with switches and a red push button, apparently an emergency stop.",
+   "principle": "A control board groups protections and controls that energise and stop a process. No specific functions are stated until it is validated on site.",
+   "what": "Item to be validated: it looks like a control board with switches and an emergency button. It cannot be confirmed whether it contains a programmable logic controller (PLC) or other components.",
+   "industrialUses": [
+    "Energising, protecting and stopping processes safely (general use of a control board)."
+   ],
+   "educationalProposals": [
+    "Proposal: recognise the function of an emergency button and why it must always be accessible."
+   ],
+   "specs": [
+    {
+     "label": "Visible elements",
+     "value": "Switches, indicator, red mushroom-type push button"
+    },
+    {
+     "label": "Contents, voltage and controller",
+     "value": "Not verifiable: requires human validation"
+    }
+   ],
+   "industry40": [
+    "Automation"
+   ],
+   "competencies": [
+    "Critical thinking",
+    "Digital literacy"
+   ],
+   "imageAlt": "Reference photograph: Electrical control board of the model, cropped from the room’s panorama.",
+   "validation": {
+    "confidence": "low: its contents (controller, protections) cannot be verified",
+    "evidence": "White panel with switches, an indicator and a red mushroom-type push button (apparent emergency stop) next to the model."
+   }
+  },
+  "maquina-cartesiana-bastidor-abierto": {
+   "name": "Open-frame Cartesian machine (possible 3D printer or CNC)",
+   "summary": "Open-structure machine with linear axes, of the kind used for 3D printing or machining.",
+   "principle": "If it is a filament printer, an extruder heats and deposits plastic layer by layer while the axes position it (fused filament fabrication). If it is a CNC machine, a tool moves to machine the material.",
+   "what": "It is a machine with an aluminium-profile frame and linear axes, a configuration common in filament 3D printers or small CNC machines. It cannot be confirmed which one it is or whether it is in use.",
+   "industrialUses": [
+    "Rapid prototyping (3D printing) or light machining (CNC)."
+   ],
+   "educationalProposals": [
+    "Proposal: recognise the machine’s axes and relate them to the X, Y and Z coordinates.",
+    "Proposal: compare making a part by removing material (CNC) with making it by adding material (3D printing)."
+   ],
+   "specs": [
+    {
+     "label": "Visible structure",
+     "value": "Aluminium profiles, carriage, platform on a wooden base"
+    },
+    {
+     "label": "Exact type, volume and state of use",
+     "value": "Not verifiable: pending"
+    }
+   ],
+   "industry40": [
+    "Digital fabrication",
+    "Prototyping"
+   ],
+   "competencies": [
+    "Technological design",
+    "Problem solving",
+    "Creativity"
+   ],
+   "imageAlt": "Reference photograph: Open-frame Cartesian machine (possible 3D printer or CNC), cropped from the room’s panorama.",
+   "validation": {
+    "confidence": "medium: aluminium-profile structure with carriage and platform; exact function cannot be verified",
+    "evidence": "Aluminium-profile frame with a movable carriage and a platform on a wooden base, on top of a shelf."
+   }
+  },
+  "modulos-entrenamiento-rojos": {
+   "name": "Red and black training models (to be identified)",
+   "summary": "Models assembled from red and black parts whose type and brand are yet to be identified.",
+   "principle": "Without a verified identification their operation is not described.",
+   "what": "Item to be validated: they look like construction models or mechanical training kits. No brand or function is attributed until it is confirmed with the school.",
+   "industrialUses": [
+    "To be determined after validation."
+   ],
+   "educationalProposals": [
+    "Proposal: once identified, observe how movement is transmitted between their parts."
+   ],
+   "specs": [
+    {
+     "label": "Observation",
+     "value": "Red and black parts assembled as mechanical models"
+    },
+    {
+     "label": "Brand, model and function",
+     "value": "Requires human validation"
+    }
+   ],
+   "industry40": [
+    "Prototyping"
+   ],
+   "competencies": [
+    "Creativity",
+    "Problem solving"
+   ],
+   "imageAlt": "Reference photograph: Red and black training models (to be identified), cropped from the room’s panorama.",
+   "validation": {
+    "confidence": "low: models assembled from red and black parts are visible; their nature cannot be verified",
+    "evidence": "Mechanical models of red and black parts on a shelf (next to organiser boxes) and on a desk with monitors."
+   }
+  },
+  "computadores-estaciones-trabajo": {
+   "name": "Desktop computers and monitors",
+   "summary": "Workstations used to design, program and obtain data for projects.",
+   "principle": "They run software to design parts, program devices and record or analyse data. The installed software is not verified in the photograph.",
+   "what": "These are desktop computers with a monitor, keyboard and mouse, arranged in workstations along the room.",
+   "industrialUses": [
+    "Computer-aided design, programming, simulation and process monitoring.",
+    "Analysis of production data."
+   ],
+   "educationalProposals": [
+    "Proposal: design a simple part on the computer that can later be made.",
+    "Proposal: program a simple sequence and test it in a simulation."
+   ],
+   "specs": [
+    {
+     "label": "Visible equipment",
+     "value": "Monitors, towers, keyboards and mice"
+    },
+    {
+     "label": "Hardware and software characteristics",
+     "value": "Not verifiable: pending"
+    }
+   ],
+   "industry40": [
+    "Digitisation",
+    "Artificial intelligence",
+    "Digital transformation"
+   ],
+   "competencies": [
+    "Digital literacy",
+    "Computational thinking",
+    "Creativity"
+   ],
+   "imageAlt": "Reference photograph: Desktop computers and monitors, cropped from the room’s panorama.",
+   "validation": {
+    "confidence": "high for the type; brands and models not legible",
+    "evidence": "Rows of desktop computers with monitor, keyboard and mouse along the walls of the room."
+   }
+  },
+  "estacion-doble-monitor": {
+   "name": "Dual-monitor workstation",
+   "summary": "Workstation with two screens mounted on one stand to work with more visual space.",
+   "principle": "Both monitors connect to the same computer and extend the digital desktop.",
+   "what": "It is a workstation with two monitors on a double arm, which lets you see the code or the design and the results at the same time.",
+   "industrialUses": [
+    "Programming or designing while watching the simulation or the data."
+   ],
+   "educationalProposals": [
+    "Proposal: work in pairs, one designs on one screen and the other checks the data on the other."
+   ],
+   "specs": [
+    {
+     "label": "Visible set-up",
+     "value": "Two monitors on a double stand"
+    },
+    {
+     "label": "Size, resolution and model",
+     "value": "Not verifiable: pending"
+    }
+   ],
+   "industry40": [
+    "Digitisation"
+   ],
+   "competencies": [
+    "Digital literacy",
+    "Teamwork"
+   ],
+   "imageAlt": "Reference photograph: Dual-monitor workstation, cropped from the room’s panorama.",
+   "validation": {
+    "confidence": "high for the type; brand and model not legible",
+    "evidence": "Two curved monitors mounted on a double stand on a desk, with a keyboard and red models in front."
+   }
+  },
+  "proyector-multimedia-techo": {
+   "name": "Ceiling-mounted multimedia projector",
+   "summary": "Projector fixed to the ceiling that shows a computer screen on a surface.",
+   "principle": "It receives the image from a computer, enlarges it with a light source and optics, and projects it onto the screen surface.",
+   "what": "It is a multimedia projector mounted on the ceiling, which projects images and presentations for the whole room.",
+   "industrialUses": [
+    "Presentations, software demonstrations and lecture-style classes."
+   ],
+   "educationalProposals": [
+    "Proposal: project the result of a simulation so that the whole class can analyse it together."
+   ],
+   "specs": [
+    {
+     "label": "Visible installation",
+     "value": "Fixed to the ceiling with a bracket, next to a metal rail"
+    },
+    {
+     "label": "Model, brightness and resolution",
+     "value": "Not verifiable: pending"
+    }
+   ],
+   "industry40": [
+    "Digitisation"
+   ],
+   "competencies": [
+    "Digital literacy"
+   ],
+   "imageAlt": "Reference photograph: Ceiling-mounted multimedia projector, cropped from the room’s panorama.",
+   "validation": {
+    "confidence": "high for the type; brand and model not legible",
+    "evidence": "Projector hanging from the ceiling on a rail, pointing at the pull-down screen of the whiteboard."
+   }
+  },
+  "panel-de-lorenzo-dl-ngl": {
+   "name": "DL NGL “Next Generation Laboratory” panel (De Lorenzo)",
+   "summary": "Yellow information panel that illustrates Industry 4.0 technologies within a next-generation laboratory.",
+   "principle": "It is outreach material: each icon in the diagram represents a technology area and the arrows show how they connect with one another through the institute’s network and the internet.",
+   "what": "It is an information panel from the manufacturer De Lorenzo for its “Next Generation Laboratory” (DL NGL) line. It shows a 4.0 diagram with technologies labelled as robotics and automation, augmented and virtual reality, blockchain, cybersecurity, Internet of Things, cloud, artificial intelligence, 3D/4D modelling and printing, and e-commerce.",
+   "industrialUses": [
+    "Introducing students and visitors to the areas of Industry 4.0.",
+    "According to the manufacturer, the NGL platform is organised in thematic modules (robotics, IoT, cybersecurity, blockchain, artificial intelligence, cloud) with teacher and student stations."
+   ],
+   "educationalProposals": [
+    "Proposal: choose an icon on the panel and look for an example of that technology in everyday life.",
+    "Proposal: rebuild the diagram with the technologies most used by the families of the community."
+   ],
+   "specs": [
+    {
+     "label": "Manufacturer (labelled)",
+     "value": "De Lorenzo"
+    },
+    {
+     "label": "Line (labelled)",
+     "value": "DL NGL — Next Generation Laboratory"
+    },
+    {
+     "label": "NGL platform (according to the manufacturer)",
+     "value": "Thematic modules with a teacher station and student stations that run the DL Workspace software on Windows",
+     "source": "delorenzo-ngl"
+    },
+    {
+     "label": "Modules actually installed in the room",
+     "value": "Not verified: to be confirmed with the school"
+    }
+   ],
+   "industry40": [
+    "Industry 4.0",
+    "Internet of Things",
+    "Artificial intelligence",
+    "Robotics",
+    "Digital transformation"
+   ],
+   "competencies": [
+    "Digital literacy",
+    "Critical thinking",
+    "Innovation"
+   ],
+   "imageAlt": "Reference photograph: DL NGL “Next Generation Laboratory” panel (De Lorenzo), cropped from the room’s panorama.",
+   "validation": {
+    "confidence": "high: “DE LORENZO” logo and “DL NGL Next Generation Laboratory” label legible on the panel",
+    "evidence": "Yellow panel with the De Lorenzo logo, the “DL NGL Next Generation Laboratory” label and a 4.0 diagram with labelled icons."
+   }
+  }
+ }
+}

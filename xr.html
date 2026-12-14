@@ -1,0 +1,44 @@
+<!doctype html>
+<html lang="es-CL" data-i18n-title="xr.modo-vr-liceo-san-nicolas">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self' data: blob:; font-src 'self'; connect-src 'self'; object-src 'none'; base-uri 'self'; form-action 'self'">
+<meta name="referrer" content="strict-origin-when-cross-origin">
+<meta name="theme-color" content="#040c51">
+<title>Modo VR · Liceo San Nicolás 360°</title>
+<meta name="robots" content="noindex, nofollow">
+<link rel="icon" type="image/png" href="assets/icons/favicon-64.png">
+<link rel="stylesheet" href="assets/css/base.css">
+<link rel="stylesheet" href="assets/css/site.css">
+<script src="assets/js/prefs.js"></script>
+<style>
+  body { background: var(--ink); color: var(--on-dark); }
+  .xr-shell { min-height: 100dvh; display: grid; grid-template-rows: auto 1fr auto; }
+  .xr-bar { display: flex; flex-wrap: wrap; gap: .6rem; align-items: center; justify-content: space-between; padding: .8rem 1rem; }
+  .xr-stage { position: relative; min-height: 50dvh; }
+  #xr-canvas { position: absolute; inset: 0; width: 100%; height: 100%; display: block; touch-action: none; cursor: grab; }
+  .xr-info { padding: 1rem; display: grid; gap: .6rem; max-width: 70ch; }
+  .xr-info p { margin: 0; color: var(--on-dark-muted); }
+  .xr-status { font-weight: 700; }
+  #VRButton { position: static !important; transform: none !important; width: auto !important; }
+</style>
+</head>
+<body>
+<a class="skip-link" href="#xr-info" data-i18n="xr.saltar-a-la-informacion">Saltar a la información</a>
+<div class="xr-shell">
+  <div class="xr-bar">
+    <a class="brand" href="tour.html" aria-label="Volver al recorrido en pantalla" data-i18n-attr="aria-label:xr.volver-al-recorrido-en-pantalla"><img src="assets/logos/escudo-liceo-256.png" width="40" height="40" alt=""><span class="brand-text"><strong>Liceo San Nicolás <b>360°</b></strong><small data-i18n="xr.modo-realidad-virtual">Modo realidad virtual</small></span></a>
+    <div id="xr-actions" style="display:flex;gap:.6rem;align-items:center;flex-wrap:wrap"></div>
+  </div>
+  <div class="xr-stage"><canvas id="xr-canvas" role="img" aria-label="Vista panorámica 360° en tres dimensiones. Arrastra para mirar." data-i18n-attr="aria-label:xr.vista-panoramica-360-en-tres"></canvas></div>
+  <div class="xr-info" id="xr-info">
+    <p class="xr-status" id="xr-status" role="status" data-i18n="tour.cargando">Cargando…</p>
+    <p id="xr-desc"></p>
+    <p><span data-i18n="xr.p1">En el visor: apunta con el control (o mantén la mirada ~1,5 s sobre un punto) y presiona el gatillo para avanzar. Fuera del visor, arrastra para mirar y toca los puntos.</span> <a href="tour.html" data-i18n="xr.volver-al-recorrido-en-pantalla">Volver al recorrido en pantalla</a>.</p>
+    <p class="note-box" style="color:var(--ink)" role="note"><strong data-i18n="xr.estado-de-pruebas">Estado de pruebas:</strong> <span data-i18n="xr.p2">el modo VR está implementado, pero aún no se ha probado con visores físicos. No se garantiza compatibilidad con ningún modelo concreto.</span></p>
+  </div>
+</div>
+<script type="module" src="assets/js/xr/xr.js"></script>
+</body>
+</html>

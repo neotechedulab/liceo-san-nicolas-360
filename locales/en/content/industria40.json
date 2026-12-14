@@ -1,0 +1,77 @@
+{
+ "competencias21": [
+  { "title": "Critical thinking", "text": "Analyse data and evaluate solutions before deciding." },
+  { "title": "Creativity", "text": "Imagine and prototype new ideas." },
+  { "title": "Collaboration", "text": "Work in a team with different roles towards a common goal." },
+  { "title": "Digital literacy", "text": "Use and understand technological tools with good judgement." },
+  { "title": "Problem solving", "text": "Turn a real challenge into concrete, testable steps." }
+ ],
+ "concepts": {
+  "iot": {
+   "title": "Internet of Things (IoT)",
+   "que": "The idea that everyday objects, such as sensors, machines or instruments, connect to the internet to send and receive data.",
+   "como": "A sensor measures something (temperature, light, movement), a small board sends the data over the network and a program displays it or decides what to do. It is like a thermometer that, besides measuring, raises the alarm on its own.",
+   "educacion": "Proposal: students build a station that measures the moisture of a plant pot and publishes the values on a screen, to decide when to water it."
+  },
+  "robotica": {
+   "title": "Robotics",
+   "que": "The design and use of programmable machines that carry out tasks, alone or alongside people.",
+   "como": "A robot combines sensors (which perceive), a controller (which decides according to a program) and actuators such as motors (which carry out the movement).",
+   "educacion": "Proposal: a challenge in which a simple robot must follow a circuit, and each group adjusts its program until it succeeds."
+  },
+  "automatizacion": {
+   "title": "Automation",
+   "que": "Making a process repeat autonomously, with little human intervention, following defined rules.",
+   "como": "A controller checks conditions (“if the level is low…”) and triggers actions (“…then switch on the pump”). This “if…then” pattern is used on production lines and in everyday devices.",
+   "educacion": "Proposal: design the flow of a process on paper (for example a gate or irrigation) and then simulate it with programming blocks."
+  },
+  "ia": {
+   "title": "Artificial intelligence (AI)",
+   "que": "Systems that learn patterns from data in order to classify, predict or recommend.",
+   "como": "A model is trained with many examples; then, given new data, the model suggests an answer. It can be wrong, which is why it needs human review.",
+   "educacion": "Proposal: train a simple image classifier with your own material and discuss in class its successes, mistakes and biases."
+  },
+  "sensores-actuadores": {
+   "title": "Sensors and actuators",
+   "que": "Sensors turn something from the physical world into a signal; actuators turn a signal into a physical action.",
+   "como": "A distance sensor “sees” an obstacle; the controller interprets it; a motor (actuator) brakes or turns.",
+   "educacion": "Proposal: build a circuit in which a light sensor switches on a lamp when it gets dark, identifying input, process and output."
+  },
+  "fabricacion-digital": {
+   "title": "Digital fabrication",
+   "que": "Producing objects from design files, using computer-controlled machines.",
+   "como": "A part is modelled in software, the file is prepared and the machine carries it out with precision, such as cutting, engraving or building layer by layer.",
+   "educacion": "Proposal: design a key ring or a spare part, compare the design with the real object and improve the next version."
+  },
+  "impresion-3d": {
+   "title": "3D printing",
+   "que": "A form of digital fabrication that creates objects by adding material layer by layer.",
+   "como": "A 3D model is “sliced” into thin layers and the printer deposits or solidifies them one on top of another until the part is formed.",
+   "educacion": "Proposal: print a model of a mechanism and use it to explain how movement is transmitted."
+  },
+  "realidad-virtual": {
+   "title": "Virtual and augmented reality",
+   "que": "Virtual reality immerses a person in a digital environment; augmented reality overlays digital information on the real world.",
+   "como": "A headset tracks the movement of your head and updates the image in real time so that the environment seems to surround you. This 360° tour is a gateway to that idea.",
+   "educacion": "Proposal: visit a hard-to-reach space virtually and then describe it or compare it with a plan or a model."
+  },
+  "programacion": {
+   "title": "Programming",
+   "que": "Writing precise instructions for a computer or a machine to carry out.",
+   "como": "A program is made up of steps, decisions and repetitions. It is tested, mistakes are found and it is improved until it works as expected.",
+   "educacion": "Proposal: solve an everyday problem with an algorithm, first “unplugged” (on paper) and then in a block-based language."
+  },
+  "ciberfisicos": {
+   "title": "Cyber-physical systems",
+   "que": "Systems in which the physical world (machines, sensors) and the digital world (software, data) work as a coordinated whole.",
+   "como": "Sensors send data, software analyses it and gives orders to the machines; then the result is measured again, forming a continuous cycle.",
+   "educacion": "Proposal: use a model or a diagram to show how a measured value changes the behaviour of a machine, and explain the whole cycle."
+  },
+  "nube-datos": {
+   "title": "Cloud and data analysis (Big Data)",
+   "que": "The cloud makes it possible to store and process information on remote servers; the analysis of large volumes of data (Big Data) looks for useful patterns in them.",
+   "como": "Devices send their measurements to the cloud, where they are stored. They are then sorted, plotted and analysed to detect trends or faults before they happen.",
+   "educacion": "Proposal: collect data from the class (for example the temperature of the room over a week), plot it and draw evidence-based conclusions."
+  }
+ }
+}

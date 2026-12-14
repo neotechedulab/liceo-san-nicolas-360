@@ -1,0 +1,82 @@
+{
+ "project": {
+  "name": "Liceo San Nicolás 360°",
+  "subtitle": "Una experiencia inmersiva para conocer nuestro liceo.",
+  "slogan": "Explora, descubre y conecta."
+ },
+ "tour": {
+  "independentEntriesNote": "La Sala de Francés se enlaza provisionalmente entre los puntos 4 y 5 de la secuencia (galería del patio → pasillo de casilleros → Sala 02 → Sala de Francés → pasillo de ingreso). Su conexión física exacta no está confirmada y debe validarse en terreno.",
+  "guidedRoute": {
+   "title": "Recorrido guiado: del acceso principal a Industria 4.0",
+   "note": "Ruta provisional basada en el orden de captura; los tramos se validan en terreno.",
+   "steps": [
+    {
+     "text": "Comienza frente al liceo. Sube por la escalera del acceso."
+    },
+    {
+     "text": "Cruza las puertas de vidrio hacia el hall."
+    },
+    {
+     "text": "Atraviesa el hall hacia las puertas que dan al patio."
+    },
+    {
+     "text": "Sigue por la galería techada junto al patio."
+    },
+    {
+     "text": "Gira hacia el pasillo techado de los casilleros y la escalera."
+    },
+    {
+     "text": "Sigue por el pasillo hasta la puerta rotulada «SALA 02»."
+    },
+    {
+     "text": "Entra a la Sala de Francés."
+    },
+    {
+     "text": "Avanza hacia el centro de la sala."
+    },
+    {
+     "text": "Continúa hacia el fondo de la sala."
+    },
+    {
+     "text": "Llega al escritorio docente y regresa al pasillo de ingreso."
+    },
+    {
+     "text": "Continúa por el pasillo hacia las salas."
+    },
+    {
+     "text": "Sigue por el pasillo de muros crema."
+    },
+    {
+     "text": "Entra al pasillo central de techo translúcido."
+    },
+    {
+     "text": "Avanza por el pasillo."
+    },
+    {
+     "text": "Observa las láminas enmarcadas mientras avanzas."
+    },
+    {
+     "text": "Al final del pasillo se abre el patio cubierto."
+    },
+    {
+     "text": "Cruza el patio cubierto."
+    },
+    {
+     "text": "Sigue por la circulación junto a los casilleros."
+    },
+    {
+     "text": "Continúa por el pasillo vidriado."
+    },
+    {
+     "text": "Frente a ti está la puerta rotulada «MENCIÓN 4.0»."
+    },
+    {
+     "text": "¡Llegaste! Bienvenido a la sala de Innovación en la Industria 4.0."
+    }
+   ]
+  }
+ },
+ "accessibility": {
+  "reference": "WCAG 2.2 nivel AA (referencia de diseño; sin certificación ni auditoría formal)"
+ }
+}

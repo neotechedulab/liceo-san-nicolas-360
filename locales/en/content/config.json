@@ -1,0 +1,40 @@
+{
+ "project": {
+  "name": "Liceo San Nicolás 360°",
+  "subtitle": "An immersive experience to get to know our school.",
+  "slogan": "Explore, discover and connect."
+ },
+ "tour": {
+  "independentEntriesNote": "The French Room is provisionally linked between points 4 and 5 of the sequence (courtyard gallery → locker corridor → Room 02 → French Room → entrance corridor). Its exact physical connection has not been confirmed and must be validated on site.",
+  "guidedRoute": {
+   "title": "Guided tour: from the main entrance to Industry 4.0",
+   "note": "Provisional route based on the order of capture; the stretches are to be validated on site.",
+   "steps": [
+    { "text": "Start in front of the school. Go up the entrance staircase." },
+    { "text": "Cross the glass doors into the hall." },
+    { "text": "Walk through the hall towards the doors that lead to the courtyard." },
+    { "text": "Continue along the covered gallery next to the courtyard." },
+    { "text": "Turn into the covered corridor with the lockers and the staircase." },
+    { "text": "Follow the corridor to the door labelled “SALA 02”." },
+    { "text": "Step into the French Room." },
+    { "text": "Move towards the centre of the room." },
+    { "text": "Continue towards the back of the room." },
+    { "text": "Reach the teacher’s desk and return to the entrance corridor." },
+    { "text": "Carry on along the corridor towards the classrooms." },
+    { "text": "Continue along the cream-walled corridor." },
+    { "text": "Enter the central corridor with the translucent roof." },
+    { "text": "Move along the corridor." },
+    { "text": "Look at the framed posters as you walk." },
+    { "text": "At the end of the corridor the covered courtyard opens up." },
+    { "text": "Cross the covered courtyard." },
+    { "text": "Continue along the walkway beside the lockers." },
+    { "text": "Carry on along the glazed corridor." },
+    { "text": "In front of you is the door labelled “MENCIÓN 4.0”." },
+    { "text": "You have arrived! Welcome to the Innovation in Industry 4.0 room." }
+   ]
+  }
+ },
+ "accessibility": {
+  "reference": "WCAG 2.2 level AA (design reference; no certification or formal audit)"
+ }
+}

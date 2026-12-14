@@ -1,0 +1,92 @@
+{
+ "competencias21": [
+  {
+   "title": "Pensamiento crítico",
+   "text": "Analizar datos y evaluar soluciones antes de decidir."
+  },
+  {
+   "title": "Creatividad",
+   "text": "Imaginar y prototipar ideas nuevas."
+  },
+  {
+   "title": "Colaboración",
+   "text": "Trabajar en equipo con roles distintos para un objetivo común."
+  },
+  {
+   "title": "Alfabetización digital",
+   "text": "Usar y comprender las herramientas tecnológicas con criterio."
+  },
+  {
+   "title": "Resolución de problemas",
+   "text": "Convertir un desafío real en pasos concretos y comprobables."
+  }
+ ],
+ "concepts": {
+  "iot": {
+   "title": "Internet de las cosas (IoT)",
+   "que": "Es la idea de que objetos cotidianos, como sensores, máquinas o instrumentos, se conecten a internet para enviar y recibir datos.",
+   "como": "Un sensor mide algo (temperatura, luz, movimiento), una pequeña placa envía el dato por la red y un programa lo muestra o decide qué hacer. Es como un termómetro que, además de medir, avisa por sí solo.",
+   "educacion": "Propuesta: estudiantes arman una estación que mida la humedad de una maceta y publique los valores en una pantalla, para decidir cuándo regar."
+  },
+  "robotica": {
+   "title": "Robótica",
+   "que": "Es el diseño y uso de máquinas programables que realizan tareas, solas o junto a las personas.",
+   "como": "Un robot combina sensores (que perciben), un controlador (que decide según un programa) y actuadores como motores (que ejecutan el movimiento).",
+   "educacion": "Propuesta: un desafío en que un robot sencillo debe recorrer un circuito, y cada grupo ajusta su programa hasta lograrlo."
+  },
+  "automatizacion": {
+   "title": "Automatización",
+   "que": "Es lograr que un proceso se repita de forma autónoma, con poca intervención humana, siguiendo reglas definidas.",
+   "como": "Un controlador revisa condiciones («si el nivel está bajo…») y activa acciones («…entonces enciende la bomba»). Este esquema de «si…entonces» se aplica en líneas de producción y en equipos de uso diario.",
+   "educacion": "Propuesta: diseñar en papel el flujo de un proceso (por ejemplo, un portón o un riego) y luego simularlo con bloques de programación."
+  },
+  "ia": {
+   "title": "Inteligencia artificial (IA)",
+   "que": "Son sistemas que aprenden patrones a partir de datos para clasificar, predecir o recomendar.",
+   "como": "Se entrena un modelo con muchos ejemplos; luego, ante un dato nuevo, el modelo propone una respuesta. Puede equivocarse, por eso necesita revisión humana.",
+   "educacion": "Propuesta: entrenar un clasificador simple de imágenes con material propio y discutir en clase sus aciertos, errores y sesgos."
+  },
+  "sensores-actuadores": {
+   "title": "Sensores y actuadores",
+   "que": "Los sensores transforman algo del mundo físico en una señal; los actuadores transforman una señal en una acción física.",
+   "como": "Un sensor de distancia «ve» un obstáculo; el controlador lo interpreta; un motor (actuador) frena o gira.",
+   "educacion": "Propuesta: construir un circuito donde un sensor de luz encienda una lámpara al oscurecer, identificando entrada, proceso y salida."
+  },
+  "fabricacion-digital": {
+   "title": "Fabricación digital",
+   "que": "Es producir objetos a partir de archivos de diseño, usando máquinas controladas por computador.",
+   "como": "Se modela una pieza en software, se prepara el archivo y la máquina lo ejecuta con precisión, como cortar, grabar o construir capa por capa.",
+   "educacion": "Propuesta: diseñar un llavero o una pieza de repuesto, comparar el diseño con el objeto real y mejorar la versión siguiente."
+  },
+  "impresion-3d": {
+   "title": "Impresión 3D",
+   "que": "Es una forma de fabricación digital que crea objetos agregando material capa por capa.",
+   "como": "Un modelo 3D se «rebana» en capas finas y la impresora las deposita o solidifica una sobre otra hasta formar la pieza.",
+   "educacion": "Propuesta: imprimir una maqueta de un mecanismo y usarla para explicar cómo se transmite el movimiento."
+  },
+  "realidad-virtual": {
+   "title": "Realidad virtual y aumentada",
+   "que": "La realidad virtual sumerge a la persona en un entorno digital; la aumentada superpone información digital al mundo real.",
+   "como": "Un visor sigue el movimiento de la cabeza y actualiza la imagen en tiempo real para que el entorno parezca rodearte. Este recorrido 360° es una puerta de entrada a esa idea.",
+   "educacion": "Propuesta: visitar virtualmente un espacio de difícil acceso y luego describirlo o compararlo con un plano o una maqueta."
+  },
+  "programacion": {
+   "title": "Programación",
+   "que": "Es escribir instrucciones precisas para que un computador o una máquina las ejecute.",
+   "como": "Un programa se compone de pasos, decisiones y repeticiones. Se prueba, se detectan errores y se mejora hasta que funciona como se espera.",
+   "educacion": "Propuesta: resolver un problema cotidiano con un algoritmo, primero «desenchufado» (en papel) y después en un lenguaje por bloques."
+  },
+  "ciberfisicos": {
+   "title": "Sistemas ciberfísicos",
+   "que": "Son sistemas donde el mundo físico (máquinas, sensores) y el mundo digital (software, datos) trabajan como un todo coordinado.",
+   "como": "Los sensores envían datos, el software los analiza y ordena acciones a las máquinas; luego el resultado vuelve a medirse, formando un ciclo continuo.",
+   "educacion": "Propuesta: modelar con una maqueta o un esquema cómo un dato medido cambia el comportamiento de una máquina y explicar el ciclo completo."
+  },
+  "nube-datos": {
+   "title": "Nube y análisis de datos (Big Data)",
+   "que": "La nube permite guardar y procesar información en servidores remotos; el análisis de grandes volúmenes de datos (Big Data) busca patrones útiles en ellos.",
+   "como": "Los dispositivos envían sus mediciones a la nube, donde se almacenan. Luego se ordenan, se grafican y se analizan para detectar tendencias o fallas antes de que ocurran.",
+   "educacion": "Propuesta: recolectar datos del curso (por ejemplo, temperatura de la sala durante una semana), graficarlos y sacar conclusiones con evidencia."
+  }
+ }
+}

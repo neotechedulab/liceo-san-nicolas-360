@@ -1,0 +1,140 @@
+{
+ "types": [
+  "nav",
+  "info",
+  "edu",
+  "media"
+ ],
+ "hotspots": {
+  "info-recepcion-escudo": {
+   "title": "Escudo institucional",
+   "description": "En el muro del hall se ve un panel decorativo con el escudo del liceo."
+  },
+  "info-central1-vitrina": {
+   "title": "Vitrina de Matemática y Física",
+   "description": "Vitrina informativa con encabezados de Matemática y Física, junto al pasillo."
+  },
+  "info-central3-laminas": {
+   "title": "Láminas enmarcadas",
+   "description": "Láminas con nombres científicos de especies naturales (por ejemplo, Evernia prunastri). Su autoría y contexto están por confirmar con el liceo."
+  },
+  "info-acceso40-rotulo": {
+   "title": "Rótulo «MENCIÓN 4.0»",
+   "description": "La puerta lleva el rótulo «MENCIÓN 4.0». El alcance exacto de esta mención está por confirmar con el liceo."
+  },
+  "edu-ingreso-panel": {
+   "title": "Panel «4.0» (De Lorenzo)",
+   "description": "Panel amarillo con el rótulo «4.0» y un diagrama circular. En la foto se leen etiquetas como Artificial Intelligence, Making/Modeling 3D/4D Printing, Cloud Computing y Big Data. Es un buen punto de partida para conocer los conceptos de Industria 4.0.",
+   "equipment": "Panel amarillo con diagrama 4.0 y logotipo De Lorenzo (visibles en la foto)"
+  },
+  "edu-estacion-modular": {
+   "title": "Estación modular de entrenamiento",
+   "description": "Estación con componentes modulares rojos y negros. Puede relacionarse con automatización y robótica, pero su marca y su función exacta están por confirmar con el liceo.",
+   "equipment": "Estación modular (identificación específica pendiente)"
+  },
+  "edu-computacion-pc": {
+   "title": "Puestos de computación",
+   "description": "Hilera de computadores. Conecta con la programación y el trabajo con datos.",
+   "equipment": "Computadores sobre mesa blanca (visibles en la foto)"
+  },
+  "edu-computacion-maqueta": {
+   "title": "Maqueta «MAQUETA 4.0»",
+   "description": "Maqueta rotulada «MAQUETA 4.0». Se usa aquí como puerta de entrada a los sistemas ciberfísicos y la automatización; su funcionamiento específico está por confirmar.",
+   "equipment": "Maqueta rotulada MAQUETA 4.0 (rótulo visible en la foto)"
+  },
+  "edu-fabricacion-equipos": {
+   "title": "Equipos negros y naranjos",
+   "description": "Equipos con carcasa naranja que podrían ser de fabricación digital (por ejemplo, impresión 3D). Su identificación está pendiente de confirmación por el liceo.",
+   "equipment": "Por confirmar"
+  },
+  "edu-panel-detalle": {
+   "title": "Panel «4.0» (De Lorenzo)",
+   "description": "Panel amarillo con el rótulo «4.0» y un diagrama circular. En la foto se leen etiquetas como Artificial Intelligence, Making/Modeling 3D/4D Printing, Cloud Computing y Big Data. Es un buen punto de partida para conocer los conceptos de Industria 4.0.",
+   "equipment": "Panel amarillo con diagrama 4.0 y logotipo De Lorenzo (visibles en la foto)"
+  },
+  "info-pasillo-casilleros": {
+   "title": "Casilleros con candado",
+   "description": "Módulos de casilleros metálicos con candados junto al pasillo."
+  },
+  "info-pasillo-letrero-matfis": {
+   "title": "Letrero «Departamento de Matemática y Física»",
+   "description": "Letrero de madera sobre una puerta del pasillo. Se lee «Departamento de Matemática y Física»; no pertenece a la Sala de Francés."
+  },
+  "info-pasillo-sala-02-rotulo": {
+   "title": "Rótulo «SALA 02»",
+   "description": "La puerta de madera tiene un rótulo legible que dice «SALA 02». Que el interior corresponda a la sala fotografiada como Sala de Francés se infiere por el orden de las fotografías; debe confirmarlo el liceo."
+  },
+  "edu-frances-panel-pasillo": {
+   "title": "Panel mural en francés",
+   "description": "Junto a la puerta hay un letrero pintado que dice «La maison…» y un tablero con el título «Aujourd’hui…» y etiquetas de colores."
+  },
+  "edu-frances-principito-acceso": {
+   "title": "El Principito y el zorro",
+   "description": "Figuras de papel maché del Principito (con una flor en la mano) y del zorro, sobre un tapiz de goma rosado con cojines."
+  },
+  "edu-frances-calendrier-acceso": {
+   "title": "Calendario en francés",
+   "description": "Placa de madera con la inscripción legible «CALENDRIER · JEUDI · 3 · DÉCEMBRE»."
+  },
+  "edu-frances-pizarra-acceso": {
+   "title": "Pizarra blanca y proyector",
+   "description": "Pizarra blanca de gran formato con un dispositivo en su borde superior; más al fondo, un proyector en el techo y parlantes."
+  },
+  "edu-frances-eiffel-acceso": {
+   "title": "Torre Eiffel en miniatura",
+   "description": "Una pequeña Torre Eiffel de madera junto a la pizarra; sobre el tapiz hay cojines con la inscripción «IN PARIS» y los colores de la bandera de Francia."
+  },
+  "edu-frances-mural-principito": {
+   "title": "Mural «Le Petit Prince»",
+   "description": "Mural pintado del Principito con el título «Le Petit Prince» y la firma «Antoine de Saint-Exupéry». Sobre él se lee, en parte, una frase manuscrita."
+  },
+  "edu-frances-calendario-mural": {
+   "title": "Calendario mural «DÉCEMBRE 2026»",
+   "description": "Tablero blanco con el mes en francés, ilustraciones y la marca «Férié» en algunos días."
+  },
+  "edu-frances-plano-transporte": {
+   "title": "Plano de red de transporte",
+   "description": "Plano enmarcado de una red de líneas con un listado al costado; por su aspecto podría ser el plano del metro de París (por validar)."
+  },
+  "edu-frances-estanteria": {
+   "title": "Estantería de materiales",
+   "description": "Estantería blanca con carpetas, cuadernos y libros."
+  },
+  "edu-frances-mural-asterix": {
+   "title": "Mural de una aldea con personajes de historieta",
+   "description": "Mural pintado de una aldea en medio del campo, con personajes que recuerdan a la historieta francesa «Astérix» (identificación visual por validar)."
+  },
+  "edu-frances-carte-france": {
+   "title": "Mapa «La France»",
+   "description": "Mapa titulado «La France» con las regiones en distintos colores, junto a una lámina con un esquema y un calendario."
+  },
+  "edu-frances-cartel-maison": {
+   "title": "Cartel «Dans cette maison…»",
+   "description": "Cartel oscuro que empieza con «DANS CETTE MAISON» y enumera frases breves en francés («On s’aime», «On s’amuse», «On rêve»…)."
+  },
+  "edu-frances-puesto-docente": {
+   "title": "Puesto del docente",
+   "description": "Escritorio con computador, impresora multifunción y útiles de oficina. La pantalla del computador fue difuminada para proteger la privacidad."
+  },
+  "edu-frances-principito-escritorio": {
+   "title": "El Principito y el zorro",
+   "description": "Al otro lado de la sala se ven las figuras del Principito y del zorro junto a la puerta."
+  },
+  "edu-frances-calendrier-pizarra": {
+   "title": "Calendario en francés",
+   "description": "Placa de madera con la inscripción «CALENDRIER · JEUDI · 3 · DÉCEMBRE» sobre la puerta de doble hoja."
+  },
+  "edu-frances-principito-pizarra": {
+   "title": "El Principito",
+   "description": "Figura de papel maché del Principito junto a la puerta."
+  },
+  "edu-frances-pizarra-pizarra": {
+   "title": "Pizarra blanca y proyector",
+   "description": "Pizarra blanca de gran formato junto al sector del zorro de papel maché."
+  },
+  "edu-frances-eiffel-pizarra": {
+   "title": "Torre Eiffel en miniatura",
+   "description": "Pequeña Torre Eiffel de madera sobre un mueble junto a la pizarra."
+  }
+ }
+}

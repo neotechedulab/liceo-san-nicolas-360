@@ -1,0 +1,40 @@
+{
+ "project": {
+  "name": "Liceo San Nicolás 360°",
+  "subtitle": "Une expérience immersive pour découvrir notre établissement.",
+  "slogan": "Explorez, découvrez et connectez-vous."
+ },
+ "tour": {
+  "independentEntriesNote": "La salle de français est reliée provisoirement entre les points 4 et 5 de la séquence (galerie de la cour → couloir des casiers → salle 02 → salle de français → couloir d’entrée). Sa liaison physique exacte n’est pas confirmée et doit être validée sur place.",
+  "guidedRoute": {
+   "title": "Visite guidée : de l’entrée principale à l’Industrie 4.0",
+   "note": "Itinéraire provisoire fondé sur l’ordre des prises de vue ; les tronçons restent à valider sur place.",
+   "steps": [
+    { "text": "Commencez devant l’établissement. Montez l’escalier d’entrée." },
+    { "text": "Franchissez les portes vitrées pour entrer dans le hall." },
+    { "text": "Traversez le hall en direction des portes qui donnent sur la cour." },
+    { "text": "Poursuivez le long de la galerie couverte qui borde la cour." },
+    { "text": "Tournez vers le couloir couvert avec les casiers et l’escalier." },
+    { "text": "Suivez le couloir jusqu’à la porte portant l’inscription « SALA 02 »." },
+    { "text": "Entrez dans la salle de français." },
+    { "text": "Avancez vers le centre de la salle." },
+    { "text": "Continuez vers le fond de la salle." },
+    { "text": "Rejoignez le bureau de l’enseignant et revenez au couloir d’entrée." },
+    { "text": "Continuez par le couloir vers les salles de classe." },
+    { "text": "Suivez le couloir aux murs crème." },
+    { "text": "Entrez dans le couloir central au toit translucide." },
+    { "text": "Avancez dans le couloir." },
+    { "text": "Observez les affiches encadrées tout en avançant." },
+    { "text": "Au bout du couloir s’ouvre la cour couverte." },
+    { "text": "Traversez la cour couverte." },
+    { "text": "Poursuivez par la circulation le long des casiers." },
+    { "text": "Continuez par le couloir vitré." },
+    { "text": "Devant vous se trouve la porte portant l’inscription « MENCIÓN 4.0 »." },
+    { "text": "Vous êtes arrivé ! Bienvenue dans la salle d’innovation de l’Industrie 4.0." }
+   ]
+  }
+ },
+ "accessibility": {
+  "reference": "WCAG 2.2 niveau AA (référence de conception ; sans certification ni audit formel)"
+ }
+}

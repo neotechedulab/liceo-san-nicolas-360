@@ -1,0 +1,220 @@
+{
+ "scenes": {
+  "vereda-exterior": {
+   "name": "Vereda frente al liceo",
+   "description": "Vista desde la vereda: la escalera de ingreso queda enmarcada por una reja roja.",
+   "altText": "Panorámica exterior desde la vereda. Al frente se ve una escalera de acceso entre rejas rojas; a los costados, la calle y la vereda de adoquín rojizo.",
+   "validation": {
+    "notes": "Posición y conexiones inferidas desde las fotos; validar en terreno."
+   }
+  },
+  "acceso-principal": {
+   "name": "Acceso principal",
+   "description": "Terraza techada con escalinatas, jardineras y las puertas de vidrio del ingreso.",
+   "altText": "Terraza cubierta con techumbre verde. A los lados bajan escalinatas con muro rojo; al frente, puertas de vidrio abiertas hacia el interior y una banca de madera.",
+   "validation": {
+    "notes": "Posición y conexiones inferidas desde las fotos; validar en terreno."
+   }
+  },
+  "recepcion": {
+   "name": "Hall de recepción",
+   "description": "Hall de ingreso con piso de damero, sillones, banderas y puertas hacia el patio.",
+   "altText": "Hall amplio de piso de damero blanco y negro y cerámica rojiza. Hay sillones negros, una vitrina, banderas y puertas de vidrio con el rótulo SALIDA.",
+   "validation": {
+    "notes": "Posición y conexiones inferidas desde las fotos; validar en terreno."
+   }
+  },
+  "galeria-patio": {
+   "name": "Galería junto al patio",
+   "description": "Galería techada que bordea un patio de pavimento rojo con gradas.",
+   "altText": "Corredor techado con cielo de metal verde. Hacia un lado se abre un patio con piso rojo y gradas; a ambos extremos hay puertas rotuladas ENTRADA y SALIDA.",
+   "validation": {
+    "notes": "Posición y conexiones inferidas desde las fotos; validar en terreno."
+   }
+  },
+  "pasillo-ingreso": {
+   "name": "Pasillo de ingreso a salas",
+   "description": "Pasillo techado con ventanales interiores y un costado abierto hacia el patio.",
+   "altText": "Pasillo largo de techo verde. A la izquierda, un ventanal con cortinas rojas; a la derecha, un sector abierto al patio con mesas y sillas.",
+   "validation": {
+    "notes": "Posición y conexiones inferidas desde las fotos; validar en terreno."
+   }
+  },
+  "pasillo-sala-05": {
+   "name": "Pasillo hacia las salas",
+   "description": "Pasillo con zócalo verde, puertas de madera y huellas rojas de distanciamiento en el piso.",
+   "altText": "Pasillo de muros crema con zócalo de cerámica verde. Se ven puertas de madera, la placa de la Sala 05, afiches informativos y huellas rojas pintadas en el piso.",
+   "validation": {
+    "notes": "Posición y conexiones inferidas desde las fotos; validar en terreno."
+   }
+  },
+  "pasillo-central-1": {
+   "name": "Pasillo central (1)",
+   "description": "Pasillo con techo translúcido, vitrinas informativas y puertas de madera.",
+   "altText": "Pasillo luminoso con techo translúcido y vigas curvas de madera. A los lados hay puertas de madera y vitrinas informativas de las asignaturas de Matemática y Física.",
+   "validation": {
+    "notes": "Posición y conexiones inferidas desde las fotos; validar en terreno."
+   }
+  },
+  "pasillo-central-2": {
+   "name": "Pasillo central (2)",
+   "description": "Continuación del pasillo central, con puertas de madera y láminas enmarcadas.",
+   "altText": "Pasillo con techo translúcido. En el muro hay puertas de madera dobles y láminas enmarcadas; el corredor continúa en ambas direcciones.",
+   "validation": {
+    "notes": "Posición y conexiones inferidas desde las fotos; validar en terreno."
+   }
+  },
+  "pasillo-central-3": {
+   "name": "Pasillo central (3)",
+   "description": "Galería de láminas enmarcadas con nombres científicos de especies naturales.",
+   "altText": "Pasillo con láminas enmarcadas en el muro. Se alcanzan a leer títulos como Evernia prunastri y Panaeolus foenisecii. A la derecha hay puertas de madera.",
+   "validation": {
+    "notes": "Posición y conexiones inferidas desde las fotos; validar en terreno."
+   }
+  },
+  "pasillo-central-4": {
+   "name": "Pasillo central (4)",
+   "description": "Fin del pasillo de láminas, con paneles informativos y la apertura hacia el patio cubierto.",
+   "altText": "Pasillo con láminas enmarcadas a la izquierda y paneles informativos a la derecha. Al fondo se abre un espacio más oscuro, que corresponde al patio cubierto.",
+   "validation": {
+    "notes": "Posición y conexiones inferidas desde las fotos; validar en terreno."
+   }
+  },
+  "patio-cubierto": {
+   "name": "Patio cubierto",
+   "description": "Espacio techado de encuentro con mesas, casilleros y una escalera roja.",
+   "altText": "Amplio espacio techado con techo de metal verde. Hay mesas con sillas de colores, muebles de madera, casilleros y una escalera roja al fondo. Las personas fueron difuminadas.",
+   "validation": {
+    "notes": "Posición y conexiones inferidas desde las fotos; validar en terreno."
+   }
+  },
+  "circulacion-casilleros": {
+   "name": "Circulación con casilleros",
+   "description": "Pasillo vidriado con casilleros metálicos y vista hacia el patio.",
+   "altText": "Corredor con casilleros metálicos a la derecha y puertas negras con rótulo SALIDA. A la izquierda se ven mesas rojas y naranjas en un patio techado.",
+   "validation": {
+    "notes": "Posición y conexiones inferidas desde las fotos; validar en terreno."
+   }
+  },
+  "pasillo-vidriado": {
+   "name": "Pasillo vidriado",
+   "description": "Pasillo con ventanales hacia un patio techado, casilleros y puertas negras.",
+   "altText": "Corredor con ventanales de aluminio a la izquierda y casilleros metálicos a la derecha. Al fondo, el pasillo sigue con huellas rojas en el piso.",
+   "validation": {
+    "notes": "Posición y conexiones inferidas desde las fotos; validar en terreno."
+   }
+  },
+  "acceso-industria-40": {
+   "name": "Acceso a Industria 4.0",
+   "description": "Puerta negra con el rótulo «MENCIÓN 4.0», a un costado del pasillo.",
+   "altText": "Pasillo con muros blancos y crema. En el centro, una puerta doble negra con el rótulo MENCIÓN 4.0; a su derecha hay un afiche informativo y un extintor.",
+   "validation": {
+    "notes": "Posición y conexiones inferidas desde las fotos; validar en terreno."
+   }
+  },
+  "industria-40-ingreso": {
+   "name": "Industria 4.0 · Ingreso a la sala",
+   "description": "Primer vistazo a la sala: mesas blancas, computadores y un panel amarillo sobre Industria 4.0.",
+   "altText": "Sala de muros blancos con cerámica. Hay mesas blancas largas y curvas, sillas de colores, computadores al fondo y un panel amarillo con un diagrama circular titulado 4.0. La puerta de ingreso queda a la espalda.",
+   "validation": {
+    "notes": "Posición y conexiones inferidas desde las fotos; validar en terreno."
+   }
+  },
+  "industria-40-estacion": {
+   "name": "Industria 4.0 · Estación de entrenamiento",
+   "description": "Sector con una estación modular roja y negra, ventanales con cortinas y pizarras.",
+   "altText": "Sector de la sala con ventanales con cortinas, un computador sobre una mesa metálica y una estación modular de componentes rojos y negros sobre un mueble. Al fondo hay pizarras y mesas.",
+   "validation": {
+    "notes": "Posición y conexiones inferidas desde las fotos; validar en terreno."
+   }
+  },
+  "industria-40-computacion": {
+   "name": "Industria 4.0 · Sector de computación",
+   "description": "Hilera de computadores y una maqueta rotulada «MAQUETA 4.0».",
+   "altText": "Sala con una larga mesa blanca con computadores y sillas amarillas y rojas. A la derecha, sobre una mesa metálica, hay una maqueta con el rótulo MAQUETA 4.0.",
+   "validation": {
+    "notes": "Posición y conexiones inferidas desde las fotos; validar en terreno."
+   }
+  },
+  "industria-40-fabricacion": {
+   "name": "Industria 4.0 · Sector de fabricación",
+   "description": "Equipos de color negro y naranja junto a la puerta, con mesas largas al centro.",
+   "altText": "Sala con una larga mesa blanca al centro y, a la izquierda, equipos negros con una carcasa naranja. Hay una puerta negra al fondo, una pizarra blanca y una silla de oficina.",
+   "validation": {
+    "notes": "Posición y conexiones inferidas desde las fotos; validar en terreno."
+   }
+  },
+  "industria-40-central": {
+   "name": "Industria 4.0 · Zona central",
+   "description": "Otra toma del centro de la sala, muy cercana a la anterior.",
+   "altText": "Vista del centro de la sala, similar a la del sector de fabricación pero desde un punto muy próximo. Se ven la mesa larga, los equipos negros y naranjos, y la pizarra.",
+   "validation": {
+    "notes": "Posición y conexiones inferidas desde las fotos; validar en terreno."
+   }
+  },
+  "industria-40-panel": {
+   "name": "Industria 4.0 · Panel informativo",
+   "description": "Panel amarillo con un diagrama circular de tecnologías, junto a la puerta de la sala.",
+   "altText": "Panel amarillo grande sobre un soporte metálico, con un diagrama circular de íconos tecnológicos y el número 4.0. Junto a él hay una puerta negra y una pizarra con borde naranja.",
+   "validation": {
+    "notes": "Posición y conexiones inferidas desde las fotos; validar en terreno."
+   }
+  },
+  "pasillo-escalera-casilleros": {
+   "name": "Pasillo con escalera y casilleros",
+   "description": "Pasillo techado de cubierta verde, con casilleros metálicos, una escalera de ingreso a un segundo nivel y puertas de madera.",
+   "altText": "Pasillo cubierto bajo una techumbre curva de color verde. A la izquierda hay módulos de casilleros metálicos con candados y una puerta de madera; al centro, una escalera con barandas rojas; a la derecha, una puerta y un letrero de madera.",
+   "validation": {
+    "notes": "Posición y conexiones inferidas desde las fotos y el orden de captura; validar en terreno."
+   }
+  },
+  "pasillo-sala-02": {
+   "name": "Pasillo frente a la Sala 02",
+   "description": "Corredor techado junto al patio. La puerta de madera rotulada «SALA 02» está abierta hacia el interior.",
+   "altText": "Corredor cubierto que mira al patio, con una banca de madera y un panel mural a la derecha. Al centro, una puerta de madera con el rótulo «SALA 02», abierta hacia una sala de clases.",
+   "validation": {
+    "notes": "Posición y conexiones inferidas desde las fotos y el orden de captura; validar en terreno."
+   }
+  },
+  "sala-frances-acceso": {
+   "name": "Sala de Francés · Entrada y rincón del Principito",
+   "description": "Vista desde el sector de la puerta: figuras de papel maché del Principito y del zorro, pizarra blanca y las filas de pupitres.",
+   "altText": "Sala de clases luminosa con cortinas anaranjadas. A la izquierda, dos figuras de papel maché del Principito y de un zorro sobre un tapiz rosado, junto a una pizarra blanca. Al fondo, filas de pupitres, un proyector en el techo y un mural pintado.",
+   "validation": {
+    "notes": "Posición y conexiones inferidas desde las fotos y el orden de captura; validar en terreno."
+   }
+  },
+  "sala-frances-centro": {
+   "name": "Sala de Francés · Centro de la sala y mural",
+   "description": "Desde el centro de la sala se ve el mural de «Le Petit Prince», un calendario mensual en francés y la estantería de materiales.",
+   "altText": "Sala de clases vista desde el centro. En el muro del frente hay un gran mural del Principito con una frase manuscrita encima, un televisor, un calendario mensual y un plano. A los lados, pupitres azules y blancos.",
+   "validation": {
+    "notes": "Posición y conexiones inferidas desde las fotos y el orden de captura; validar en terreno."
+   }
+  },
+  "sala-frances-fondo": {
+   "name": "Sala de Francés · Fondo y mural de aldea",
+   "description": "El muro del fondo tiene un mural pintado de una aldea con personajes de historieta, un mapa de Francia y estantes.",
+   "altText": "Fondo de la sala de clases. En el muro hay un mural pintado de una aldea rodeada de campo, con personajes de historieta; a la derecha, un mapa de Francia, una puerta de madera y estantes blancos. Al frente, pupitres.",
+   "validation": {
+    "notes": "Posición y conexiones inferidas desde las fotos y el orden de captura; validar en terreno."
+   }
+  },
+  "sala-frances-escritorio": {
+   "name": "Sala de Francés · Escritorio docente",
+   "description": "Sector del escritorio docente, con computador, impresora, un cartel decorativo en francés y las cortinas de las ventanas.",
+   "altText": "Escritorio de madera con computador, impresora multifunción y accesorios de oficina, junto a ventanales con cortinas anaranjadas. En el muro, un cartel oscuro con frases en francés. Al fondo, filas de pupitres.",
+   "validation": {
+    "notes": "Posición y conexiones inferidas desde las fotos y el orden de captura; validar en terreno."
+   }
+  },
+  "sala-frances-pizarra": {
+   "name": "Sala de Francés · Pizarra, calendario y puerta",
+   "description": "Desde el sector de la pizarra se ven el calendario «JEUDI 3 DÉCEMBRE», la puerta de doble hoja y las figuras del Principito y del zorro.",
+   "altText": "Sala de clases vista desde el costado de la pizarra. A la derecha, una puerta de madera de doble hoja con un calendario de madera que dice «Calendrier, jeudi, 3, décembre» y la figura del Principito. A la izquierda, la pizarra blanca y el zorro de papel maché.",
+   "validation": {
+    "notes": "Posición y conexiones inferidas desde las fotos y el orden de captura; validar en terreno."
+   }
+  }
+ }
+}

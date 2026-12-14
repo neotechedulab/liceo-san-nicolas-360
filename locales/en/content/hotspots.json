@@ -1,0 +1,140 @@
+{
+ "types": [
+  "Navigation",
+  "Information",
+  "Educational",
+  "Multimedia"
+ ],
+ "hotspots": {
+  "info-recepcion-escudo": {
+   "title": "School crest",
+   "description": "A decorative panel with the school's crest can be seen on the hall wall."
+  },
+  "info-central1-vitrina": {
+   "title": "Mathematics and Physics display case",
+   "description": "Information display case with Mathematics and Physics headings, beside the corridor."
+  },
+  "info-central3-laminas": {
+   "title": "Framed prints",
+   "description": "Prints with scientific names of natural species (for example, Evernia prunastri). Their authorship and context are to be confirmed with the school."
+  },
+  "info-acceso40-rotulo": {
+   "title": "Sign “MENCIÓN 4.0”",
+   "description": "The door carries the sign “MENCIÓN 4.0”. The exact scope of this specialisation is to be confirmed with the school."
+  },
+  "edu-ingreso-panel": {
+   "title": "“4.0” panel (De Lorenzo)",
+   "description": "Yellow panel labelled “4.0” with a circular diagram. In the photo, labels such as Artificial Intelligence, Making/Modeling 3D/4D Printing, Cloud Computing and Big Data can be read. It is a good starting point to learn the Industry 4.0 concepts.",
+   "equipment": "Yellow panel with a 4.0 diagram and De Lorenzo logo (visible in the photo)"
+  },
+  "edu-estacion-modular": {
+   "title": "Modular training station",
+   "description": "Station with red and black modular components. It can be related to automation and robotics, but its brand and exact function are to be confirmed with the school.",
+   "equipment": "Modular station (specific identification pending)"
+  },
+  "edu-computacion-pc": {
+   "title": "Computer workstations",
+   "description": "Row of computers. It connects with programming and working with data.",
+   "equipment": "Computers on a white table (visible in the photo)"
+  },
+  "edu-computacion-maqueta": {
+   "title": "“MAQUETA 4.0” model",
+   "description": "Model labelled “MAQUETA 4.0”. It is used here as a gateway to cyber-physical systems and automation; its specific operation is to be confirmed.",
+   "equipment": "Model labelled MAQUETA 4.0 (label visible in the photo)"
+  },
+  "edu-fabricacion-equipos": {
+   "title": "Black and orange equipment",
+   "description": "Equipment with an orange casing that could be for digital fabrication (for example, 3D printing). Its identification is pending confirmation by the school.",
+   "equipment": "To be confirmed"
+  },
+  "edu-panel-detalle": {
+   "title": "“4.0” panel (De Lorenzo)",
+   "description": "Yellow panel labelled “4.0” with a circular diagram. In the photo, labels such as Artificial Intelligence, Making/Modeling 3D/4D Printing, Cloud Computing and Big Data can be read. It is a good starting point to learn the Industry 4.0 concepts.",
+   "equipment": "Yellow panel with a 4.0 diagram and De Lorenzo logo (visible in the photo)"
+  },
+  "info-pasillo-casilleros": {
+   "title": "Lockers with padlocks",
+   "description": "Metal locker units with padlocks beside the corridor."
+  },
+  "info-pasillo-letrero-matfis": {
+   "title": "Sign “Departamento de Matemática y Física”",
+   "description": "Wooden sign above a corridor door. It reads “Departamento de Matemática y Física” (Mathematics and Physics Department); it does not belong to the French Room."
+  },
+  "info-pasillo-sala-02-rotulo": {
+   "title": "Sign “SALA 02”",
+   "description": "The wooden door has a legible sign reading “SALA 02”. That the interior corresponds to the room photographed as the French Room is inferred from the order of the photographs; the school must confirm it."
+  },
+  "edu-frances-panel-pasillo": {
+   "title": "Mural panel in French",
+   "description": "Next to the door there is a painted sign reading “La maison…” and a board titled “Aujourd’hui…” with coloured labels."
+  },
+  "edu-frances-principito-acceso": {
+   "title": "The Little Prince and the fox",
+   "description": "Papier-mâché figures of the Little Prince (holding a flower) and the fox, on a pink rubber mat with cushions."
+  },
+  "edu-frances-calendrier-acceso": {
+   "title": "Calendar in French",
+   "description": "Wooden plaque with the legible inscription “CALENDRIER · JEUDI · 3 · DÉCEMBRE”."
+  },
+  "edu-frances-pizarra-acceso": {
+   "title": "Whiteboard and projector",
+   "description": "Large whiteboard with a device on its top edge; further back, a ceiling projector and speakers."
+  },
+  "edu-frances-eiffel-acceso": {
+   "title": "Miniature Eiffel Tower",
+   "description": "A small wooden Eiffel Tower next to the whiteboard; on the mat there are cushions with the inscription “IN PARIS” and the colours of the French flag."
+  },
+  "edu-frances-mural-principito": {
+   "title": "“Le Petit Prince” mural",
+   "description": "Painted mural of the Little Prince with the title “Le Petit Prince” and the signature “Antoine de Saint-Exupéry”. Above it a handwritten phrase can be partly read."
+  },
+  "edu-frances-calendario-mural": {
+   "title": "Wall calendar “DÉCEMBRE 2026”",
+   "description": "White board with the month in French, illustrations and the mark “Férié” (public holiday) on some days."
+  },
+  "edu-frances-plano-transporte": {
+   "title": "Transport network map",
+   "description": "Framed map of a network of lines with a list at the side; judging by its look it could be the Paris metro map (to be validated)."
+  },
+  "edu-frances-estanteria": {
+   "title": "Materials shelf",
+   "description": "White shelf with folders, notebooks and books."
+  },
+  "edu-frances-mural-asterix": {
+   "title": "Mural of a village with cartoon characters",
+   "description": "Painted mural of a village in the middle of the countryside, with characters reminiscent of the French comic “Astérix” (visual identification to be validated)."
+  },
+  "edu-frances-carte-france": {
+   "title": "Map “La France”",
+   "description": "Map titled “La France” with the regions in different colours, next to a poster with a diagram and a calendar."
+  },
+  "edu-frances-cartel-maison": {
+   "title": "Sign “Dans cette maison…”",
+   "description": "Dark sign that begins with “DANS CETTE MAISON” and lists short phrases in French (“On s’aime”, “On s’amuse”, “On rêve”…)."
+  },
+  "edu-frances-puesto-docente": {
+   "title": "Teacher’s workstation",
+   "description": "Desk with a computer, a multifunction printer and office supplies. The computer screen was blurred to protect privacy."
+  },
+  "edu-frances-principito-escritorio": {
+   "title": "The Little Prince and the fox",
+   "description": "On the other side of the room the figures of the Little Prince and the fox can be seen next to the door."
+  },
+  "edu-frances-calendrier-pizarra": {
+   "title": "Calendar in French",
+   "description": "Wooden plaque with the inscription “CALENDRIER · JEUDI · 3 · DÉCEMBRE” above the double door."
+  },
+  "edu-frances-principito-pizarra": {
+   "title": "The Little Prince",
+   "description": "Papier-mâché figure of the Little Prince next to the door."
+  },
+  "edu-frances-pizarra-pizarra": {
+   "title": "Whiteboard and projector",
+   "description": "Large whiteboard next to the area of the papier-mâché fox."
+  },
+  "edu-frances-eiffel-pizarra": {
+   "title": "Miniature Eiffel Tower",
+   "description": "Small wooden Eiffel Tower on a piece of furniture next to the whiteboard."
+  }
+ }
+}

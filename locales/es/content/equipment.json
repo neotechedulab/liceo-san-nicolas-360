@@ -1,0 +1,528 @@
+{
+ "statusLabels": {
+  "confirmed": "Identificación confirmada",
+  "type_confirmed": "Tipo de equipo confirmado, modelo pendiente",
+  "probable": "Identificación probable",
+  "needs_human": "Requiere validación humana"
+ },
+ "categories": {
+  "impresion3d": {
+   "label": "Impresión 3D",
+   "industrial": "Fabricación aditiva de prototipos, moldes, piezas de repuesto y herramientas a medida.",
+   "stem": "Modelar en 3D una pieza que resuelva un problema concreto y fabricarla para probar si funciona.",
+   "reflection": "¿Cómo podríamos utilizar la fabricación aditiva para resolver un problema de nuestra comunidad educativa?",
+   "challenge": "Diseñar y fabricar un prototipo que permita organizar, reparar o mejorar un elemento de uso cotidiano."
+  },
+  "robotica": {
+   "label": "Robótica",
+   "industrial": "Manipulación, ensamblaje y traslado de piezas en líneas de producción.",
+   "stem": "Programar una secuencia de movimientos para que un brazo o un pórtico traslade un objeto de un punto a otro.",
+   "reflection": "¿Qué tareas conviene que haga un robot y cuáles deberían seguir en manos de personas? ¿Por qué?",
+   "challenge": "Diseñar, en papel, una secuencia de pasos (paso a paso, sin código) para que un robot ordene tres objetos por color."
+  },
+  "automatizacion": {
+   "label": "Automatización",
+   "industrial": "Líneas de producción que se controlan solas con sensores, actuadores y un controlador que decide.",
+   "stem": "Describir un proceso cotidiano (por ejemplo, un semáforo) como una secuencia de condiciones y acciones.",
+   "reflection": "¿Qué información necesita una máquina para decidir por sí sola y qué puede salir mal si esa información falla?",
+   "challenge": "Dibujar el diagrama de un proceso automático (sensor → decisión → acción) para una puerta, un riego o un semáforo."
+  },
+  "fabricacion": {
+   "label": "Fabricación digital",
+   "industrial": "Producción de piezas controlada por computador a partir de un modelo digital.",
+   "stem": "Pasar de un dibujo digital a un objeto real y comparar cuánto se parecen.",
+   "reflection": "¿Qué cambia cuando una pieza se fabrica a partir de un archivo digital en vez de a mano?",
+   "challenge": "Elegir un objeto simple, medirlo y escribir los datos que necesitaría una máquina para fabricarlo."
+  },
+  "computacion": {
+   "label": "Computación",
+   "industrial": "Estaciones donde se programa, simula, monitorea y analiza la información de una planta.",
+   "stem": "Usar el computador para diseñar, programar y registrar datos de un proyecto.",
+   "reflection": "¿Qué decisiones tomamos hoy gracias a los datos que recogen los computadores?",
+   "challenge": "Registrar en una planilla durante una semana un dato de la sala (temperatura, ruido o luz) y graficarlo."
+  },
+  "vr": {
+   "label": "Realidad virtual"
+  },
+  "iot": {
+   "label": "Internet de las cosas"
+  },
+  "electronica": {
+   "label": "Electrónica"
+  },
+  "info": {
+   "label": "Información general",
+   "industrial": "Material de divulgación que conecta las tecnologías con la formación.",
+   "stem": "Relacionar cada tecnología del panel con un ejemplo de la vida cotidiana.",
+   "reflection": "¿Cuál de estas tecnologías ya usas todos los días sin darte cuenta?",
+   "challenge": "Elegir una tecnología del panel y explicarla en tres frases a alguien que no la conoce."
+  }
+ },
+ "equipment": {
+  "impresora-3d-resina-creality": {
+   "name": "Impresora 3D de resina (Creality)",
+   "summary": "Impresora 3D que fabrica piezas capa por capa a partir de resina líquida que se endurece con luz ultravioleta.",
+   "principle": "Según el fabricante, las impresoras de resina de tipo LCD usan una pantalla LCD con retroiluminación ultravioleta: la pantalla deja pasar luz solo en la forma de cada capa y la resina expuesta se endurece (fotopolimerización). Luego la plataforma se desplaza y se repite el proceso.",
+   "what": "Es una impresora 3D de resina de la marca Creality: construye objetos sólidos a partir de un modelo digital, endureciendo resina líquida capa por capa. La cubierta naranja filtra la luz ultravioleta.",
+   "industrialUses": [
+    "Prototipos con detalle fino, maquetas y piezas pequeñas.",
+    "Modelos odontológicos, joyería y miniaturas (aplicaciones habituales de la resina)."
+   ],
+   "educationalProposals": [
+    "Propuesta: diseñar una pieza pequeña, fabricarla y comparar el resultado con el modelo digital.",
+    "Propuesta: comparar el acabado de una pieza de resina con una de filamento y discutir en qué casos conviene cada una.",
+    "Propuesta: conversar sobre seguridad en el uso de resinas (guantes, ventilación, curado) antes de operar."
+   ],
+   "specs": [
+    {
+     "label": "Marca (observada)",
+     "value": "Creality, rotulado legible en la fotografía"
+    },
+    {
+     "label": "Tipo",
+     "value": "Impresora 3D de resina por fotopolimerización (cubierta naranja con filtro UV)"
+    },
+    {
+     "label": "Modelo",
+     "value": "No verificable en la fotografía: pendiente de validación en terreno"
+    }
+   ],
+   "industry40": [
+    "Fabricación digital",
+    "Prototipado",
+    "Digitalización"
+   ],
+   "competencies": [
+    "Diseño tecnológico",
+    "Resolución de problemas",
+    "Creatividad",
+    "Pensamiento computacional"
+   ],
+   "imageAlt": "Fotografía de referencia: Impresora 3D de resina (Creality), recortada de la panorámica de la sala.",
+   "validation": {
+    "confidence": "alta en tipo y marca; modelo pendiente",
+    "evidence": "Rótulo «CREALITY» legible sobre la base y cubierta naranja translúcida característica de las impresoras de resina; se ve apoyada sobre un mueble gris/naranja."
+   }
+  },
+  "maqueta-automatizacion-40": {
+   "name": "Maqueta 4.0: estación didáctica de automatización",
+   "summary": "Maqueta de entrenamiento que reúne pórtico, brazo robótico, torres de señalización y tablero de control para estudiar un proceso automatizado.",
+   "principle": "En una línea automatizada, un controlador recibe información de sensores, decide y activa actuadores (motores, brazos); las columnas luminosas informan el estado. El funcionamiento específico de esta maqueta no está documentado y debe ser confirmado con el liceo.",
+   "what": "Es un conjunto didáctico rotulado «MAQUETA 4.0» que integra varios elementos de una línea automatizada en pequeño: un pórtico de movimiento, un brazo articulado, columnas luminosas y un tablero eléctrico de control.",
+   "industrialUses": [
+    "Mostrar cómo se coordinan sensores, controlador y actuadores en un proceso productivo.",
+    "Practicar el análisis de un proceso automatizado a escala."
+   ],
+   "educationalProposals": [
+    "Propuesta: describir con un diagrama qué hace cada elemento de la maqueta y cómo se comunican entre sí.",
+    "Propuesta: identificar qué señal indica cada color de la torre luminosa una vez confirmado su uso con el docente."
+   ],
+   "specs": [
+    {
+     "label": "Rótulo visible",
+     "value": "«MAQUETA 4.0» (cartel)"
+    },
+    {
+     "label": "Componentes visibles",
+     "value": "Pórtico cartesiano, brazo articulado gris, torres luminosas de colores, tablero de control, base amarilla"
+    },
+    {
+     "label": "Marca, modelo y funcionamiento",
+     "value": "Pendientes de confirmar con el liceo"
+    }
+   ],
+   "industry40": [
+    "Automatización",
+    "Sistemas ciberfísicos",
+    "Robótica",
+    "Transformación digital"
+   ],
+   "competencies": [
+    "Pensamiento computacional",
+    "Resolución de problemas",
+    "Trabajo colaborativo",
+    "Pensamiento crítico"
+   ],
+   "imageAlt": "Fotografía de referencia: Maqueta 4.0: estación didáctica de automatización, recortada de la panorámica de la sala.",
+   "validation": {
+    "confidence": "media: el conjunto está rotulado «MAQUETA 4.0»; marca y modelo no son legibles",
+    "evidence": "Cartel «MAQUETA 4.0» sobre el conjunto; base amarilla con pórtico cartesiano, brazo articulado, torres luminosas y tablero de control."
+   }
+  },
+  "portico-cartesiano-xy": {
+   "name": "Pórtico cartesiano (ejes lineales X-Y)",
+   "summary": "Mecanismo que mueve una herramienta en dos ejes perpendiculares (X e Y) con precisión sobre una superficie.",
+   "principle": "Motores desplazan el carro a lo largo de cada eje; un controlador calcula las coordenadas (X, Y) de destino y ordena los movimientos. Lo que hace este pórtico en particular (trazar, trasladar, grabar) no es verificable en la fotografía.",
+   "what": "Es un pórtico o robot cartesiano: una estructura con rieles donde un carro se desplaza en línea recta en ejes perpendiculares. Se usa para posicionar una herramienta o una pieza.",
+   "industrialUses": [
+    "Posicionar herramientas y trasladar piezas en líneas de producción.",
+    "Base de máquinas de control numérico, trazadores e impresoras 3D."
+   ],
+   "educationalProposals": [
+    "Propuesta: medir las coordenadas de varios puntos sobre la superficie y escribir la secuencia para ir de uno a otro.",
+    "Propuesta: relacionar los ejes del pórtico con el plano cartesiano visto en matemática."
+   ],
+   "specs": [
+    {
+     "label": "Elementos visibles",
+     "value": "Rieles lineales, carro, cadena portacables"
+    },
+    {
+     "label": "Función, alcance y precisión",
+     "value": "No verificables: pendientes de confirmar"
+    }
+   ],
+   "industry40": [
+    "Automatización",
+    "Robótica",
+    "Fabricación digital"
+   ],
+   "competencies": [
+    "Pensamiento computacional",
+    "Resolución de problemas",
+    "Diseño tecnológico"
+   ],
+   "imageAlt": "Fotografía de referencia: Pórtico cartesiano (ejes lineales X-Y), recortada de la panorámica de la sala.",
+   "validation": {
+    "confidence": "media: se ven rieles, carro y cadena portacables; su función no es verificable",
+    "evidence": "Estructura con rieles lineales, carro móvil y cadena portacables negra sobre base amarilla, dentro de la maqueta."
+   }
+  },
+  "brazo-robotico-articulado": {
+   "name": "Brazo robótico articulado de escritorio",
+   "summary": "Brazo mecánico de varias articulaciones que puede programarse para mover objetos.",
+   "principle": "Cada articulación tiene un motor; el controlador calcula los ángulos necesarios para llevar el extremo (la pinza o herramienta) hasta un punto del espacio.",
+   "what": "Es un brazo robótico articulado de tamaño pequeño, de los usados en formación para estudiar cómo se mueve y se programa un robot.",
+   "industrialUses": [
+    "Ensamblaje, soldadura, pintura y traslado de piezas en la industria.",
+    "Laboratorios de formación en robótica."
+   ],
+   "educationalProposals": [
+    "Propuesta: describir con palabras la secuencia para tomar un objeto y dejarlo en otro lugar.",
+    "Propuesta: comparar el movimiento del brazo con el del brazo humano (hombro, codo, muñeca)."
+   ],
+   "specs": [
+    {
+     "label": "Tipo",
+     "value": "Brazo articulado (visible en la fotografía)"
+    },
+    {
+     "label": "Grados de libertad, alcance y carga",
+     "value": "No verificables: pendientes"
+    }
+   ],
+   "industry40": [
+    "Robótica",
+    "Automatización"
+   ],
+   "competencies": [
+    "Pensamiento computacional",
+    "Resolución de problemas",
+    "Creatividad"
+   ],
+   "imageAlt": "Fotografía de referencia: Brazo robótico articulado de escritorio, recortada de la panorámica de la sala.",
+   "validation": {
+    "confidence": "media: se distingue el brazo articulado gris; marca y modelo no son legibles",
+    "evidence": "Brazo articulado gris con segmentos y pinza visible junto a las torres luminosas, dentro de la maqueta."
+   }
+  },
+  "torre-senalizacion-luminosa": {
+   "name": "Torre de señalización luminosa",
+   "summary": "Columna de luces de colores que muestra el estado de una máquina o proceso.",
+   "principle": "El controlador enciende cada color según el estado del proceso. El significado de cada color en esta maqueta no está documentado y debe confirmarse con el docente a cargo.",
+   "what": "Es una torre de señalización: una columna con segmentos luminosos de colores que comunica a distancia el estado de una máquina.",
+   "industrialUses": [
+    "Avisar en una planta si una máquina funciona, espera o tiene una alarma.",
+    "Hacer visible el estado de un proceso sin mirar una pantalla."
+   ],
+   "educationalProposals": [
+    "Propuesta: definir un código de colores propio para un proceso (por ejemplo, un semáforo) y justificarlo."
+   ],
+   "specs": [
+    {
+     "label": "Colores visibles",
+     "value": "Rojo, ámbar, verde y azul"
+    },
+    {
+     "label": "Significado de cada color en esta maqueta",
+     "value": "Pendiente de confirmar"
+    }
+   ],
+   "industry40": [
+    "Automatización",
+    "Digitalización",
+    "Sistemas ciberfísicos"
+   ],
+   "competencies": [
+    "Pensamiento crítico",
+    "Alfabetización digital"
+   ],
+   "imageAlt": "Fotografía de referencia: Torre de señalización luminosa, recortada de la panorámica de la sala.",
+   "validation": {
+    "confidence": "alta en el tipo (columna apilada de luces de colores); marca y modelo no legibles",
+    "evidence": "Columnas apiladas de luces roja, ámbar, verde y azul dentro de la maqueta (dos visibles)."
+   }
+  },
+  "tablero-control-maqueta": {
+   "name": "Tablero de control eléctrico de la maqueta",
+   "summary": "Tablero con interruptores y un pulsador rojo, aparentemente de parada de emergencia.",
+   "principle": "Un tablero de control agrupa protecciones y mandos que energizan y detienen un proceso. No se declaran funciones específicas hasta su validación en terreno.",
+   "what": "Elemento por validar: parece un tablero de control con interruptores y un pulsador de emergencia. No se puede confirmar si contiene un controlador lógico programable (PLC) u otros componentes.",
+   "industrialUses": [
+    "Energizar, proteger y detener procesos de forma segura (uso general de un tablero de control)."
+   ],
+   "educationalProposals": [
+    "Propuesta: reconocer la función de un pulsador de emergencia y por qué debe ser siempre accesible."
+   ],
+   "specs": [
+    {
+     "label": "Elementos visibles",
+     "value": "Interruptores, indicador, pulsador rojo tipo hongo"
+    },
+    {
+     "label": "Contenido, tensión y controlador",
+     "value": "No verificables: requiere validación humana"
+    }
+   ],
+   "industry40": [
+    "Automatización"
+   ],
+   "competencies": [
+    "Pensamiento crítico",
+    "Alfabetización digital"
+   ],
+   "imageAlt": "Fotografía de referencia: Tablero de control eléctrico de la maqueta, recortada de la panorámica de la sala.",
+   "validation": {
+    "confidence": "baja: no se puede verificar su contenido (controlador, protecciones)",
+    "evidence": "Panel blanco con interruptores, indicador y pulsador rojo tipo hongo (parada de emergencia aparente) junto a la maqueta."
+   }
+  },
+  "maquina-cartesiana-bastidor-abierto": {
+   "name": "Máquina cartesiana de bastidor abierto (posible impresora 3D o CNC)",
+   "summary": "Máquina de estructura abierta con ejes lineales, de las que se usan para imprimir en 3D o mecanizar.",
+   "principle": "Si es una impresora de filamento, un extrusor calienta y deposita plástico capa por capa mientras los ejes lo posicionan (fabricación por filamento fundido). Si es una máquina CNC, una herramienta se desplaza para mecanizar.",
+   "what": "Es una máquina con bastidor de perfiles de aluminio y ejes lineales, de configuración habitual en impresoras 3D de filamento o pequeñas máquinas CNC. No se puede confirmar cuál es ni si está en uso.",
+   "industrialUses": [
+    "Prototipado rápido (impresión 3D) o mecanizado ligero (CNC)."
+   ],
+   "educationalProposals": [
+    "Propuesta: reconocer los ejes de la máquina y relacionarlos con las coordenadas X, Y y Z.",
+    "Propuesta: comparar fabricar una pieza quitando material (CNC) con fabricarla agregando material (impresión 3D)."
+   ],
+   "specs": [
+    {
+     "label": "Estructura visible",
+     "value": "Perfiles de aluminio, carro, plataforma sobre base de madera"
+    },
+    {
+     "label": "Tipo exacto, volumen y estado de uso",
+     "value": "No verificables: pendientes"
+    }
+   ],
+   "industry40": [
+    "Fabricación digital",
+    "Prototipado"
+   ],
+   "competencies": [
+    "Diseño tecnológico",
+    "Resolución de problemas",
+    "Creatividad"
+   ],
+   "imageAlt": "Fotografía de referencia: Máquina cartesiana de bastidor abierto (posible impresora 3D o CNC), recortada de la panorámica de la sala.",
+   "validation": {
+    "confidence": "media: estructura de perfiles de aluminio con carro y plataforma; función exacta no verificable",
+    "evidence": "Bastidor de perfiles de aluminio con carro desplazable y plataforma sobre una base de madera, en la parte superior de una estantería."
+   }
+  },
+  "modulos-entrenamiento-rojos": {
+   "name": "Modelos de entrenamiento rojos y negros (por identificar)",
+   "summary": "Modelos armados con piezas rojas y negras cuyo tipo y marca están por identificar.",
+   "principle": "Sin identificación verificada no se describe su funcionamiento.",
+   "what": "Elemento por validar: parecen modelos de construcción o kits de entrenamiento mecánico. No se atribuye marca ni función hasta confirmarlo con el liceo.",
+   "industrialUses": [
+    "Por determinar tras la validación."
+   ],
+   "educationalProposals": [
+    "Propuesta: una vez identificados, observar cómo se transmite el movimiento entre sus piezas."
+   ],
+   "specs": [
+    {
+     "label": "Observación",
+     "value": "Piezas rojas y negras armadas como modelos mecánicos"
+    },
+    {
+     "label": "Marca, modelo y función",
+     "value": "Requiere validación humana"
+    }
+   ],
+   "industry40": [
+    "Prototipado"
+   ],
+   "competencies": [
+    "Creatividad",
+    "Resolución de problemas"
+   ],
+   "imageAlt": "Fotografía de referencia: Modelos de entrenamiento rojos y negros (por identificar), recortada de la panorámica de la sala.",
+   "validation": {
+    "confidence": "baja: se ven modelos armados con piezas rojas y negras; su naturaleza no es verificable",
+    "evidence": "Modelos mecánicos de piezas rojas y negras sobre un estante (junto a cajas organizadoras) y sobre un escritorio con monitores."
+   }
+  },
+  "computadores-estaciones-trabajo": {
+   "name": "Computadores de escritorio y monitores",
+   "summary": "Estaciones de trabajo con las que se diseña, programa y se obtienen datos de los proyectos.",
+   "principle": "Ejecutan software para diseñar piezas, programar dispositivos y registrar o analizar datos. El software instalado no se verifica en la fotografía.",
+   "what": "Son computadores de escritorio con monitor, teclado y mouse, dispuestos en estaciones de trabajo a lo largo de la sala.",
+   "industrialUses": [
+    "Diseño asistido, programación, simulación y monitoreo de procesos.",
+    "Análisis de datos de producción."
+   ],
+   "educationalProposals": [
+    "Propuesta: diseñar en el computador una pieza simple que luego pueda fabricarse.",
+    "Propuesta: programar una secuencia sencilla y probarla en una simulación."
+   ],
+   "specs": [
+    {
+     "label": "Equipamiento visible",
+     "value": "Monitores, torres, teclados y mouse"
+    },
+    {
+     "label": "Características del hardware y software",
+     "value": "No verificables: pendientes"
+    }
+   ],
+   "industry40": [
+    "Digitalización",
+    "Inteligencia artificial",
+    "Transformación digital"
+   ],
+   "competencies": [
+    "Alfabetización digital",
+    "Pensamiento computacional",
+    "Creatividad"
+   ],
+   "imageAlt": "Fotografía de referencia: Computadores de escritorio y monitores, recortada de la panorámica de la sala.",
+   "validation": {
+    "confidence": "alta en el tipo; marcas y modelos no legibles",
+    "evidence": "Hileras de computadores de escritorio con monitor, teclado y mouse a lo largo de las paredes de la sala."
+   }
+  },
+  "estacion-doble-monitor": {
+   "name": "Estación de trabajo con doble monitor",
+   "summary": "Puesto con dos pantallas montadas en un mismo soporte para trabajar con más espacio visual.",
+   "principle": "Ambos monitores se conectan a un mismo computador y amplían el escritorio digital.",
+   "what": "Es un puesto de trabajo con dos monitores sobre un brazo doble, que permite ver a la vez el código o el diseño y los resultados.",
+   "industrialUses": [
+    "Programar o diseñar mientras se observa la simulación o los datos."
+   ],
+   "educationalProposals": [
+    "Propuesta: trabajar en pareja, uno diseña en una pantalla y el otro revisa los datos en la otra."
+   ],
+   "specs": [
+    {
+     "label": "Configuración visible",
+     "value": "Dos monitores en soporte doble"
+    },
+    {
+     "label": "Tamaño, resolución y modelo",
+     "value": "No verificables: pendientes"
+    }
+   ],
+   "industry40": [
+    "Digitalización"
+   ],
+   "competencies": [
+    "Alfabetización digital",
+    "Trabajo colaborativo"
+   ],
+   "imageAlt": "Fotografía de referencia: Estación de trabajo con doble monitor, recortada de la panorámica de la sala.",
+   "validation": {
+    "confidence": "alta en el tipo; marca y modelo no legibles",
+    "evidence": "Dos monitores curvos montados en un soporte doble sobre un escritorio, con teclado y modelos rojos al frente."
+   }
+  },
+  "proyector-multimedia-techo": {
+   "name": "Proyector multimedia de techo",
+   "summary": "Proyector fijado al techo que muestra la pantalla de un computador sobre una superficie.",
+   "principle": "Recibe la imagen de un computador, la amplifica con una fuente de luz y óptica y la proyecta sobre la superficie de pantalla.",
+   "what": "Es un proyector multimedia montado en el techo, que proyecta imágenes y presentaciones para toda la sala.",
+   "industrialUses": [
+    "Presentaciones, demostraciones de software y clases expositivas."
+   ],
+   "educationalProposals": [
+    "Propuesta: proyectar el resultado de una simulación para que todo el curso lo analice en conjunto."
+   ],
+   "specs": [
+    {
+     "label": "Instalación visible",
+     "value": "Fijado al techo mediante soporte, junto a un riel metálico"
+    },
+    {
+     "label": "Modelo, luminosidad y resolución",
+     "value": "No verificables: pendientes"
+    }
+   ],
+   "industry40": [
+    "Digitalización"
+   ],
+   "competencies": [
+    "Alfabetización digital"
+   ],
+   "imageAlt": "Fotografía de referencia: Proyector multimedia de techo, recortada de la panorámica de la sala.",
+   "validation": {
+    "confidence": "alta en el tipo; marca y modelo no legibles",
+    "evidence": "Proyector colgado del cielo sobre un riel, orientado hacia la pantalla enrollable de pizarra."
+   }
+  },
+  "panel-de-lorenzo-dl-ngl": {
+   "name": "Panel DL NGL «Next Generation Laboratory» (De Lorenzo)",
+   "summary": "Panel informativo amarillo que ilustra las tecnologías de la Industria 4.0 dentro de un laboratorio de nueva generación.",
+   "principle": "Es material de divulgación: cada icono del esquema representa un área tecnológica y las flechas muestran cómo se conectan entre sí a través de la red del instituto y de internet.",
+   "what": "Es un panel informativo del fabricante De Lorenzo para su línea «Next Generation Laboratory» (DL NGL). Muestra un esquema 4.0 con tecnologías rotuladas como robótica y automatización, realidad aumentada y virtual, blockchain, ciberseguridad, Internet de las cosas, nube, inteligencia artificial, modelado e impresión 3D/4D y comercio electrónico.",
+   "industrialUses": [
+    "Introducir a estudiantes y visitantes en las áreas de la Industria 4.0.",
+    "Según el fabricante, la plataforma NGL se organiza en módulos temáticos (robótica, IoT, ciberseguridad, blockchain, inteligencia artificial, nube) con estaciones de docente y estudiantes."
+   ],
+   "educationalProposals": [
+    "Propuesta: elegir un icono del panel y buscar un ejemplo de esa tecnología en la vida cotidiana.",
+    "Propuesta: reconstruir el esquema con las tecnologías que más usan las familias de la comunidad."
+   ],
+   "specs": [
+    {
+     "label": "Fabricante (rotulado)",
+     "value": "De Lorenzo"
+    },
+    {
+     "label": "Línea (rotulado)",
+     "value": "DL NGL — Next Generation Laboratory"
+    },
+    {
+     "label": "Plataforma NGL (según el fabricante)",
+     "value": "Módulos temáticos con estación de docente y estaciones de estudiantes que ejecutan el software DL Workspace en Windows",
+     "source": "delorenzo-ngl"
+    },
+    {
+     "label": "Módulos efectivamente instalados en la sala",
+     "value": "No verificados: pendiente de confirmar con el liceo"
+    }
+   ],
+   "industry40": [
+    "Industria 4.0",
+    "Internet de las cosas",
+    "Inteligencia artificial",
+    "Robótica",
+    "Transformación digital"
+   ],
+   "competencies": [
+    "Alfabetización digital",
+    "Pensamiento crítico",
+    "Innovación"
+   ],
+   "imageAlt": "Fotografía de referencia: Panel DL NGL «Next Generation Laboratory» (De Lorenzo), recortada de la panorámica de la sala.",
+   "validation": {
+    "confidence": "alta: logotipo «DE LORENZO» y rótulo «DL NGL Next Generation Laboratory» legibles en el panel",
+    "evidence": "Panel amarillo con el logotipo De Lorenzo, el rótulo «DL NGL Next Generation Laboratory» y un esquema 4.0 con iconos rotulados."
+   }
+  }
+ }
+}

@@ -1,0 +1,282 @@
+{
+ "sala": {
+  "title": "Sala de Francés",
+  "summary": "Sala de clases ambientada con elementos de la cultura francófona: figuras del Principito, mapas de Francia, calendarios en francés y carteles con frases en este idioma.",
+  "institutionalNote": "Según el sitio web del liceo, el plurilingüismo es uno de sus sellos y se enseñan cuatro idiomas extranjeros: inglés, francés, alemán y chino mandarín. Esta plataforma no afirma certificaciones, convenios, intercambios ni alianzas específicas del francés que no figuren en una fuente oficial.",
+  "sourceNote": "Los nombres de elementos y textos mostrados se leen de las fotografías panorámicas de esta sala. La conexión física de la sala con el resto del recorrido está pendiente de validación.",
+  "validationNote": "Pendiente de revisión por el o la docente de francés del liceo."
+ },
+ "topics": {
+  "principito": {
+   "title": "El Principito (Le Petit Prince)",
+   "culturalContext": "«Le Petit Prince» es una novela corta de Antoine de Saint-Exupéry, publicada en 1943. Es una de las obras más traducidas del mundo. En ella, un zorro le enseña al príncipe a «apprivoiser» (crear lazos) y le dice que «l’essentiel est invisible pour les yeux».",
+   "educationalUse": "Sirve para trabajar comprensión lectora, descripciones de personajes y la frase del zorro («On ne voit bien qu’avec le cœur»). Los y las estudiantes pueden comparar la ilustración con el texto y crear su propia escena.",
+   "vocabulary": [
+    {
+     "text": "el zorro"
+    },
+    {
+     "text": "la rosa"
+    },
+    {
+     "text": "el corazón"
+    },
+    {
+     "text": "domesticar, crear lazos"
+    }
+   ],
+   "source": "Contenido cultural general; la presencia de las figuras y del mural se observa en las fotografías de la sala."
+  },
+  "calendrier": {
+   "title": "Le calendrier (el calendario)",
+   "culturalContext": "En francés, los días de la semana y los meses se escriben con minúscula, salvo al inicio de una oración. En la placa se lee «CALENDRIER · JEUDI · 3 · DÉCEMBRE», es decir, «jueves 3 de diciembre».",
+   "educationalUse": "Permite practicar la fecha cada día de clases: «Aujourd’hui, c’est jeudi 3 décembre.» También sirve para ordenar días y meses y para decir la fecha de cumpleaños.",
+   "vocabulary": [
+    {
+     "text": "el calendario"
+    },
+    {
+     "text": "jueves"
+    },
+    {
+     "text": "diciembre"
+    },
+    {
+     "text": "hoy"
+    }
+   ],
+   "source": "Contenido lingüístico general; el texto de la placa se lee en la fotografía."
+  },
+  "calendario-mural": {
+   "title": "Calendario mensual «DÉCEMBRE 2026»",
+   "culturalContext": "El tablero muestra el mes de diciembre de 2026 con ilustraciones y la marca «Férié» en algunos días. «Jour férié» significa feriado, día festivo.",
+   "educationalUse": "Se puede usar para leer fechas en voz alta, contar los días de clase y comparar los feriados de Chile con los de Francia.",
+   "vocabulary": [
+    {
+     "text": "el mes"
+    },
+    {
+     "text": "la semana"
+    },
+    {
+     "text": "feriado"
+    },
+    {
+     "text": "el día"
+    }
+   ],
+   "source": "Contenido lingüístico general; el tablero se observa en las fotografías."
+  },
+  "torre-eiffel": {
+   "title": "La Torre Eiffel (la tour Eiffel)",
+   "culturalContext": "La Torre Eiffel, en París, se inauguró en 1889 con motivo de la Exposición Universal y mide unos 330 metros. Es uno de los símbolos más reconocidos de Francia. En la sala hay una pequeña torre de madera y cojines con la inscripción «IN PARIS» y los colores de la bandera francesa.",
+   "educationalUse": "Sirve para presentar los símbolos de Francia, describir lugares («C’est grand», «C’est à Paris») y comparar monumentos de Chile y de Francia.",
+   "vocabulary": [
+    {
+     "text": "la torre"
+    },
+    {
+     "text": "París"
+    },
+    {
+     "text": "la bandera"
+    },
+    {
+     "text": "azul, blanco, rojo"
+    }
+   ],
+   "source": "Dato cultural general; los objetos decorativos se observan en las fotografías."
+  },
+  "carte-france": {
+   "title": "El mapa «La France»",
+   "culturalContext": "El mapa político de Francia muestra sus regiones en distintos colores. Francia es un país de Europa occidental cuya capital es París; el francés también se habla en otros países y territorios de todos los continentes.",
+   "educationalUse": "Permite localizar ciudades y regiones, decir de dónde se es («Je suis du Chili») y trabajar los puntos cardinales en francés.",
+   "vocabulary": [
+    {
+     "text": "el mapa"
+    },
+    {
+     "text": "la región"
+    },
+    {
+     "text": "la capital"
+    },
+    {
+     "text": "el país"
+    }
+   ],
+   "source": "Contenido geográfico general; el mapa se observa en las fotografías."
+  },
+  "plano-transporte": {
+   "title": "Plano de una red de transporte",
+   "culturalContext": "En la sala hay un plano enmarcado con líneas de una red de transporte y un listado al costado. Por su aspecto podría ser un plano del metro de París, pero eso no se pudo confirmar en la fotografía.",
+   "educationalUse": "Si se confirma, sirve para practicar cómo pedir y dar indicaciones («Où est la station ?», «Prenez la ligne…»). Hasta entonces se propone como un plano de transporte genérico.",
+   "vocabulary": [
+    {
+     "text": "el plano"
+    },
+    {
+     "text": "la línea"
+    },
+    {
+     "text": "la estación"
+    }
+   ],
+   "source": "Identificación visual pendiente de validación por el o la docente."
+  },
+  "estanteria": {
+   "title": "La estantería de materiales",
+   "culturalContext": "Estantería blanca con carpetas, cuadernos y libros, junto a láminas con esquemas y un calendario. Es el material de trabajo de la sala; el contenido de cada carpeta no es visible.",
+   "educationalUse": "Se puede usar para nombrar los útiles escolares en francés y practicar frases como «J’ai un cahier» o «Où est mon livre ?».",
+   "vocabulary": [
+    {
+     "text": "la biblioteca, la estantería"
+    },
+    {
+     "text": "el libro"
+    },
+    {
+     "text": "el cuaderno"
+    },
+    {
+     "text": "la carpeta"
+    }
+   ],
+   "source": "Vocabulario general; los elementos se observan en las fotografías."
+  },
+  "mural-asterix": {
+   "title": "Mural de una aldea con personajes de historieta",
+   "culturalContext": "El mural pintado muestra una aldea en el campo con personajes que recuerdan a «Astérix», la historieta francesa creada por René Goscinny y Albert Uderzo (1959). La identificación se basa solo en el estilo de los dibujos y debe ser confirmada.",
+   "educationalUse": "La historieta («la bande dessinée») es una buena puerta de entrada a la lectura en francés: se puede describir a los personajes y el paisaje con frases simples.",
+   "vocabulary": [
+    {
+     "text": "la historieta, el cómic"
+    },
+    {
+     "text": "la aldea"
+    },
+    {
+     "text": "el personaje"
+    },
+    {
+     "text": "el paisaje"
+    }
+   ],
+   "source": "Identificación visual por validar; contenido cultural general."
+  },
+  "cartel-maison": {
+   "title": "Cartel «Dans cette maison…»",
+   "culturalContext": "El cartel enumera, con el pronombre «on» (nosotros, de uso cotidiano), acuerdos de convivencia: «On s’aime», «On s’amuse», «On se pardonne», «On rit beaucoup», «On rêve». Son verbos pronominales y expresiones muy útiles.",
+   "educationalUse": "Se puede leer en voz alta, traducir y crear las «reglas de la sala» propias con la misma estructura. También sirve para revisar los verbos pronominales.",
+   "vocabulary": [
+    {
+     "text": "la casa"
+    },
+    {
+     "text": "nos queremos"
+    },
+    {
+     "text": "nos divertimos"
+    },
+    {
+     "text": "soñamos"
+    }
+   ],
+   "source": "Texto parcialmente legible en la fotografía; vocabulario general."
+  },
+  "pizarra-proyector": {
+   "title": "Pizarra blanca y proyector",
+   "culturalContext": "La sala cuenta con una pizarra blanca de gran formato, un proyector en el techo y parlantes. No se puede determinar desde la fotografía la marca, el modelo ni el uso que se les da.",
+   "educationalUse": "Sirve para nombrar el equipamiento de clase en francés y practicar instrucciones: «Regardez le tableau», «Écoutez», «Répétez, s’il vous plaît».",
+   "vocabulary": [
+    {
+     "text": "la pizarra"
+    },
+    {
+     "text": "el proyector"
+    },
+    {
+     "text": "el parlante"
+    },
+    {
+     "text": "escuchen"
+    }
+   ],
+   "source": "Elementos observados en las fotografías; sin datos técnicos verificados."
+  },
+  "puesto-docente": {
+   "title": "El puesto del docente (le bureau)",
+   "culturalContext": "Escritorio de madera con computador, impresora multifunción y útiles de oficina. La pantalla del computador mostraba un video y fue difuminada en la copia derivada para proteger la privacidad.",
+   "educationalUse": "Permite practicar el vocabulario de la sala y los objetos de oficina, y describir dónde está cada cosa con «sur», «à côté de» y «devant».",
+   "vocabulary": [
+    {
+     "text": "el escritorio, la oficina"
+    },
+    {
+     "text": "el computador"
+    },
+    {
+     "text": "la impresora"
+    },
+    {
+     "text": "la silla"
+    }
+   ],
+   "source": "Elementos observados en las fotografías; vocabulario general."
+  },
+  "panel-pasillo": {
+   "title": "Panel mural del pasillo",
+   "culturalContext": "Junto a la puerta hay un letrero pintado que empieza con «La maison…» y un tablero con el título «Aujourd’hui…» y etiquetas de colores. El resto del texto no es legible en la fotografía.",
+   "educationalUse": "Un tablero de «Aujourd’hui» suele usarse para la rutina diaria: fecha, tiempo y ánimo. Se propone como idea de actividad, no como descripción de lo que hace el liceo.",
+   "vocabulary": [
+    {
+     "text": "hoy"
+    },
+    {
+     "text": "la casa"
+    },
+    {
+     "text": "el panel, el letrero"
+    }
+   ],
+   "source": "Texto parcialmente legible; la función del tablero no está confirmada."
+  }
+ },
+ "capsules": {
+  "bonjour": {
+   "meaning": "Hola, buenos días.",
+   "usage": "Se usa durante el día para saludar, con personas conocidas y desconocidas.",
+   "example": {
+    "text": "¡Buenos días, señora!"
+   }
+  },
+  "bienvenue": {
+   "meaning": "Bienvenido, bienvenida.",
+   "usage": "Se dice para recibir a alguien. Con «à» se indica el lugar: «Bienvenue à Santiago».",
+   "example": {
+    "text": "¡Bienvenidos a nuestra sala!"
+   }
+  },
+  "merci": {
+   "meaning": "Gracias.",
+   "usage": "Se agrega «beaucoup» para decir «muchas gracias»: «Merci beaucoup».",
+   "example": {
+    "text": "¡Muchas gracias, señor!"
+   }
+  },
+  "au-revoir": {
+   "meaning": "Adiós, hasta la vista.",
+   "usage": "Es la despedida habitual, tanto formal como informal.",
+   "example": {
+    "text": "¡Adiós, hasta mañana!"
+   }
+  },
+  "comment-allez-vous": {
+   "meaning": "¿Cómo está usted? / ¿Cómo están ustedes?",
+   "usage": "Pregunta de cortesía, formal o dirigida a varias personas. Entre amigos se dice «Ça va ?».",
+   "example": {
+    "text": "Estoy bien, gracias. ¿Y usted?"
+   }
+  }
+ }
+}

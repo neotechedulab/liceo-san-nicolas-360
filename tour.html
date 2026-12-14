@@ -1,0 +1,184 @@
+<!doctype html>
+<html lang="es-CL" class="tour-page" data-i18n-title="tour.recorrido-360-liceo-san-nicolas">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self' data: blob:; font-src 'self'; connect-src 'self'; media-src 'self' blob:; worker-src 'self' blob:; object-src 'none'; base-uri 'self'; form-action 'self'">
+<meta name="referrer" content="strict-origin-when-cross-origin">
+<meta name="theme-color" content="#02052a">
+<title>Recorrido 360° · Liceo San Nicolás 360°</title>
+<meta name="description" content="Recorrido panorámico 360° por el Liceo Bicentenario de Excelencia Polivalente San Nicolás, desde el acceso principal hasta la sala de Innovación en la Industria 4.0 y la Sala de Francés." data-i18n-attr="content:tour.recorrido-panoramico-360-por-el">
+<meta name="robots" content="noindex, nofollow">
+<link rel="icon" type="image/png" href="assets/icons/favicon-64.png">
+<link rel="stylesheet" href="assets/css/base.css">
+<link rel="stylesheet" href="assets/js/vendor/pannellum.css">
+<link rel="stylesheet" href="assets/css/tour.css">
+<link rel="stylesheet" href="assets/css/ficha.css">
+<script src="assets/js/prefs.js"></script>
+</head>
+<body>
+<a class="skip-link" href="#toolbar" data-i18n="tour.ir-a-los-controles-del">Ir a los controles del recorrido</a>
+<div id="app" data-state="loading">
+
+  <div id="pano" tabindex="0" role="application" aria-roledescription="visor panorámico 360°" aria-label="Panorámica 360°. Arrastra para mirar alrededor; usa las flechas del teclado para girar, más y menos para acercar. Las alternativas textuales están en el botón Versión textual." data-i18n-attr="aria-label:tour.panoramica-360-arrastra-para-mirar"></div>
+
+  <div class="loader" id="loader" role="status">
+    <div class="loader__inner">
+      <img src="assets/logos/escudo-liceo-256.png" width="96" height="96" alt="">
+      <p id="loader-msg" data-i18n="tour.cargando-el-recorrido">Cargando el recorrido…</p>
+      <div class="bar" aria-hidden="true"><i></i></div>
+    </div>
+  </div>
+
+  <div class="topbar">
+    <div class="glass scene-card">
+      <a class="home" href="index.html" aria-label="Volver a la página de inicio" data-i18n-attr="aria-label:tour.volver-a-la-pagina-de"><img src="assets/logos/escudo-liceo-256.png" width="48" height="48" alt=""></a>
+      <div class="txt"><small id="scene-zone" data-i18n="tour.liceo-san-nicolas-360">Liceo San Nicolás 360°</small><h1 id="scene-title" data-i18n="tour.cargando">Cargando…</h1></div>
+    </div>
+    <div class="glass toolbar" id="toolbar" role="toolbar" aria-label="Controles del recorrido" data-i18n-attr="aria-label:tour.controles-del-recorrido">
+      <button class="tbtn" id="b-home" type="button" aria-label="Volver al acceso principal" data-i18n-attr="aria-label:tour.volver-al-acceso-principal"><i data-icon="house"></i><span class="tip" data-i18n="tour.al-inicio-h">Al inicio · H</span></button>
+      <button class="tbtn" id="b-scenes" type="button" aria-expanded="false" aria-controls="p-scenes" aria-label="Lista de escenas" data-i18n-attr="aria-label:tour.lista-de-escenas"><i data-icon="layers"></i><span class="tip" data-i18n="tour.escenas-e">Escenas · E</span></button>
+      <button class="tbtn" id="b-equip" type="button" aria-expanded="false" aria-controls="p-equip" aria-label="Explora las tecnologías de Industria 4.0" data-i18n-attr="aria-label:tour.explora-las-tecnologias-de-industria"><i data-icon="cpu"></i><span class="tip" data-i18n="tour.tecnologias-4-0-c">Tecnologías 4.0 · C</span></button>
+      <button class="tbtn" id="b-fr" type="button" aria-expanded="false" aria-controls="p-fr" aria-label="Descubre el francés" data-i18n-attr="aria-label:fr.discover"><i data-icon="languages"></i><span class="tip" data-i18n="fr.discover-tip">Descubre el francés · L</span></button>
+      <button class="tbtn" id="b-map" type="button" aria-pressed="true" aria-controls="mapcard" aria-label="Mostrar u ocultar el mapa" data-i18n-attr="aria-label:tour.mostrar-u-ocultar-el-mapa"><i data-icon="map"></i><span class="tip" data-i18n="tour.mapa-m">Mapa · M</span></button>
+      <button class="tbtn" id="b-guide" type="button" aria-pressed="false" aria-label="Recorrido guiado hasta Industria 4.0" data-i18n-attr="aria-label:tour.recorrido-guiado-hasta-industria-4"><i data-icon="route"></i><span class="tip" data-i18n="tour.recorrido-guiado-g">Recorrido guiado · G</span></button>
+      <span class="sep" aria-hidden="true"></span>
+      <button class="tbtn" id="b-rotate" type="button" aria-pressed="false" aria-label="Autorrotación" data-i18n-attr="aria-label:tour.autorrotacion"><i data-icon="rotate-3d"></i><span class="tip" data-i18n="tour.autorrotacion-r">Autorrotación · R</span></button>
+      <button class="tbtn" id="b-gyro" type="button" aria-pressed="false" aria-label="Giroscopio del dispositivo" hidden data-i18n-attr="aria-label:tour.giroscopio-del-dispositivo"><i data-icon="smartphone"></i><span class="tip" data-i18n="tour.giroscopio">Giroscopio</span></button>
+      <button class="tbtn" id="b-vr" type="button" aria-label="Modo de realidad virtual (WebXR)" data-i18n-attr="aria-label:tour.modo-de-realidad-virtual-webxr"><i data-icon="glasses"></i><span class="tip" data-i18n="tour.realidad-virtual">Realidad virtual</span></button>
+      <button class="tbtn" id="b-full" type="button" aria-pressed="false" aria-label="Pantalla completa" data-i18n-attr="aria-label:tour.pantalla-completa"><i data-icon="maximize"></i><span class="tip" data-i18n="tour.pantalla-completa-f">Pantalla completa · F</span></button>
+      <span class="sep" aria-hidden="true"></span>
+      <button class="tbtn" id="b-text" type="button" aria-label="Versión textual del recorrido" data-i18n-attr="aria-label:tour.version-textual-del-recorrido"><i data-icon="file-text"></i><span class="tip" data-i18n="tour.version-textual-t">Versión textual · T</span></button>
+      <button class="tbtn" id="b-a11y" type="button" aria-expanded="false" aria-controls="p-a11y" aria-label="Accesibilidad" data-i18n-attr="aria-label:tour.accesibilidad"><i data-icon="accessibility"></i><span class="tip" data-i18n="tour.accesibilidad">Accesibilidad</span></button>
+      <button class="tbtn" id="b-help" type="button" aria-label="Ayuda y atajos de teclado" data-i18n-attr="aria-label:tour.ayuda-y-atajos-de-teclado"><i data-icon="circle-help"></i><span class="tip" data-i18n="tour.ayuda">Ayuda · ?</span></button>
+    </div>
+  </div>
+
+  <span class="chip chip--warn provisional" id="prov-chip" title="Las conexiones entre escenas se infirieron desde las fotos y están pendientes de validación en terreno." data-i18n="tour.conexiones-provisionales" data-i18n-attr="title:tour.las-conexiones-entre-escenas-se">Conexiones provisionales</span>
+
+  <!-- Guía -->
+  <section class="glass guide" id="guide" aria-label="Recorrido guiado" data-i18n-attr="aria-label:tour.recorrido-guiado">
+    <div class="guide__row"><span class="guide__step" id="guide-step"></span><p class="guide__text" id="guide-text" style="margin:0"></p></div>
+    <div class="guide__bar" aria-hidden="true"><i id="guide-bar" style="width:0"></i></div>
+    <div class="guide__btns">
+      <button class="btn btn--ghost" id="g-prev" type="button"><i data-icon="chevron-left" data-size="18"></i><span data-i18n="tour.anterior">Anterior</span></button>
+      <button class="btn" id="g-next" type="button"><span data-i18n="tour.siguiente">Siguiente</span><i data-icon="chevron-right" data-size="18"></i></button>
+      <button class="btn btn--ghost" id="g-exit" type="button" data-i18n="tour.salir-de-la-guia">Salir de la guía</button>
+    </div>
+  </section>
+  <div class="edge-arrow l" id="arrow-l" aria-hidden="true"><i data-icon="chevron-left" data-size="20"></i><span data-i18n="tour.gira-a-la-izquierda">Gira a la izquierda</span></div>
+  <div class="edge-arrow r" id="arrow-r" aria-hidden="true"><span data-i18n="tour.gira-a-la-derecha">Gira a la derecha</span><i data-icon="chevron-right" data-size="20"></i></div>
+
+  <!-- Mapa -->
+  <section class="glass mapcard" id="mapcard" aria-label="Mapa esquemático" data-i18n-attr="aria-label:tour.mapa-esquematico">
+    <h2><span data-i18n="tour.mapa-esquematico">Mapa esquemático</span><span id="map-count"></span></h2>
+    <div id="map-host"></div>
+    <div class="quick">
+      <button type="button" id="q-start"><i data-icon="house" data-size="16"></i><span data-i18n="tour.acceso-principal">Acceso principal</span></button>
+      <button type="button" id="q-ind" class="go40"><i data-icon="cpu" data-size="16"></i><span data-i18n="tour.industria-4-0">Industria 4.0</span></button>
+    </div>
+    <p class="note" data-i18n="tour.mapa-de-nodos-no-un">Mapa de nodos, no un plano. Las líneas punteadas son conexiones aún por validar.</p>
+  </section>
+
+  <!-- Panel escenas -->
+  <aside class="glass panel" id="p-scenes" aria-label="Lista de escenas" data-i18n-attr="aria-label:tour.lista-de-escenas">
+    <header><h2 data-i18n="tour.escenas-del-recorrido">Escenas del recorrido</h2><button class="xbtn" type="button" data-close="p-scenes" aria-label="Cerrar lista de escenas" data-i18n-attr="aria-label:tour.cerrar-lista-de-escenas"><i data-icon="x"></i></button></header>
+    <div class="panel__body">
+      <div class="filters" id="filters" role="group" aria-label="Filtrar por zona" data-i18n-attr="aria-label:tour.filtrar-por-zona"></div>
+      <ul class="scene-list" id="scene-list"></ul>
+    </div>
+  </aside>
+
+  <!-- Catálogo de tecnologías (v1.1.0) -->
+  <aside class="glass panel" id="p-equip" aria-label="Explora las tecnologías de Industria 4.0" data-i18n-attr="aria-label:tour.explora-las-tecnologias-de-industria">
+    <header><h2 data-i18n="tour.explora-las-tecnologias-de-industria">Explora las tecnologías de Industria 4.0</h2><button class="xbtn" type="button" data-close="p-equip" aria-label="Cerrar el catálogo de tecnologías" data-i18n-attr="aria-label:tour.cerrar-el-catalogo-de-tecnologias"><i data-icon="x"></i></button></header>
+    <div class="panel__body">
+      <div class="eq-prog">
+        <div class="eq-prog__row"><span id="eq-progress-text">—</span><button type="button" class="btn-lite" id="eq-reset" data-i18n="tour.reiniciar">Reiniciar</button></div>
+        <div class="eq-bar" id="eq-progress" role="progressbar" aria-label="Progreso de exploración" aria-valuemin="0" aria-valuenow="0" aria-valuemax="0" data-i18n-attr="aria-label:tour.progreso-de-exploracion"><i></i></div>
+      </div>
+      <div class="filters" id="eq-filters" role="group" aria-label="Filtrar por categoría tecnológica" data-i18n-attr="aria-label:tour.filtrar-por-categoria-tecnologica"></div>
+      <ul class="scene-list" id="eq-list"></ul>
+      <p class="field-note" data-i18n="tour.cada-equipo-muestra-su-estado">Cada equipo muestra su estado de validación. Lo «probable» o «pendiente» aún no fue confirmado por el liceo.</p>
+    </div>
+  </aside>
+
+  <!-- Ficha del equipo: panel lateral en escritorio, hoja inferior en móvil -->
+  <aside class="glass ficha" id="ficha" aria-label="Ficha del equipo" aria-hidden="true" data-i18n-attr="aria-label:tour.ficha-del-equipo">
+    <div class="ficha__grab" aria-hidden="true"></div>
+    <div class="ficha__top"><button class="btn-lite" type="button" id="ficha-back" hidden><i data-icon="chevron-left" data-size="16"></i><span data-i18n="tour.catalogo">Catálogo</span></button><span class="ficha__kind" data-i18n="tour.ficha-tecnologica">Ficha tecnológica</span><button class="xbtn" type="button" id="ficha-close" aria-label="Cerrar la ficha" data-i18n-attr="aria-label:tour.cerrar-la-ficha"><i data-icon="x"></i></button></div>
+    <div class="ficha__scroll" id="ficha-body"></div>
+  </aside>
+  <button class="glass eq-cta" id="eq-cta" type="button" hidden><i data-icon="cpu" data-size="18"></i><span data-i18n="tour.explora-las-tecnologias-de-industria">Explora las tecnologías de Industria 4.0</span><b id="eq-cta-count"></b></button>
+
+  <!-- Descubre el francés (v1.2.0) -->
+  <aside class="glass panel" id="p-fr" aria-label="Descubre el francés" data-i18n-attr="aria-label:fr.discover">
+    <header><h2 data-i18n="fr.discover">Descubre el francés</h2><button class="xbtn" type="button" data-close="p-fr" aria-label="Cerrar" data-i18n-attr="aria-label:tour.cerrar"><i data-icon="x"></i></button></header>
+    <div class="panel__body"></div>
+  </aside>
+
+  <!-- Panel accesibilidad -->
+  <aside class="glass panel" id="p-a11y" aria-label="Opciones de accesibilidad" data-i18n-attr="aria-label:tour.opciones-de-accesibilidad">
+    <header><h2 data-i18n="tour.accesibilidad">Accesibilidad</h2><button class="xbtn" type="button" data-close="p-a11y" aria-label="Cerrar opciones de accesibilidad" data-i18n-attr="aria-label:tour.cerrar-opciones-de-accesibilidad"><i data-icon="x"></i></button></header>
+    <div class="panel__body">
+      <p class="field-note" style="margin-top:0" data-i18n="tour.referencia-de-diseno-wcag-2">Referencia de diseño: WCAG 2.2 nivel AA. No hay certificación ni auditoría formal.</p>
+      <h3 style="font-size:.78rem;letter-spacing:.14em;text-transform:uppercase;color:var(--yellow);margin:1rem 0 .5rem" data-i18n="tour.tamano-del-texto">Tamaño del texto</h3>
+      <div class="seg" id="seg-text" role="group" aria-label="Tamaño del texto" data-i18n-attr="aria-label:tour.tamano-del-texto"></div>
+      <div class="switch"><span id="lbl-rm" data-i18n="tour.movimiento-reducido">Movimiento reducido</span><button type="button" role="switch" id="sw-rm" aria-checked="false" aria-labelledby="lbl-rm"></button></div>
+      <div class="switch"><span id="lbl-hc" data-i18n="tour.alto-contraste">Alto contraste</span><button type="button" role="switch" id="sw-hc" aria-checked="false" aria-labelledby="lbl-hc"></button></div>
+      <div class="switch"><span id="lbl-nar" data-i18n="tour.narracion-de-escenas">Narración de escenas</span><button type="button" role="switch" id="sw-nar" aria-checked="false" aria-labelledby="lbl-nar"></button></div>
+      <button class="btn btn--ghost" type="button" id="b-read" style="margin-top:1rem;width:100%"><i data-icon="volume-2" data-size="18"></i><span data-i18n="tour.leer-la-escena-actual">Leer la escena actual</span></button>
+      <p class="field-note" id="nar-note" data-i18n="tour.la-narracion-usa-la-voz">La narración usa la voz de tu dispositivo (Web Speech API), si está disponible.</p>
+    </div>
+  </aside>
+
+  <!-- Dock -->
+  <div class="glass dock" id="dock" role="group" aria-label="Zoom y navegación" data-i18n-attr="aria-label:tour.zoom-y-navegacion">
+    <button class="tbtn" id="d-prev" type="button" aria-label="Escena anterior" data-i18n-attr="aria-label:tour.escena-anterior"><i data-icon="chevron-left"></i></button>
+    <span class="lbl" id="d-pos" aria-live="polite"></span>
+    <button class="tbtn" id="d-next" type="button" aria-label="Escena siguiente" data-i18n-attr="aria-label:tour.escena-siguiente"><i data-icon="chevron-right"></i></button>
+    <span class="sep" aria-hidden="true"></span>
+    <button class="tbtn" id="d-zout" type="button" aria-label="Alejar" data-i18n-attr="aria-label:tour.alejar"><i data-icon="zoom-out"></i></button>
+    <button class="tbtn" id="d-zin" type="button" aria-label="Acercar" data-i18n-attr="aria-label:tour.acercar"><i data-icon="zoom-in"></i></button>
+  </div>
+
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+  <div class="sr-only" id="live" aria-live="polite" aria-atomic="true"></div>
+
+  <!-- Diálogos -->
+  <dialog class="dlg" id="dlg-info" aria-labelledby="dlg-info-title">
+    <div class="dlg__head"><div><span class="chip chip--glass" id="dlg-info-kind"></span><h2 id="dlg-info-title"></h2></div><button class="xbtn" type="button" data-dclose aria-label="Cerrar" data-i18n-attr="aria-label:tour.cerrar"><i data-icon="x"></i></button></div>
+    <div class="dlg__body" id="dlg-info-body"></div>
+  </dialog>
+  <dialog class="dlg" id="dlg-help" aria-labelledby="dlg-help-title">
+    <div class="dlg__head"><div><span class="chip chip--glass" data-i18n="tour.ayuda-2">Ayuda</span><h2 id="dlg-help-title" data-i18n="tour.como-recorrer-el-liceo">Cómo recorrer el liceo</h2></div><button class="xbtn" type="button" data-dclose aria-label="Cerrar" data-i18n-attr="aria-label:tour.cerrar"><i data-icon="x"></i></button></div>
+    <div class="dlg__body">
+      <p data-i18n="tour.arrastra-con-el-mouse-o">Arrastra con el mouse o el dedo para mirar alrededor. Usa la rueda o pellizca para acercar. Toca las flechas amarillas del piso para avanzar; los círculos blancos y celestes abren información; los botones cuadrados de color (con el icono de la tecnología) abren la ficha de un equipo de la sala de Industria 4.0.</p>
+      <h3 data-i18n="tour.teclado">Teclado</h3>
+      <ul class="kbd-list">
+        <li><span data-i18n="tour.mirar-alrededor">Mirar alrededor</span><span><kbd>←</kbd> <kbd>→</kbd> <kbd>↑</kbd> <kbd>↓</kbd></span></li>
+        <li><span data-i18n="tour.acercar-alejar">Acercar / alejar</span><span><kbd>+</kbd> <kbd>−</kbd></span></li>
+        <li><span data-i18n="tour.escena-anterior-siguiente">Escena anterior / siguiente</span><span><kbd>[</kbd> <kbd>]</kbd></span></li>
+        <li><span data-i18n="tour.escenas-mapa-guia">Escenas · Mapa · Guía</span><span><kbd>E</kbd> <kbd>M</kbd> <kbd>G</kbd></span></li>
+        <li><span data-i18n="tour.catalogo-de-tecnologias-4-0">Catálogo de tecnologías 4.0</span><span><kbd>C</kbd></span></li>
+        <li><span data-i18n="fr.discover">Descubre el francés</span><span><kbd>L</kbd></span></li>
+        <li><span data-i18n="tour.autorrotacion-pantalla-completa">Autorrotación · Pantalla completa</span><span><kbd>R</kbd> <kbd>F</kbd></span></li>
+        <li><span data-i18n="tour.version-textual-inicio">Versión textual · Inicio</span><span><kbd>T</kbd> <kbd>H</kbd></span></li>
+        <li><span data-i18n="tour.cerrar-paneles">Cerrar paneles</span><span><kbd>Esc</kbd></span></li>
+      </ul>
+      <h3 data-i18n="tour.realidad-virtual">Realidad virtual</h3>
+      <p id="vr-status"></p>
+    </div>
+  </dialog>
+  <dialog class="dlg wide" id="dlg-text" aria-labelledby="dlg-text-title">
+    <div class="dlg__head"><div><span class="chip chip--glass" data-i18n="tour.alternativa-accesible">Alternativa accesible</span><h2 id="dlg-text-title" data-i18n="tour.version-textual-del-recorrido">Versión textual del recorrido</h2></div><button class="xbtn" type="button" data-dclose aria-label="Cerrar" data-i18n-attr="aria-label:tour.cerrar"><i data-icon="x"></i></button></div>
+    <div class="dlg__body"><p data-i18n="tour.todas-las-escenas-con-su">Todas las escenas con su descripción, sus conexiones y sus puntos de interés, sin necesidad de usar el visor panorámico.</p><ol class="tx-list" id="tx-list"></ol></div>
+  </dialog>
+  <noscript><div class="noscript-box"><p>El recorrido 360° necesita JavaScript. Revisa la <a href="acerca.html">descripción del proyecto</a> o el <a href="index.html">sitio de inicio</a>.</p></div></noscript>
+</div>
+
+<script src="assets/js/vendor/pannellum.js"></script>
+<script src="assets/js/boot-check.js"></script>
+<script type="module" src="assets/js/pages/tour.js"></script>
+</body>
+</html>

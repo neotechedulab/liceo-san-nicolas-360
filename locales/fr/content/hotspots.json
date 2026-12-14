@@ -1,0 +1,140 @@
+{
+ "types": [
+  "Navigation",
+  "Information",
+  "Éducatif",
+  "Multimédia"
+ ],
+ "hotspots": {
+  "info-recepcion-escudo": {
+   "title": "Blason de l’établissement",
+   "description": "Sur le mur du hall, on voit un panneau décoratif portant le blason de l’établissement."
+  },
+  "info-central1-vitrina": {
+   "title": "Vitrine de mathématiques et de physique",
+   "description": "Vitrine d’information avec des titres de mathématiques et de physique, le long du couloir."
+  },
+  "info-central3-laminas": {
+   "title": "Planches encadrées",
+   "description": "Planches portant des noms scientifiques d’espèces naturelles (par exemple Evernia prunastri). Leur auteur et leur contexte restent à confirmer avec l’établissement."
+  },
+  "info-acceso40-rotulo": {
+   "title": "Inscription « MENCIÓN 4.0 »",
+   "description": "La porte porte l’inscription « MENCIÓN 4.0 ». La portée exacte de cette mention reste à confirmer avec l’établissement."
+  },
+  "edu-ingreso-panel": {
+   "title": "Panneau « 4.0 » (De Lorenzo)",
+   "description": "Panneau jaune portant l’inscription « 4.0 » et un diagramme circulaire. Sur la photo, on lit des étiquettes comme Artificial Intelligence, Making/Modeling 3D/4D Printing, Cloud Computing et Big Data. C’est un bon point de départ pour découvrir les concepts de l’Industrie 4.0.",
+   "equipment": "Panneau jaune avec diagramme 4.0 et logo De Lorenzo (visibles sur la photo)"
+  },
+  "edu-estacion-modular": {
+   "title": "Station modulaire d’entraînement",
+   "description": "Station aux composants modulaires rouges et noirs. Elle peut être liée à l’automatisation et à la robotique, mais sa marque et sa fonction exacte restent à confirmer avec l’établissement.",
+   "equipment": "Station modulaire (identification précise en attente)"
+  },
+  "edu-computacion-pc": {
+   "title": "Postes informatiques",
+   "description": "Rangée d’ordinateurs. Elle renvoie à la programmation et au travail sur des données.",
+   "equipment": "Ordinateurs sur une table blanche (visibles sur la photo)"
+  },
+  "edu-computacion-maqueta": {
+   "title": "Maquette « MAQUETA 4.0 »",
+   "description": "Maquette portant l’inscription « MAQUETA 4.0 ». Elle sert ici de porte d’entrée aux systèmes cyber-physiques et à l’automatisation ; son fonctionnement précis reste à confirmer.",
+   "equipment": "Maquette portant l’inscription MAQUETA 4.0 (inscription visible sur la photo)"
+  },
+  "edu-fabricacion-equipos": {
+   "title": "Équipements noirs et orange",
+   "description": "Équipements au boîtier orange qui pourraient relever de la fabrication numérique (par exemple l’impression 3D). Leur identification est en attente de confirmation par l’établissement.",
+   "equipment": "À confirmer"
+  },
+  "edu-panel-detalle": {
+   "title": "Panneau « 4.0 » (De Lorenzo)",
+   "description": "Panneau jaune portant l’inscription « 4.0 » et un diagramme circulaire. Sur la photo, on lit des étiquettes comme Artificial Intelligence, Making/Modeling 3D/4D Printing, Cloud Computing et Big Data. C’est un bon point de départ pour découvrir les concepts de l’Industrie 4.0.",
+   "equipment": "Panneau jaune avec diagramme 4.0 et logo De Lorenzo (visibles sur la photo)"
+  },
+  "info-pasillo-casilleros": {
+   "title": "Casiers avec cadenas",
+   "description": "Blocs de casiers métalliques avec cadenas le long du couloir."
+  },
+  "info-pasillo-letrero-matfis": {
+   "title": "Panneau « Departamento de Matemática y Física »",
+   "description": "Panneau en bois au-dessus d’une porte du couloir. On lit « Departamento de Matemática y Física » (département de mathématiques et de physique) ; il n’appartient pas à la salle de français."
+  },
+  "info-pasillo-sala-02-rotulo": {
+   "title": "Inscription « SALA 02 »",
+   "description": "La porte en bois porte une inscription lisible : « SALA 02 ». Que l’intérieur corresponde à la salle photographiée comme salle de français se déduit de l’ordre des photographies ; l’établissement doit le confirmer."
+  },
+  "edu-frances-panel-pasillo": {
+   "title": "Panneau mural en français",
+   "description": "À côté de la porte, une pancarte peinte indique « La maison… » et un tableau intitulé « Aujourd’hui… » porte des étiquettes de couleur."
+  },
+  "edu-frances-principito-acceso": {
+   "title": "Le Petit Prince et le renard",
+   "description": "Figures en papier mâché du Petit Prince (une fleur à la main) et du renard, sur un tapis en caoutchouc rose avec des coussins."
+  },
+  "edu-frances-calendrier-acceso": {
+   "title": "Calendrier en français",
+   "description": "Plaque en bois portant l’inscription lisible « CALENDRIER · JEUDI · 3 · DÉCEMBRE »."
+  },
+  "edu-frances-pizarra-acceso": {
+   "title": "Tableau blanc et projecteur",
+   "description": "Grand tableau blanc avec un appareil sur son bord supérieur ; plus loin, un projecteur au plafond et des haut-parleurs."
+  },
+  "edu-frances-eiffel-acceso": {
+   "title": "Tour Eiffel miniature",
+   "description": "Une petite tour Eiffel en bois près du tableau ; sur le tapis, des coussins portant l’inscription « IN PARIS » et les couleurs du drapeau français."
+  },
+  "edu-frances-mural-principito": {
+   "title": "Fresque « Le Petit Prince »",
+   "description": "Fresque peinte du Petit Prince avec le titre « Le Petit Prince » et la signature « Antoine de Saint-Exupéry ». Au-dessus, on lit en partie une phrase manuscrite."
+  },
+  "edu-frances-calendario-mural": {
+   "title": "Calendrier mural « DÉCEMBRE 2026 »",
+   "description": "Tableau blanc avec le mois en français, des illustrations et la mention « Férié » sur certains jours."
+  },
+  "edu-frances-plano-transporte": {
+   "title": "Plan de réseau de transport",
+   "description": "Plan encadré d’un réseau de lignes avec une liste sur le côté ; d’après son aspect, ce pourrait être le plan du métro de Paris (à valider)."
+  },
+  "edu-frances-estanteria": {
+   "title": "Étagère de matériel",
+   "description": "Étagère blanche avec des classeurs, des cahiers et des livres."
+  },
+  "edu-frances-mural-asterix": {
+   "title": "Fresque d’un village avec des personnages de bande dessinée",
+   "description": "Fresque peinte d’un village en pleine campagne, avec des personnages qui rappellent la bande dessinée française « Astérix » (identification visuelle à valider)."
+  },
+  "edu-frances-carte-france": {
+   "title": "Carte « La France »",
+   "description": "Carte intitulée « La France » avec les régions en différentes couleurs, à côté d’une planche avec un schéma et d’un calendrier."
+  },
+  "edu-frances-cartel-maison": {
+   "title": "Affiche « Dans cette maison… »",
+   "description": "Affiche sombre qui commence par « DANS CETTE MAISON » et énumère de courtes phrases en français (« On s’aime », « On s’amuse », « On rêve »…)."
+  },
+  "edu-frances-puesto-docente": {
+   "title": "Poste de l’enseignant",
+   "description": "Bureau avec ordinateur, imprimante multifonction et fournitures de bureau. L’écran de l’ordinateur a été flouté pour protéger la vie privée."
+  },
+  "edu-frances-principito-escritorio": {
+   "title": "Le Petit Prince et le renard",
+   "description": "De l’autre côté de la salle, on voit les figures du Petit Prince et du renard près de la porte."
+  },
+  "edu-frances-calendrier-pizarra": {
+   "title": "Calendrier en français",
+   "description": "Plaque en bois portant l’inscription « CALENDRIER · JEUDI · 3 · DÉCEMBRE » au-dessus de la porte à deux battants."
+  },
+  "edu-frances-principito-pizarra": {
+   "title": "Le Petit Prince",
+   "description": "Figure en papier mâché du Petit Prince près de la porte."
+  },
+  "edu-frances-pizarra-pizarra": {
+   "title": "Tableau blanc et projecteur",
+   "description": "Grand tableau blanc près du coin du renard en papier mâché."
+  },
+  "edu-frances-eiffel-pizarra": {
+   "title": "Tour Eiffel miniature",
+   "description": "Petite tour Eiffel en bois posée sur un meuble près du tableau."
+  }
+ }
+}

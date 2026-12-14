@@ -1,0 +1,44 @@
+/* Ficha tecnológica de equipos (v1.1.0): estilos compartidos por el visor (tour.html) y la vista previa del editor local. */
+.btn-lite { display: inline-flex; align-items: center; gap: .3rem; min-height: 36px; padding: .3rem .8rem; border-radius: 999px; border: 1px solid var(--glass-line); background: rgba(244, 246, 250, .08); color: var(--on-dark); font: inherit; font-size: .8rem; font-weight: 700; cursor: pointer; }
+.btn-lite:hover, .btn-lite[aria-current="true"] { background: var(--yellow); color: var(--ink); border-color: var(--yellow); }
+.btn-lite[hidden] { display: none; }
+.fx-photo { margin: .3rem 0 0; }
+.fx-photo img { width: 100%; height: auto; aspect-ratio: 5 / 3; object-fit: cover; border-radius: 14px; background: #000; display: block; }
+.fx-photo figcaption { font-size: .72rem; color: var(--on-dark-muted); margin-top: .35rem; }
+.fx-head { margin: .7rem 0 .6rem; }
+.fx-cat { display: inline-flex; align-items: center; gap: .3rem; }
+.fx-head h2 { margin: .45rem 0 .3rem; font-size: 1.45rem; line-height: 1.15; letter-spacing: -.02em; outline: none; }
+.fx-head h2:focus-visible { outline: 2px solid var(--yellow); outline-offset: 3px; border-radius: 6px; }
+.fx-sum { margin: 0; color: var(--on-dark); font-size: .98rem; line-height: 1.45; }
+.fx-status { display: grid; gap: .15rem; padding: .6rem .8rem; border-radius: 12px; border: 1px solid var(--glass-line); font-size: .84rem; margin-bottom: .8rem; }
+.fx-status b { font-size: .86rem; } .fx-status span { color: var(--on-dark-muted); }
+.fx-status--ok { border-color: rgba(52, 211, 153, .65); background: rgba(52, 211, 153, .1); }
+.fx-status--warn { border-color: rgba(251, 245, 12, .7); background: rgba(251, 245, 12, .09); border-style: dashed; }
+.fx-where h3 { font-size: .72rem; letter-spacing: .14em; text-transform: uppercase; color: var(--yellow); margin: 0 0 .4rem; }
+.fx-where__btns { display: flex; flex-wrap: wrap; gap: 6px; margin-bottom: .9rem; }
+.fx { border: 1px solid var(--glass-line); border-radius: 14px; background: rgba(244, 246, 250, .05); margin-bottom: 8px; overflow: hidden; }
+.fx summary { display: flex; align-items: center; gap: .6rem; padding: .75rem .9rem; min-height: 48px; cursor: pointer; font-weight: 800; font-size: .95rem; list-style: none; }
+.fx summary::-webkit-details-marker { display: none; }
+.fx summary:focus-visible { outline: 2px solid var(--yellow); outline-offset: -2px; }
+.fx summary span { flex: 1; }
+.fx summary .ico:first-child { color: var(--cyan); }
+.fx__chev { transition: transform .25s var(--ease); }
+.fx[open] .fx__chev { transform: rotate(180deg); }
+.fx[open] > summary { background: rgba(244, 246, 250, .07); }
+.fx__body { padding: .2rem .95rem .9rem; animation: fxIn .28s var(--ease); }
+@keyframes fxIn { from { opacity: 0; transform: translateY(-4px); } }
+.fx__body p { margin: .4rem 0; color: var(--on-dark); font-size: .92rem; line-height: 1.5; }
+.fx-list { margin: .3rem 0; padding-left: 1.1rem; display: grid; gap: .35rem; font-size: .9rem; line-height: 1.45; }
+.fx-dl { display: grid; grid-template-columns: minmax(96px, 36%) 1fr; gap: .35rem .8rem; margin: .3rem 0; font-size: .88rem; }
+.fx-dl dt { color: var(--on-dark-muted); font-weight: 700; } .fx-dl dd { margin: 0; overflow-wrap: anywhere; }
+.fx-evid { font-size: .84rem !important; color: var(--on-dark-muted) !important; }
+.fx-tag, .tag-ped { font-size: .76rem !important; font-weight: 700; color: var(--on-dark-muted) !important; }
+.fx-k { font-size: .66rem; margin-left: .2rem; }
+.fx-k--pendiente { border-style: dashed; } .fx-k--verificado { border-color: rgba(52, 211, 153, .7); }
+.fx-cards { display: grid; gap: 8px; margin-top: .6rem; }
+.fx-card { background: rgba(244, 246, 250, .06); border: 1px solid var(--glass-line); border-radius: 12px; padding: .6rem .8rem; }
+.fx-card h4 { margin: 0 0 .2rem; font-size: .76rem; letter-spacing: .08em; text-transform: uppercase; color: var(--cyan); }
+.fx-card p { margin: 0 !important; font-size: .88rem !important; }
+.fx-chips { display: flex; flex-wrap: wrap; gap: 6px; }
+.fx-src a { color: var(--cyan); font-weight: 700; display: inline-flex; align-items: center; gap: .25rem; }
+.fx-srck { color: var(--on-dark-muted); font-size: .76rem; }
