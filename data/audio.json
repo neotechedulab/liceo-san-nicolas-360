@@ -1,5 +1,5 @@
 {
-  "_nota": "Ambientes sonoros por zona (v1.2.2). El controlador (assets/js/tour/ambient.js) es genérico: agrega otro bloque en 'ambients' para otro espacio, narración o audioguía. 'rightsCleared:false' impide que build_public.py publique el archivo y desactiva el ambiente en dist/public. No reproducir nunca música sin derechos de distribución.",
+  "_nota": "Ambientes sonoros por zona (v1.2.2). El controlador (assets/js/tour/ambient.js) es genérico: agrega otro bloque en 'ambients' para otro espacio, narración o audioguía. 'rights.rightsCleared:false' impide que build_public.py publique el archivo y desactiva el ambiente en dist/public (se conserva esa validación). No reproducir nunca música sin derechos de distribución.",
   "preferences": {
     "volume": 0.35,
     "duckFactor": 0.25,
@@ -8,7 +8,7 @@
   "ambients": [
     {
       "id": "ambiente-sala-frances",
-      "enabled": false,
+      "enabled": true,
       "kind": "music",
       "entryScene": "sala-frances-acceso",
       "sceneGroup": "sala-frances",
@@ -20,14 +20,18 @@
       "loop": true,
       "continuousWithinGroup": true,
       "credit": {
+        "i18nKey": "amb.credit",
         "title": null,
         "artist": null,
-        "_nota": "El MP3 no trae etiquetas ID3; título e intérprete sin confirmar por metadatos (el nombre del archivo original sugiere «Suis-moi», Camille). No se muestra ningún nombre hasta confirmarlo."
+        "_nota": "Crédito visible genérico: interpretación de estudiantes del liceo. No se identifica a estudiantes. Título/intérprete original sin confirmar por metadatos (el MP3 no trae ID3); no se muestran."
       },
       "rights": {
-        "rightsCleared": false,
-        "status": "pending",
-        "note": "La autorización del director para publicar el tour no cubre los derechos de la grabación musical. Pendiente de licencia o permiso del titular. Mientras tanto el archivo no se publica."
+        "rightsCleared": true,
+        "status": "communicated",
+        "communicatedBy": "Francisco Pinto, responsable del proyecto (NeoTech EduLab SpA)",
+        "date": "2026-12-17",
+        "statement": "Confirma contar con los permisos para usar públicamente la interpretación estudiantil y la composición musical en el tour virtual. Registrado tal como fue comunicado.",
+        "evidence": "Comunicación del responsable del proyecto en la sesión de trabajo; no se adjunta licencia ni documento firmado. La composición es de terceros (Camille / Hans Zimmer, banda sonora de «Le Petit Prince», 2015); sus permisos no pudieron verificarse de forma independiente."
       }
     }
   ]

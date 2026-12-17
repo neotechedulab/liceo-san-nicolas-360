@@ -294,6 +294,12 @@ dialog .chip--ok, dialog .chip--warn, .glass .chip--ok, .glass .chip--warn { col
 @media (max-width: 700px) { .amb__vol { width: 64px; } }
 /* Con el mapa abierto en pantallas estrechas, el reproductor se muestra compacto para no taparlo. */
 @media (max-width: 900px) {
-  .mapcard:not(.hidden) ~ .amb .amb__panel { display: none !important; }
+  .mapcard:not(.hidden) ~ .amb .amb__panel, .mapcard:not(.hidden) ~ .amb .amb__credit { display: none !important; }
   .mapcard:not(.hidden) ~ .amb .amb__mini { display: inline-flex !important; }
 }
+
+/* Crédito visible del ambiente sonoro */
+.amb { flex-wrap: wrap; justify-content: flex-end; }
+.amb__credit { flex: 1 0 100%; font-size: .68rem; line-height: 1.2; color: var(--on-dark-muted); padding: 2px 6px 0; text-align: right; }
+.amb__credit[hidden] { display: none; }
+.amb.is-min .amb__credit { display: none; }

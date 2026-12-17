@@ -37,7 +37,7 @@ export class AmbientAudio {
     if (!this.ambients.length) return;
     const z = this.zoneOf(sceneId);
     if (!z) { this._leave(); return; }
-    this.zone = z; this._show(true);
+    this.zone = z; this._relabel(); this._show(true);
     if (this.active === z) return;                      // misma zona: sigue sonando, no se reinicia
     if (this._leaving === z) { this._leaving = null; this.active = z; this._rampTo(1, z.fadeInMs ?? 1500); return; } // volvió durante el fundido de salida
     if (sceneId === z.entryScene && !this.optOut) this._start(z);
@@ -115,7 +115,8 @@ export class AmbientAudio {
     u.bars = h('span', { class: 'amb__bars', 'aria-hidden': 'true' }, h('i'), h('i'), h('i'));
     u.enable = h('button', { type: 'button', class: 'btn amb__enable', onclick: () => { const z = this.zone; if (z) { this.optOut = false; this._set('optout', '0'); this._start(z, true); } } });
     u.panel = h('div', { class: 'amb__panel' }, u.bars, u.label, u.play, u.mute, u.vol, u.min);
-    u.root.append(u.panel, u.mini, u.enable);
+    u.credit = h('span', { class: 'amb__credit' });
+    u.root.append(u.credit, u.panel, u.mini, u.enable);
     this.host.append(u.root); this._relabel();
   }
   _show(on) { if (!this.ui) return; this.ui.root.hidden = !on; if (on) this._syncUi(); }
@@ -125,7 +126,8 @@ export class AmbientAudio {
     u.mini.setAttribute('aria-label', t('amb.expand')); u.mini.title = t('amb.title');
     u.min.setAttribute('aria-label', t('amb.minimize')); u.min.title = t('amb.minimize');
     u.vol.setAttribute('aria-label', t('amb.volume')); u.vol.title = t('amb.volume');
-    u.enable.textContent = t('amb.enable'); this._syncUi();
+    u.enable.textContent = t('amb.enable');
+    const ck = this.zone?.credit?.i18nKey ?? this.ambients[0]?.credit?.i18nKey; u.credit.textContent = ck ? t(ck) : ''; u.credit.hidden = !ck; this._syncUi();
   }
   _syncUi() {
     const u = this.ui; if (!u) return;
