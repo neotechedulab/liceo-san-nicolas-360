@@ -273,3 +273,27 @@ dialog .chip--ok, dialog .chip--warn, .glass .chip--ok, .glass .chip--warn { col
 .fr-btns button:hover, .fr-vocab .btn-lite:hover { background: rgba(244, 246, 250, .14); }
 .fr-btns button:focus-visible, .fr-vocab .btn-lite:focus-visible { outline: 3px solid var(--cyan); outline-offset: 2px; }
 .fr-vocab .btn-lite { min-height: 32px; padding: 0 .55rem; margin-left: .2rem; }
+
+/* ---------- Ambiente sonoro (v1.2.2) ---------- */
+.amb { position: absolute; z-index: 19; right: 12px; bottom: max(14px, env(safe-area-inset-bottom)); padding: 6px; display: flex; align-items: center; gap: 6px; animation: amb-in .35s var(--ease) both; }
+.amb[hidden] { display: none; }
+.amb__panel { display: flex; align-items: center; gap: 4px; }
+.amb__panel[hidden], .amb__mini[hidden], .amb__enable[hidden] { display: none; }
+.amb__label { font-size: .72rem; font-weight: 800; letter-spacing: .08em; text-transform: uppercase; color: var(--yellow); padding: 0 4px; white-space: nowrap; }
+.amb__vol { width: 84px; accent-color: var(--yellow); cursor: pointer; }
+.amb__bars { display: inline-flex; align-items: flex-end; gap: 2px; height: 16px; width: 16px; margin-left: 4px; }
+.amb__bars i { flex: 1; background: var(--yellow); border-radius: 1px; height: 30%; opacity: .55; }
+.amb.is-playing .amb__bars i { animation: amb-bar 1s ease-in-out infinite; opacity: 1; }
+.amb.is-playing .amb__bars i:nth-child(2) { animation-delay: .2s; } .amb.is-playing .amb__bars i:nth-child(3) { animation-delay: .4s; }
+.amb__enable { white-space: nowrap; }
+@keyframes amb-bar { 0%, 100% { height: 25%; } 50% { height: 100%; } }
+@keyframes amb-in { from { opacity: 0; transform: translateY(8px); } }
+.reduced-motion .amb, .reduced-motion .amb__bars i { animation: none !important; }
+@media (prefers-reduced-motion: reduce) { .amb, .amb__bars i { animation: none !important; } }
+@media (max-width: 1280px) { .amb { bottom: 76px; } .amb__label { display: none; } }
+@media (max-width: 700px) { .amb__vol { width: 64px; } }
+/* Con el mapa abierto en pantallas estrechas, el reproductor se muestra compacto para no taparlo. */
+@media (max-width: 900px) {
+  .mapcard:not(.hidden) ~ .amb .amb__panel { display: none !important; }
+  .mapcard:not(.hidden) ~ .amb .amb__mini { display: inline-flex !important; }
+}

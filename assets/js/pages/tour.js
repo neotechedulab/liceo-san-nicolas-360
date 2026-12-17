@@ -1,4 +1,4 @@
-import { h, icon, qs, qsa, localStorage_get, localStorage_set, prefersReducedMotion } from '../core/util.js';
+import { h, icon, qs, qsa, localStorage_get, localStorage_set, prefersReducedMotion, loadJSON } from '../core/util.js';
 import { t, has, getLang, langInfo, onLangChange, languageSwitcher, plural } from '../core/i18n.js';
 import { loadModel, pickQuality } from '../core/data.js';
 import { detectCapabilities } from '../core/xr-detect.js';
@@ -7,6 +7,7 @@ import { MiniMap } from '../tour/map.js';
 import { isSafeUrl } from '../core/validate.js';
 import { classifyError, showDiagnostic } from '../core/diagnostics.js';
 import { EquipmentUI } from '../tour/equipment.js';
+import { AmbientAudio } from '../tour/ambient.js';
 
 const zone = c => has(`zone.${c}`) ? t(`zone.${c}`) : c;
 const params = new URLSearchParams(location.search);
@@ -28,8 +29,11 @@ function speak(text) {
   const voices = speechSynthesis.getVoices(), tag = langInfo().tag.toLowerCase(), lg = getLang();
   const v = voices.find(x => x.lang.toLowerCase().replace('_', '-') === tag) || voices.find(x => x.lang.toLowerCase().startsWith(lg));
   if (v) { u.voice = v; u.lang = v.lang; } else u.lang = langInfo().tag;
+  duckWhileSpeaking(u);
   speechSynthesis.speak(u);
 }
+/** Baja la música ambiental mientras habla la narración y la restaura al terminar o cancelarse. */
+function duckWhileSpeaking(u) { const on = v => () => state.amb?.duck(v); u.onstart = on(true); u.onend = on(false); u.onerror = on(false); }
 const sceneSpeech = s => `${s.name}. ${s.altText || s.description}`;
 const speechOK = () => 'speechSynthesis' in window;
 /** Pronunciación opcional en francés (Web Speech fr-FR). Nunca se inicia sola; siempre hay texto y se puede detener. */
@@ -40,6 +44,7 @@ function speakFrench(text) {
   const v = speechSynthesis.getVoices().find(x => /^fr[-_]FR$/i.test(x.lang)) || speechSynthesis.getVoices().find(x => /^fr/i.test(x.lang));
   if (v) { u.voice = v; u.lang = v.lang; } else { u.lang = 'fr-FR'; toast(t('fr.no-voice')); }
   u.rate = 0.85;
+  duckWhileSpeaking(u);
   speechSynthesis.speak(u);
 }
 
@@ -95,6 +100,7 @@ function topicCard(topic, hs) {
 // ---------- Escenas ----------
 function updateChrome(id) {
   const m = state.model, s = m.byId.get(id); if (!s) return;
+  try { state.amb?.onScene(id); } catch (e) { console.debug('audio ambiental', e); }
   const idx = m.scenes.indexOf(s);
   $('scene-title').textContent = s.name;
   $('scene-zone').textContent = zone(s.category);
@@ -293,7 +299,7 @@ function mountLanguage() {
 }
 /** Reescribe en el mismo lugar todo lo que depende del idioma, sin recargar ni mover la cámara, la escena ni el progreso. */
 function refreshLanguage() {
-  if (speechOK()) speechSynthesis.cancel();
+  if (speechOK()) { speechSynthesis.cancel(); state.amb?.duck(false); }
   const cur = state.viewer?.current ?? state.model.config.tour.startScene, s = state.model.byId.get(cur), m = state.model;
   if (s) {
     $('scene-title').textContent = s.name; $('scene-zone').textContent = zone(s.category);
@@ -317,6 +323,7 @@ async function main() {
   state.model = model; state.caps = await detectCapabilities();
   if (!validation.ok) console.warn('Errores de validación:', validation.errors);
   state.quality = pickQuality(model.config);
+  state.amb = new AmbientAudio({ model, host: $('app'), data: await loadJSON('data/audio.json').catch(() => null) });
   buildA11y();
   const startId = model.byId.has(params.get('scene')) ? params.get('scene') : model.config.tour.startScene;
   $('map-count').textContent = plural(model.scenes.length, 'tj.scenes-count');

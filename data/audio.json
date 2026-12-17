@@ -1,0 +1,34 @@
+{
+  "_nota": "Ambientes sonoros por zona (v1.2.2). El controlador (assets/js/tour/ambient.js) es genérico: agrega otro bloque en 'ambients' para otro espacio, narración o audioguía. 'rightsCleared:false' impide que build_public.py publique el archivo y desactiva el ambiente en dist/public. No reproducir nunca música sin derechos de distribución.",
+  "preferences": {
+    "volume": 0.35,
+    "duckFactor": 0.25,
+    "storagePrefix": "lsn360.amb."
+  },
+  "ambients": [
+    {
+      "id": "ambiente-sala-frances",
+      "enabled": false,
+      "kind": "music",
+      "entryScene": "sala-frances-acceso",
+      "sceneGroup": "sala-frances",
+      "groupField": "space",
+      "src": "assets/audio/sala-frances-suis-moi.mp3",
+      "volume": 0.35,
+      "fadeInMs": 1500,
+      "fadeOutMs": 1500,
+      "loop": true,
+      "continuousWithinGroup": true,
+      "credit": {
+        "title": null,
+        "artist": null,
+        "_nota": "El MP3 no trae etiquetas ID3; título e intérprete sin confirmar por metadatos (el nombre del archivo original sugiere «Suis-moi», Camille). No se muestra ningún nombre hasta confirmarlo."
+      },
+      "rights": {
+        "rightsCleared": false,
+        "status": "pending",
+        "note": "La autorización del director para publicar el tour no cubre los derechos de la grabación musical. Pendiente de licencia o permiso del titular. Mientras tanto el archivo no se publica."
+      }
+    }
+  ]
+}
